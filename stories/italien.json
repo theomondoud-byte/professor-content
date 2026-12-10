@@ -1,0 +1,5520 @@
+{
+  "stories": [
+    {
+      "id": "s19",
+      "after": "saluti",
+      "level": "A1",
+      "title": "Un nuovo vicino",
+      "titleFr": "Un nouveau voisin",
+      "paragraphs": [
+        {
+          "it": "Buongiorno! Mi chiamo Elena e abito al terzo piano. Sono la nuova vicina.",
+          "fr": "Bonjour ! Je m'appelle Elena et j'habite au troisième étage. Je suis la nouvelle voisine."
+        },
+        {
+          "it": "Il signor Rossi sorride e dice: « Piacere, Elena! Benvenuta! » Poi chiede: « Come stai? »",
+          "fr": "Monsieur Rossi sourit et dit : « Enchanté, Elena ! Bienvenue ! » Puis il demande : « Comment vas-tu ? »"
+        },
+        {
+          "it": "Elena risponde: « Bene, grazie, e lei? » — « Non c'è male. Se ha bisogno di qualcosa, prego, mi chiami! » Poi dice: « Arrivederci! »",
+          "fr": "Elena répond : « Bien, merci, et vous ? » — « Pas mal. Si vous avez besoin de quelque chose, je vous en prie, appelez-moi ! » Puis il dit : « Au revoir ! »"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "il vicino",
+          "fr": "le voisin"
+        },
+        {
+          "it": "abito",
+          "fr": "j'habite"
+        },
+        {
+          "it": "benvenuta",
+          "fr": "bienvenue"
+        },
+        {
+          "it": "sorride",
+          "fr": "il sourit"
+        },
+        {
+          "it": "chiede",
+          "fr": "il demande"
+        },
+        {
+          "it": "se ha bisogno",
+          "fr": "si vous avez besoin"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Dove abita Elena?",
+          "options": [
+            "Al primo piano",
+            "Al terzo piano",
+            "Al secondo piano"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Come si chiama il vicino?",
+          "options": [
+            "Signor Rossi",
+            "Signor Bianchi",
+            "Signor Verdi"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa dice Elena alla fine?",
+          "options": [
+            "Buongiorno",
+            "Benvenuta",
+            "Bene, grazie"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s01",
+      "after": "numeri",
+      "level": "A1",
+      "title": "Al mercato",
+      "titleFr": "Au marché",
+      "paragraphs": [
+        {
+          "it": "Buongiorno! Mi chiamo Giulia e sono di Roma. Oggi è sabato e vado al mercato.",
+          "fr": "Bonjour ! Je m'appelle Giulia et je suis de Rome. Aujourd'hui c'est samedi et je vais au marché."
+        },
+        {
+          "it": "«Buongiorno, signora! Vorrei tre mele e due arance, per favore.» «Ecco a lei. Sono quattro euro.»",
+          "fr": "« Bonjour, madame ! Je voudrais trois pommes et deux oranges, s'il vous plaît. » « Voilà. Ça fait quatre euros. »"
+        },
+        {
+          "it": "Giulia dà cinque euro alla signora. «Grazie! Arrivederci!» «Prego, arrivederci e buona giornata!»",
+          "fr": "Giulia donne cinq euros à la dame. « Merci ! Au revoir ! » « De rien, au revoir et bonne journée ! »"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "il mercato",
+          "fr": "le marché"
+        },
+        {
+          "it": "sabato",
+          "fr": "samedi"
+        },
+        {
+          "it": "vorrei",
+          "fr": "je voudrais"
+        },
+        {
+          "it": "la mela",
+          "fr": "la pomme"
+        },
+        {
+          "it": "l'arancia",
+          "fr": "l'orange"
+        },
+        {
+          "it": "ecco",
+          "fr": "voilà"
+        },
+        {
+          "it": "dà",
+          "fr": "donne"
+        },
+        {
+          "it": "buona giornata",
+          "fr": "bonne journée"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Où va Giulia ?",
+          "options": [
+            "Au marché",
+            "À l'école",
+            "À la gare"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Combien de pommes achète-t-elle ?",
+          "options": [
+            "Deux",
+            "Trois",
+            "Cinq"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Combien coûtent les fruits ?",
+          "options": [
+            "Trois euros",
+            "Quatre euros",
+            "Cinq euros"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "after": "famiglia",
+      "level": "A1",
+      "title": "La foto di famiglia",
+      "titleFr": "La photo de famille",
+      "paragraphs": [
+        {
+          "it": "Sulla parete del salotto c'è una grande foto. Mia nonna è al centro, con i suoi tre figli.",
+          "fr": "Sur le mur du salon, il y a une grande photo. Ma grand-mère est au centre, avec ses trois enfants."
+        },
+        {
+          "it": "Il figlio più grande è mio padre. Lo zio Carlo è il fratello di mia madre e sua moglie si chiama Giulia.",
+          "fr": "Le fils aîné est mon père. L'oncle Carlo est le frère de ma mère et sa femme s'appelle Giulia."
+        },
+        {
+          "it": "Io sono il bambino con i capelli ricci. Accanto a me ci sono i miei cugini, Marta e Luca. Siamo una famiglia numerosa!",
+          "fr": "Je suis l'enfant aux cheveux bouclés. À côté de moi, il y a mes cousins, Marta et Luca. Nous sommes une famille nombreuse !"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "la parete",
+          "fr": "le mur"
+        },
+        {
+          "it": "i figli",
+          "fr": "les enfants"
+        },
+        {
+          "it": "lo zio",
+          "fr": "l'oncle"
+        },
+        {
+          "it": "la moglie",
+          "fr": "l'épouse"
+        },
+        {
+          "it": "i capelli ricci",
+          "fr": "les cheveux bouclés"
+        },
+        {
+          "it": "il cugino",
+          "fr": "le cousin"
+        },
+        {
+          "it": "numerosa",
+          "fr": "nombreuse"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Chi è al centro della foto?",
+          "options": [
+            "La nonna",
+            "La madre",
+            "Lo zio Carlo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Chi è Carlo?",
+          "options": [
+            "Il padre del bambino",
+            "Lo zio del bambino",
+            "Il cugino"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Come sono i capelli del bambino?",
+          "options": [
+            "Lunghi",
+            "Biondi",
+            "Ricci"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "after": "cibo",
+      "level": "A1",
+      "title": "Il pranzo della domenica",
+      "titleFr": "Le déjeuner du dimanche",
+      "paragraphs": [
+        {
+          "it": "Paolo ha una grande famiglia. Sua madre si chiama Anna e suo padre si chiama Marco. Paolo ha una sorella, Sofia, e un fratello piccolo, Leo.",
+          "fr": "Paolo a une grande famille. Sa mère s'appelle Anna et son père Marco. Paolo a une sœur, Sofia, et un petit frère, Leo."
+        },
+        {
+          "it": "La domenica tutta la famiglia mangia dalla nonna. La nonna prepara la pasta, il pesce e un dolce.",
+          "fr": "Le dimanche, toute la famille mange chez la grand-mère. Elle prépare des pâtes, du poisson et un dessert."
+        },
+        {
+          "it": "Leo non mangia il pesce: mangia solo il pane e il formaggio. Papà beve un bicchiere di vino rosso, i bambini bevono l'acqua.",
+          "fr": "Leo ne mange pas de poisson : il mange seulement du pain et du fromage. Papa boit un verre de vin rouge, les enfants boivent de l'eau."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "grande",
+          "fr": "grand"
+        },
+        {
+          "it": "si chiama",
+          "fr": "s'appelle"
+        },
+        {
+          "it": "piccolo",
+          "fr": "petit"
+        },
+        {
+          "it": "la domenica",
+          "fr": "le dimanche"
+        },
+        {
+          "it": "tutta",
+          "fr": "toute"
+        },
+        {
+          "it": "dalla nonna",
+          "fr": "chez la grand-mère"
+        },
+        {
+          "it": "il dolce",
+          "fr": "le dessert"
+        },
+        {
+          "it": "solo",
+          "fr": "seulement"
+        },
+        {
+          "it": "il bicchiere",
+          "fr": "le verre"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Comment s'appelle la sœur de Paolo ?",
+          "options": [
+            "Anna",
+            "Sofia",
+            "Leo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Où mange la famille le dimanche ?",
+          "options": [
+            "Au restaurant",
+            "Chez la grand-mère",
+            "Chez Paolo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Que refuse de manger Leo ?",
+          "options": [
+            "Le pain",
+            "Le fromage",
+            "Le poisson"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s21",
+      "after": "c_presente2",
+      "level": "A1+",
+      "title": "Il sabato di Luca",
+      "titleFr": "Le samedi de Luca",
+      "paragraphs": [
+        {
+          "it": "Il sabato Luca si sveglia tardi. Finisce di dormire alle nove, poi apre la finestra e preferisce restare un po' a letto.",
+          "fr": "Le samedi, Luca se réveille tard. Il finit de dormir à neuf heures, puis ouvre la fenêtre et préfère rester un peu au lit."
+        },
+        {
+          "it": "Capisce subito che la giornata è bella. Pulisce la camera, poi telefona a due amici: « Giochiamo a calcio? »",
+          "fr": "Il comprend tout de suite que la journée est belle. Il nettoie sa chambre, puis téléphone à deux amis : « On joue au foot ? »"
+        },
+        {
+          "it": "Gli amici arrivano alle undici. Giocano per due ore, poi tornano a casa e mangiano una pizza. Alla sera Luca dorme già sul divano.",
+          "fr": "Les amis arrivent à onze heures. Ils jouent pendant deux heures, puis rentrent à la maison et mangent une pizza. Le soir, Luca dort déjà sur le canapé."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "si sveglia",
+          "fr": "il se réveille"
+        },
+        {
+          "it": "tardi",
+          "fr": "tard"
+        },
+        {
+          "it": "preferisce",
+          "fr": "il préfère"
+        },
+        {
+          "it": "pulisce",
+          "fr": "il nettoie"
+        },
+        {
+          "it": "giocare a calcio",
+          "fr": "jouer au foot"
+        },
+        {
+          "it": "il divano",
+          "fr": "le canapé"
+        }
+      ],
+      "questions": [
+        {
+          "q": "A che ora finisce di dormire Luca?",
+          "options": [
+            "Alle sette",
+            "Alle nove",
+            "Alle undici"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa propone agli amici?",
+          "options": [
+            "Di giocare a calcio",
+            "Di andare al cinema",
+            "Di cucinare"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Dove dorme Luca la sera?",
+          "options": [
+            "In camera",
+            "In giardino",
+            "Sul divano"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "after": "colori",
+      "level": "A1",
+      "title": "La casa nuova",
+      "titleFr": "La nouvelle maison",
+      "paragraphs": [
+        {
+          "it": "Elena e Marco hanno una casa nuova in campagna. La casa è piccola ma molto bella: ha una cucina, due camere e un bagno.",
+          "fr": "Elena et Marco ont une nouvelle maison à la campagne. Elle est petite mais très belle : une cuisine, deux chambres et une salle de bains."
+        },
+        {
+          "it": "La porta è verde e le finestre sono bianche. In cucina c'è un tavolo grande e giallo, perfetto per la colazione.",
+          "fr": "La porte est verte et les fenêtres sont blanches. Dans la cuisine, il y a une grande table jaune, parfaite pour le petit-déjeuner."
+        },
+        {
+          "it": "Il gatto di Elena è nero e dorme sempre sul letto. Marco non è contento: il letto è suo!",
+          "fr": "Le chat d'Elena est noir et dort toujours sur le lit. Marco n'est pas content : le lit, c'est le sien !"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "nuova",
+          "fr": "nouvelle"
+        },
+        {
+          "it": "in campagna",
+          "fr": "à la campagne"
+        },
+        {
+          "it": "ma",
+          "fr": "mais"
+        },
+        {
+          "it": "molto",
+          "fr": "très"
+        },
+        {
+          "it": "c'è",
+          "fr": "il y a"
+        },
+        {
+          "it": "la colazione",
+          "fr": "le petit-déjeuner"
+        },
+        {
+          "it": "il gatto",
+          "fr": "le chat"
+        },
+        {
+          "it": "dorme",
+          "fr": "dort"
+        },
+        {
+          "it": "sempre",
+          "fr": "toujours"
+        }
+      ],
+      "questions": [
+        {
+          "q": "De quelle couleur est la porte ?",
+          "options": [
+            "Verte",
+            "Blanche",
+            "Jaune"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Combien de chambres a la maison ?",
+          "options": [
+            "Une",
+            "Deux",
+            "Trois"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Pourquoi Marco n'est-il pas content ?",
+          "options": [
+            "La cuisine est petite",
+            "Le chat dort sur son lit",
+            "La porte est verte"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "after": "verbi",
+      "level": "A1+",
+      "title": "Una giornata di Sara",
+      "titleFr": "Une journée de Sara",
+      "paragraphs": [
+        {
+          "it": "Sara è studentessa a Bologna. La mattina va all'università in bicicletta. Fa colazione al bar: un cappuccino e un cornetto.",
+          "fr": "Sara est étudiante à Bologne. Le matin, elle va à l'université à vélo. Elle prend son petit-déjeuner au café : un cappuccino et un croissant."
+        },
+        {
+          "it": "Il pomeriggio studia in biblioteca con la sua amica Chiara. Scrivono, leggono e qualche volta parlano troppo!",
+          "fr": "L'après-midi, elle étudie à la bibliothèque avec son amie Chiara. Elles écrivent, lisent et parfois parlent trop !"
+        },
+        {
+          "it": "La sera Sara torna a casa, fa la cena e vede un film. Sa che domani deve essere puntuale: c'è un esame.",
+          "fr": "Le soir, Sara rentre, prépare le dîner et regarde un film. Elle sait que demain elle doit être à l'heure : il y a un examen."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "la studentessa",
+          "fr": "l'étudiante"
+        },
+        {
+          "it": "la mattina",
+          "fr": "le matin"
+        },
+        {
+          "it": "in bicicletta",
+          "fr": "à vélo"
+        },
+        {
+          "it": "il cornetto",
+          "fr": "le croissant"
+        },
+        {
+          "it": "il pomeriggio",
+          "fr": "l'après-midi"
+        },
+        {
+          "it": "la biblioteca",
+          "fr": "la bibliothèque"
+        },
+        {
+          "it": "qualche volta",
+          "fr": "parfois"
+        },
+        {
+          "it": "troppo",
+          "fr": "trop"
+        },
+        {
+          "it": "la sera",
+          "fr": "le soir"
+        },
+        {
+          "it": "la cena",
+          "fr": "le dîner"
+        },
+        {
+          "it": "deve",
+          "fr": "doit"
+        },
+        {
+          "it": "puntuale",
+          "fr": "à l'heure"
+        },
+        {
+          "it": "l'esame",
+          "fr": "l'examen"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Comment Sara va-t-elle à l'université ?",
+          "options": [
+            "En bus",
+            "À vélo",
+            "À pied"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Avec qui étudie-t-elle ?",
+          "options": [
+            "Chiara",
+            "Sa mère",
+            "Marco"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Pourquoi doit-elle être à l'heure demain ?",
+          "options": [
+            "Elle a un rendez-vous",
+            "Il y a un examen",
+            "Elle prend le train"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "s23",
+      "after": "c_passato",
+      "level": "A2",
+      "title": "Ieri a Roma",
+      "titleFr": "Hier à Rome",
+      "paragraphs": [
+        {
+          "it": "Ieri siamo andati a Roma. Ci siamo svegliati presto e abbiamo preso il primo treno.",
+          "fr": "Hier, nous sommes allés à Rome. Nous nous sommes réveillés tôt et nous avons pris le premier train."
+        },
+        {
+          "it": "Abbiamo visitato il Colosseo e abbiamo camminato fino a Piazza Navona. Mia sorella ha fatto mille foto.",
+          "fr": "Nous avons visité le Colisée et nous avons marché jusqu'à la Piazza Navona. Ma sœur a pris mille photos."
+        },
+        {
+          "it": "A pranzo abbiamo mangiato una carbonara. Poi siamo tornati in albergo, stanchissimi ma felici.",
+          "fr": "Au déjeuner, nous avons mangé une carbonara. Puis nous sommes rentrés à l'hôtel, épuisés mais heureux."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "presto",
+          "fr": "tôt"
+        },
+        {
+          "it": "il primo treno",
+          "fr": "le premier train"
+        },
+        {
+          "it": "camminare",
+          "fr": "marcher"
+        },
+        {
+          "it": "mille",
+          "fr": "mille"
+        },
+        {
+          "it": "stanchissimi",
+          "fr": "épuisés"
+        },
+        {
+          "it": "felici",
+          "fr": "heureux"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Come sono andati a Roma?",
+          "options": [
+            "In aereo",
+            "In treno",
+            "In macchina"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa ha fatto la sorella?",
+          "options": [
+            "Ha comprato un libro",
+            "Ha cantato",
+            "Ha fatto molte foto"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Che cosa hanno mangiato a pranzo?",
+          "options": [
+            "Una carbonara",
+            "Una pizza",
+            "Del pesce"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "s24",
+      "after": "g_ausiliari",
+      "level": "A2",
+      "title": "Il weekend di Anna",
+      "titleFr": "Le week-end d'Anna",
+      "paragraphs": [
+        {
+          "it": "Sabato Anna è uscita presto e ha incontrato Marco al parco. Sono rimasti lì tutta la mattina.",
+          "fr": "Samedi, Anna est sortie tôt et a rencontré Marco au parc. Ils y sont restés toute la matinée."
+        },
+        {
+          "it": "Dopo pranzo hanno preso l'autobus e sono arrivati in centro. Anna ha comprato un vestito, Marco è entrato in una libreria.",
+          "fr": "Après le déjeuner, ils ont pris le bus et sont arrivés au centre. Anna a acheté une robe, Marco est entré dans une librairie."
+        },
+        {
+          "it": "Domenica Anna non è uscita: ha dormito, ha letto e ha cucinato. Quando Marco ha telefonato, lei era felice di sentirlo.",
+          "fr": "Dimanche, Anna n'est pas sortie : elle a dormi, a lu et a cuisiné. Quand Marco a téléphoné, elle était heureuse de l'entendre."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "uscire",
+          "fr": "sortir"
+        },
+        {
+          "it": "incontrare",
+          "fr": "rencontrer"
+        },
+        {
+          "it": "rimanere",
+          "fr": "rester"
+        },
+        {
+          "it": "l'autobus",
+          "fr": "le bus"
+        },
+        {
+          "it": "entrare",
+          "fr": "entrer"
+        },
+        {
+          "it": "il vestito",
+          "fr": "la robe / le vêtement"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Dove ha incontrato Marco Anna?",
+          "options": [
+            "Al parco",
+            "In centro",
+            "A casa"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa ha comprato Anna?",
+          "options": [
+            "Un libro",
+            "Un vestito",
+            "Una pizza"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa ha fatto Anna domenica?",
+          "options": [
+            "È uscita con Marco",
+            "Ha viaggiato",
+            "È rimasta a casa"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s22",
+      "after": "tempo",
+      "level": "A1+",
+      "title": "Che tempo fa?",
+      "titleFr": "Quel temps fait-il ?",
+      "paragraphs": [
+        {
+          "it": "Oggi è lunedì e piove da questa mattina. Anna guarda dalla finestra e dice: « Che brutto tempo! »",
+          "fr": "Aujourd'hui, c'est lundi et il pleut depuis ce matin. Anna regarde par la fenêtre et dit : « Quel mauvais temps ! »"
+        },
+        {
+          "it": "Martedì e mercoledì fa freddo e tira vento. Giovedì c'è finalmente un po' di sole, ma la sera è già buio alle cinque.",
+          "fr": "Mardi et mercredi, il fait froid et il y a du vent. Jeudi, il y a enfin un peu de soleil, mais le soir il fait déjà nuit à cinq heures."
+        },
+        {
+          "it": "Venerdì Anna controlla il cielo: niente nuvole! Domani, sabato, vuole andare al mare con la sua amica. Che bella settimana, alla fine!",
+          "fr": "Vendredi, Anna regarde le ciel : pas de nuages ! Demain, samedi, elle veut aller à la mer avec son amie. Quelle belle semaine, finalement !"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "piove",
+          "fr": "il pleut"
+        },
+        {
+          "it": "tira vento",
+          "fr": "il y a du vent"
+        },
+        {
+          "it": "finalmente",
+          "fr": "enfin"
+        },
+        {
+          "it": "buio",
+          "fr": "sombre / nuit"
+        },
+        {
+          "it": "il cielo",
+          "fr": "le ciel"
+        },
+        {
+          "it": "la nuvola",
+          "fr": "le nuage"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Che tempo fa lunedì?",
+          "options": [
+            "Piove",
+            "C'è il sole",
+            "Nevica"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Quando c'è un po' di sole?",
+          "options": [
+            "Martedì",
+            "Giovedì",
+            "Domenica"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa vuole fare Anna sabato?",
+          "options": [
+            "Andare al mare",
+            "Restare a casa",
+            "Lavorare"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "after": "citta",
+      "level": "A2",
+      "title": "Il treno per Firenze",
+      "titleFr": "Le train pour Florence",
+      "paragraphs": [
+        {
+          "it": "Ieri Luca è andato a Firenze in treno. È arrivato alla stazione alle otto, ma il treno era in ritardo di venti minuti.",
+          "fr": "Hier, Luca est allé à Florence en train. Il est arrivé à la gare à huit heures, mais le train avait vingt minutes de retard."
+        },
+        {
+          "it": "Durante il viaggio ha letto un libro e ha mangiato un panino. A Firenze ha visitato il Duomo e ha camminato per le strade del centro.",
+          "fr": "Pendant le voyage, il a lu un livre et mangé un sandwich. À Florence, il a visité la cathédrale et s'est promené dans les rues du centre."
+        },
+        {
+          "it": "In piazza ha incontrato un vecchio amico, Matteo. Hanno bevuto un caffè insieme e hanno parlato per due ore. Luca è tornato a casa molto tardi, stanco ma felice.",
+          "fr": "Sur la place, il a rencontré un vieil ami, Matteo. Ils ont bu un café ensemble et parlé deux heures. Luca est rentré très tard, fatigué mais heureux."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "era in ritardo",
+          "fr": "était en retard"
+        },
+        {
+          "it": "durante",
+          "fr": "pendant"
+        },
+        {
+          "it": "il viaggio",
+          "fr": "le voyage"
+        },
+        {
+          "it": "il panino",
+          "fr": "le sandwich"
+        },
+        {
+          "it": "ha camminato",
+          "fr": "a marché"
+        },
+        {
+          "it": "ha incontrato",
+          "fr": "a rencontré"
+        },
+        {
+          "it": "vecchio",
+          "fr": "vieux"
+        },
+        {
+          "it": "insieme",
+          "fr": "ensemble"
+        },
+        {
+          "it": "tardi",
+          "fr": "tard"
+        },
+        {
+          "it": "stanco",
+          "fr": "fatigué"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Comment Luca est-il allé à Florence ?",
+          "options": [
+            "En voiture",
+            "En train",
+            "En avion"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Qu'a-t-il fait pendant le voyage ?",
+          "options": [
+            "Il a dormi",
+            "Il a lu un livre",
+            "Il a téléphoné"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Qui a-t-il rencontré ?",
+          "options": [
+            "Sa sœur",
+            "Un vieil ami",
+            "Un professeur"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "s27",
+      "after": "c_imperfetto",
+      "level": "A2",
+      "title": "La casa dei nonni",
+      "titleFr": "La maison des grands-parents",
+      "paragraphs": [
+        {
+          "it": "Quando ero piccola, d'estate andavo dai nonni in campagna. La loro casa era vecchia, con un grande giardino e un pozzo.",
+          "fr": "Quand j'étais petite, l'été, j'allais chez mes grands-parents à la campagne. Leur maison était vieille, avec un grand jardin et un puits."
+        },
+        {
+          "it": "Ogni mattina la nonna faceva il pane e il nonno curava l'orto. Io giocavo con il gatto e mangiavo i pomodori ancora caldi.",
+          "fr": "Chaque matin, la grand-mère faisait le pain et le grand-père s'occupait du potager. Je jouais avec le chat et je mangeais les tomates encore chaudes."
+        },
+        {
+          "it": "La sera ci sedevamo tutti fuori. Il nonno raccontava storie di guerra e di mare, e io non volevo mai andare a letto.",
+          "fr": "Le soir, nous nous asseyions tous dehors. Le grand-père racontait des histoires de guerre et de mer, et je ne voulais jamais aller me coucher."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "in campagna",
+          "fr": "à la campagne"
+        },
+        {
+          "it": "il pozzo",
+          "fr": "le puits"
+        },
+        {
+          "it": "curare",
+          "fr": "s'occuper de"
+        },
+        {
+          "it": "l'orto",
+          "fr": "le potager"
+        },
+        {
+          "it": "raccontare",
+          "fr": "raconter"
+        },
+        {
+          "it": "la guerra",
+          "fr": "la guerre"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quando andava dai nonni?",
+          "options": [
+            "D'inverno",
+            "D'estate",
+            "A Natale"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa faceva la nonna ogni mattina?",
+          "options": [
+            "Il pane",
+            "La pasta",
+            "Il caffè"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa raccontava il nonno?",
+          "options": [
+            "Favole",
+            "Barzellette",
+            "Storie di guerra e di mare"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "after": "corpo",
+      "level": "A2",
+      "title": "Quando ero bambino",
+      "titleFr": "Quand j'étais enfant",
+      "paragraphs": [
+        {
+          "it": "Quando ero bambino, abitavo in un piccolo paese vicino al mare. Ogni estate andavo in spiaggia con mio nonno.",
+          "fr": "Quand j'étais enfant, j'habitais un petit village près de la mer. Chaque été, j'allais à la plage avec mon grand-père."
+        },
+        {
+          "it": "Il nonno aveva le mani grandi e i capelli bianchi. Mi raccontava storie di pescatori e di pesci enormi. Io ascoltavo con la bocca aperta.",
+          "fr": "Grand-père avait de grandes mains et les cheveux blancs. Il me racontait des histoires de pêcheurs et de poissons énormes. J'écoutais bouche bée."
+        },
+        {
+          "it": "Un giorno, mentre nuotavo, ho visto un delfino! Sono corso dal nonno, ma lui rideva: «Lo so, ci viene a trovare ogni anno.»",
+          "fr": "Un jour, pendant que je nageais, j'ai vu un dauphin ! J'ai couru vers grand-père, mais il riait : « Je sais, il vient nous voir chaque année. »"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "il paese",
+          "fr": "le village"
+        },
+        {
+          "it": "vicino al",
+          "fr": "près de"
+        },
+        {
+          "it": "ogni",
+          "fr": "chaque"
+        },
+        {
+          "it": "l'estate",
+          "fr": "l'été"
+        },
+        {
+          "it": "la spiaggia",
+          "fr": "la plage"
+        },
+        {
+          "it": "raccontava",
+          "fr": "racontait"
+        },
+        {
+          "it": "il pescatore",
+          "fr": "le pêcheur"
+        },
+        {
+          "it": "ascoltavo",
+          "fr": "j'écoutais"
+        },
+        {
+          "it": "aperta",
+          "fr": "ouverte"
+        },
+        {
+          "it": "mentre nuotavo",
+          "fr": "pendant que je nageais"
+        },
+        {
+          "it": "il delfino",
+          "fr": "le dauphin"
+        },
+        {
+          "it": "sono corso",
+          "fr": "j'ai couru"
+        },
+        {
+          "it": "rideva",
+          "fr": "riait"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Où habitait le narrateur enfant ?",
+          "options": [
+            "En montagne",
+            "Près de la mer",
+            "À Rome"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Comment étaient les cheveux du grand-père ?",
+          "options": [
+            "Noirs",
+            "Blancs",
+            "Roux"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Qu'a vu le narrateur en nageant ?",
+          "options": [
+            "Un requin",
+            "Un bateau",
+            "Un dauphin"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s25",
+      "after": "natura",
+      "level": "A2",
+      "title": "Una gita al lago",
+      "titleFr": "Une sortie au lac",
+      "paragraphs": [
+        {
+          "it": "Sabato la famiglia di Giorgio fa una gita al lago di Garda. Nel bosco ci sono tanti alberi e fiori.",
+          "fr": "Samedi, la famille de Giorgio fait une sortie au lac de Garde. Dans le bois, il y a beaucoup d'arbres et de fleurs."
+        },
+        {
+          "it": "Giorgio vede uno scoiattolo sul tronco di un albero e un uccello sopra una roccia. La sua cagna, Luna, corre dietro a una farfalla.",
+          "fr": "Giorgio voit un écureuil sur le tronc d'un arbre et un oiseau sur un rocher. Sa chienne, Luna, court derrière un papillon."
+        },
+        {
+          "it": "Alle quattro il cielo diventa grigio. Quando comincia a piovere, tutti tornano alla macchina, bagnati ma contenti.",
+          "fr": "À quatre heures, le ciel devient gris. Quand il commence à pleuvoir, tout le monde retourne à la voiture, mouillés mais contents."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "la gita",
+          "fr": "la sortie"
+        },
+        {
+          "it": "il bosco",
+          "fr": "le bois"
+        },
+        {
+          "it": "lo scoiattolo",
+          "fr": "l'écureuil"
+        },
+        {
+          "it": "il tronco",
+          "fr": "le tronc"
+        },
+        {
+          "it": "la farfalla",
+          "fr": "le papillon"
+        },
+        {
+          "it": "bagnati",
+          "fr": "mouillés"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Dove va la famiglia?",
+          "options": [
+            "Al mare",
+            "In montagna",
+            "Al lago"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Chi corre dietro a una farfalla?",
+          "options": [
+            "Giorgio",
+            "Luna",
+            "Lo scoiattolo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa succede alle quattro?",
+          "options": [
+            "Il cielo diventa grigio",
+            "Esce il sole",
+            "Arriva la nebbia"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "s28",
+      "after": "g_pronomi",
+      "level": "A2+",
+      "title": "Il regalo",
+      "titleFr": "Le cadeau",
+      "paragraphs": [
+        {
+          "it": "Domani è il compleanno di Luisa. Marco vuole farle un regalo: « Le compro un libro. Lo leggerà volentieri. »",
+          "fr": "Demain, c'est l'anniversaire de Luisa. Marco veut lui faire un cadeau : « Je lui achète un livre. Elle le lira avec plaisir. »"
+        },
+        {
+          "it": "Alla libreria chiede al commesso: « Mi può consigliare un romanzo? » Il commesso gli mostra tre libri e Marco li guarda con attenzione.",
+          "fr": "À la librairie, il demande au vendeur : « Pouvez-vous me conseiller un roman ? » Le vendeur lui montre trois livres et Marco les regarde avec attention."
+        },
+        {
+          "it": "Alla fine ne compra uno. Il commesso lo impacchetta e glielo consegna. « Luisa sarà contenta! » pensa Marco.",
+          "fr": "À la fin, il en achète un. Le vendeur l'emballe et le lui remet. « Luisa sera contente ! » pense Marco."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "il compleanno",
+          "fr": "l'anniversaire"
+        },
+        {
+          "it": "consigliare",
+          "fr": "conseiller"
+        },
+        {
+          "it": "il commesso",
+          "fr": "le vendeur"
+        },
+        {
+          "it": "mostrare",
+          "fr": "montrer"
+        },
+        {
+          "it": "impacchettare",
+          "fr": "emballer"
+        },
+        {
+          "it": "consegnare",
+          "fr": "remettre"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Per chi è il regalo?",
+          "options": [
+            "Per Luisa",
+            "Per il commesso",
+            "Per la mamma"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa compra Marco?",
+          "options": [
+            "Un disco",
+            "Un libro",
+            "Un vestito"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Chi impacchetta il regalo?",
+          "options": [
+            "Marco",
+            "Luisa",
+            "Il commesso"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "after": "c_futuro",
+      "level": "A2+",
+      "title": "Le vacanze in montagna",
+      "titleFr": "Les vacances à la montagne",
+      "paragraphs": [
+        {
+          "it": "L'estate prossima andremo in montagna, in Trentino. Partiremo a luglio e resteremo due settimane in un rifugio vicino a un lago.",
+          "fr": "L'été prochain, nous irons à la montagne, dans le Trentin. Nous partirons en juillet et resterons deux semaines dans un refuge près d'un lac."
+        },
+        {
+          "it": "Ogni mattina faremo una passeggiata nel bosco. Mio figlio vuole vedere gli animali: forse incontreremo un cervo o una marmotta.",
+          "fr": "Chaque matin, nous ferons une promenade dans la forêt. Mon fils veut voir les animaux : nous croiserons peut-être un cerf ou une marmotte."
+        },
+        {
+          "it": "Se il tempo sarà bello, saliremo fino alla cima. Mia moglie dice che sarà faticoso, ma la vista sarà meravigliosa.",
+          "fr": "S'il fait beau, nous monterons jusqu'au sommet. Ma femme dit que ce sera fatigant, mais la vue sera merveilleuse."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "prossima",
+          "fr": "prochaine"
+        },
+        {
+          "it": "il rifugio",
+          "fr": "le refuge"
+        },
+        {
+          "it": "la passeggiata",
+          "fr": "la promenade"
+        },
+        {
+          "it": "il bosco",
+          "fr": "la forêt"
+        },
+        {
+          "it": "forse",
+          "fr": "peut-être"
+        },
+        {
+          "it": "il cervo",
+          "fr": "le cerf"
+        },
+        {
+          "it": "salire",
+          "fr": "monter"
+        },
+        {
+          "it": "la cima",
+          "fr": "le sommet"
+        },
+        {
+          "it": "faticoso",
+          "fr": "fatigant"
+        },
+        {
+          "it": "la vista",
+          "fr": "la vue"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Combien de temps resteront-ils ?",
+          "options": [
+            "Une semaine",
+            "Deux semaines",
+            "Un mois"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Quels animaux le fils veut-il voir ?",
+          "options": [
+            "Un cerf ou une marmotte",
+            "Un ours",
+            "Des vaches"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Que feront-ils s'il fait beau ?",
+          "options": [
+            "Ils iront au lac",
+            "Ils monteront au sommet",
+            "Ils resteront au refuge"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "s26",
+      "after": "espressioni",
+      "level": "A2",
+      "title": "Un turista perso",
+      "titleFr": "Un touriste perdu",
+      "paragraphs": [
+        {
+          "it": "Un turista francese chiede a una signora: « Scusi, può aiutarmi? Non trovo la stazione. » La signora risponde: « Certo! Vada sempre dritto, poi giri a destra. »",
+          "fr": "Un touriste français demande à une dame : « Excusez-moi, pouvez-vous m'aider ? Je ne trouve pas la gare. » La dame répond : « Bien sûr ! Allez toujours tout droit, puis tournez à droite. »"
+        },
+        {
+          "it": "« Mi dispiace, non capisco bene. Può ripetere, per favore? » — « Con piacere. Dritto, poi a destra. È a dieci minuti a piedi. »",
+          "fr": "« Je suis désolé, je ne comprends pas bien. Pouvez-vous répéter, s'il vous plaît ? » — « Avec plaisir. Tout droit, puis à droite. C'est à dix minutes à pied. »"
+        },
+        {
+          "it": "« Mille grazie! » — « Non c'è di che! Buon viaggio! » Il turista sorride: la gente qui è davvero gentile.",
+          "fr": "« Mille mercis ! » — « Il n'y a pas de quoi ! Bon voyage ! » Le touriste sourit : les gens d'ici sont vraiment gentils."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "può aiutarmi?",
+          "fr": "pouvez-vous m'aider ?"
+        },
+        {
+          "it": "dritto",
+          "fr": "tout droit"
+        },
+        {
+          "it": "a destra",
+          "fr": "à droite"
+        },
+        {
+          "it": "ripetere",
+          "fr": "répéter"
+        },
+        {
+          "it": "a piedi",
+          "fr": "à pied"
+        },
+        {
+          "it": "non c'è di che",
+          "fr": "il n'y a pas de quoi"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Che cosa cerca il turista?",
+          "options": [
+            "Un albergo",
+            "Il museo",
+            "La stazione"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Che cosa chiede alla signora?",
+          "options": [
+            "Di ripetere",
+            "Di parlare più forte",
+            "Di accompagnarlo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Quanto dista la stazione?",
+          "options": [
+            "Dieci minuti a piedi",
+            "Un'ora in autobus",
+            "Cento metri"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "after": "lavoro",
+      "level": "B1",
+      "title": "Il colloquio",
+      "titleFr": "L'entretien",
+      "paragraphs": [
+        {
+          "it": "Martina ha un colloquio di lavoro alle dieci in un'azienda di Milano. Si è svegliata presto, si è vestita elegante e ha ripassato il suo curriculum.",
+          "fr": "Martina a un entretien d'embauche à dix heures dans une entreprise de Milan. Elle s'est levée tôt, s'est habillée élégamment et a relu son CV."
+        },
+        {
+          "it": "In ufficio la riceve il capo del personale, un signore gentile ma molto serio. Le chiede perché vuole cambiare lavoro. Martina risponde che cerca nuove sfide e uno stipendio più alto.",
+          "fr": "Au bureau, le DRH la reçoit, un monsieur aimable mais très sérieux. Il lui demande pourquoi elle veut changer de travail. Martina répond qu'elle cherche de nouveaux défis et un meilleur salaire."
+        },
+        {
+          "it": "Alla fine il signore sorride: «Lei comincerà lunedì, se è d'accordo.» Martina esce dall'ufficio e chiama subito sua madre.",
+          "fr": "À la fin, le monsieur sourit : « Vous commencerez lundi, si vous êtes d'accord. » Martina sort du bureau et appelle aussitôt sa mère."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "l'azienda",
+          "fr": "l'entreprise"
+        },
+        {
+          "it": "presto",
+          "fr": "tôt"
+        },
+        {
+          "it": "ha ripassato",
+          "fr": "a relu"
+        },
+        {
+          "it": "il capo del personale",
+          "fr": "le DRH"
+        },
+        {
+          "it": "gentile",
+          "fr": "aimable"
+        },
+        {
+          "it": "serio",
+          "fr": "sérieux"
+        },
+        {
+          "it": "la sfida",
+          "fr": "le défi"
+        },
+        {
+          "it": "più alto",
+          "fr": "plus élevé"
+        },
+        {
+          "it": "sorride",
+          "fr": "sourit"
+        },
+        {
+          "it": "subito",
+          "fr": "aussitôt"
+        }
+      ],
+      "questions": [
+        {
+          "q": "A che ora è il colloquio?",
+          "options": [
+            "Alle nove",
+            "Alle dieci",
+            "Alle undici"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Perché Martina vuole cambiare lavoro?",
+          "options": [
+            "Perché il capo è antipatico",
+            "Perché cerca nuove sfide e uno stipendio più alto",
+            "Perché vuole abitare a Roma"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Quando comincerà Martina?",
+          "options": [
+            "Domani",
+            "Lunedì",
+            "Il mese prossimo"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "s29",
+      "after": "c_condizionale",
+      "level": "B1",
+      "title": "Un viaggio da sogno",
+      "titleFr": "Un voyage de rêve",
+      "paragraphs": [
+        {
+          "it": "Se potessi, partirei domani per il Giappone. Visiterei Kyoto, mangerei il sushi vero e dormirei in un ryokan tradizionale.",
+          "fr": "Si je pouvais, je partirais demain pour le Japon. Je visiterais Kyoto, je mangerais du vrai sushi et je dormirais dans un ryokan traditionnel."
+        },
+        {
+          "it": "Mia moglie vorrebbe venire con me, ma non avremmo abbastanza soldi. « Dovremmo risparmiare ancora un anno », dice.",
+          "fr": "Ma femme voudrait venir avec moi, mais nous n'aurions pas assez d'argent. « Nous devrions encore économiser un an », dit-elle."
+        },
+        {
+          "it": "Allora facciamo un patto: metteremo da parte cento euro al mese. Tra dodici mesi il sogno non sarà più solo un sogno!",
+          "fr": "Alors nous faisons un pacte : nous mettrons de côté cent euros par mois. Dans douze mois, le rêve ne sera plus seulement un rêve !"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "partirei",
+          "fr": "je partirais"
+        },
+        {
+          "it": "dormirei",
+          "fr": "je dormirais"
+        },
+        {
+          "it": "vorrebbe",
+          "fr": "elle voudrait"
+        },
+        {
+          "it": "dovremmo",
+          "fr": "nous devrions"
+        },
+        {
+          "it": "risparmiare",
+          "fr": "économiser"
+        },
+        {
+          "it": "mettere da parte",
+          "fr": "mettre de côté"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Dove vorrebbe andare il narratore?",
+          "options": [
+            "In Cina",
+            "In Giappone",
+            "In India"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Perché non partono subito?",
+          "options": [
+            "Non hanno abbastanza soldi",
+            "Hanno paura",
+            "Non hanno tempo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Quanto vogliono mettere da parte al mese?",
+          "options": [
+            "Cinquanta euro",
+            "Duecento euro",
+            "Cento euro"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "after": "emozioni",
+      "level": "B1",
+      "title": "Il concerto",
+      "titleFr": "Le concert",
+      "paragraphs": [
+        {
+          "it": "Davide è molto nervoso: stasera suonerà il pianoforte davanti a trecento persone, per la prima volta. «Vorrei scappare», dice alla sua insegnante.",
+          "fr": "Davide est très nerveux : ce soir, il jouera du piano devant trois cents personnes, pour la première fois. « Je voudrais m'enfuir », dit-il à sa professeure."
+        },
+        {
+          "it": "L'insegnante sorride: «Al posto tuo, respirerei profondamente e penserei solo alla musica. Il pubblico non è un nemico.»",
+          "fr": "La professeure sourit : « À ta place, je respirerais profondément et je ne penserais qu'à la musique. Le public n'est pas un ennemi. »"
+        },
+        {
+          "it": "Davide entra sul palco, timido. Le prime note sono incerte, poi la musica lo porta via. Alla fine tutti applaudono: Davide è felice e orgoglioso, e sua madre piange di gioia.",
+          "fr": "Davide entre sur scène, timide. Les premières notes hésitent, puis la musique l'emporte. À la fin, tout le monde applaudit : Davide est heureux et fier, et sa mère pleure de joie."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "suonare",
+          "fr": "jouer (d'un instrument)"
+        },
+        {
+          "it": "davanti a",
+          "fr": "devant"
+        },
+        {
+          "it": "scappare",
+          "fr": "s'enfuir"
+        },
+        {
+          "it": "l'insegnante",
+          "fr": "le/la professeur(e)"
+        },
+        {
+          "it": "al posto tuo",
+          "fr": "à ta place"
+        },
+        {
+          "it": "respirare",
+          "fr": "respirer"
+        },
+        {
+          "it": "il nemico",
+          "fr": "l'ennemi"
+        },
+        {
+          "it": "il palco",
+          "fr": "la scène"
+        },
+        {
+          "it": "incerto",
+          "fr": "hésitant"
+        },
+        {
+          "it": "piangere",
+          "fr": "pleurer"
+        },
+        {
+          "it": "la gioia",
+          "fr": "la joie"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Perché Davide è nervoso?",
+          "options": [
+            "Suonerà davanti a trecento persone",
+            "Ha perso il pianoforte",
+            "Sua madre è malata"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa farebbe l'insegnante al suo posto?",
+          "options": [
+            "Scapperebbe",
+            "Respirerebbe e penserebbe alla musica",
+            "Canterebbe"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Come si sente Davide alla fine?",
+          "options": [
+            "Triste e stanco",
+            "Felice e orgoglioso",
+            "Arrabbiato"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "s30",
+      "after": "societa",
+      "level": "B1",
+      "title": "Il telegiornale",
+      "titleFr": "Le journal télévisé",
+      "paragraphs": [
+        {
+          "it": "Ogni sera alle otto la famiglia Conti guarda il telegiornale. Il presentatore parla delle ultime notizie: le elezioni, un incidente sull'autostrada, il prezzo della benzina.",
+          "fr": "Chaque soir à huit heures, la famille Conti regarde le journal télévisé. Le présentateur parle des dernières nouvelles : les élections, un accident sur l'autoroute, le prix de l'essence."
+        },
+        {
+          "it": "Il nonno commenta tutto ad alta voce: « Ai miei tempi i politici erano più onesti! » Sua nipote Chiara scuote la testa e sorride.",
+          "fr": "Le grand-père commente tout à voix haute : « De mon temps, les politiciens étaient plus honnêtes ! » Sa petite-fille Chiara secoue la tête et sourit."
+        },
+        {
+          "it": "Dopo il servizio sulla scuola, Chiara resta in silenzio. Domani ha un esame importante e deve ancora ripassare. Spegne la televisione e va in camera.",
+          "fr": "Après le reportage sur l'école, Chiara reste silencieuse. Demain, elle a un examen important et doit encore réviser. Elle éteint la télévision et va dans sa chambre."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "il telegiornale",
+          "fr": "le journal télévisé"
+        },
+        {
+          "it": "le notizie",
+          "fr": "les nouvelles"
+        },
+        {
+          "it": "l'incidente",
+          "fr": "l'accident"
+        },
+        {
+          "it": "il nonno",
+          "fr": "le grand-père"
+        },
+        {
+          "it": "scuotere la testa",
+          "fr": "secouer la tête"
+        },
+        {
+          "it": "spegnere",
+          "fr": "éteindre"
+        }
+      ],
+      "questions": [
+        {
+          "q": "A che ora guardano il telegiornale?",
+          "options": [
+            "Alle sei",
+            "Alle otto",
+            "Alle dieci"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa dice il nonno dei politici?",
+          "options": [
+            "Che erano più onesti",
+            "Che sono bravi",
+            "Che parlano troppo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Perché Chiara va in camera?",
+          "options": [
+            "Ha sonno",
+            "Deve ripassare per l'esame",
+            "Vuole telefonare"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "s31",
+      "after": "c_congiuntivo",
+      "level": "B1+",
+      "title": "Spero che tu venga",
+      "titleFr": "J'espère que tu viendras",
+      "paragraphs": [
+        {
+          "it": "Sara organizza una festa per i suoi trent'anni. Spera che tutti i suoi amici vengano, ma pensa che Paolo sia troppo occupato.",
+          "fr": "Sara organise une fête pour ses trente ans. Elle espère que tous ses amis viendront, mais pense que Paolo est trop occupé."
+        },
+        {
+          "it": "« Credo che tu abbia ragione », dice la sua amica Lucia. « Però è possibile che lui trovi un'ora libera. Dai, telefonagli! »",
+          "fr": "« Je crois que tu as raison », dit son amie Lucia. « Mais il est possible qu'il trouve une heure de libre. Allez, téléphone-lui ! »"
+        },
+        {
+          "it": "Sara chiama Paolo. Lui risponde: « Voglio che tu sappia che ci sarò! Non importa che io arrivi tardi, l'importante è esserci. »",
+          "fr": "Sara appelle Paolo. Il répond : « Je veux que tu saches que je serai là ! Peu importe que j'arrive tard, l'important est d'être là. »"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "organizzare",
+          "fr": "organiser"
+        },
+        {
+          "it": "sperare",
+          "fr": "espérer"
+        },
+        {
+          "it": "occupato",
+          "fr": "occupé"
+        },
+        {
+          "it": "avere ragione",
+          "fr": "avoir raison"
+        },
+        {
+          "it": "è possibile che",
+          "fr": "il est possible que"
+        },
+        {
+          "it": "l'importante",
+          "fr": "l'essentiel"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Per che cosa è la festa?",
+          "options": [
+            "Per un matrimonio",
+            "Per i trent'anni di Sara",
+            "Per Natale"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa pensa Sara di Paolo?",
+          "options": [
+            "Che sia troppo occupato",
+            "Che sia malato",
+            "Che sia arrabbiato"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa promette Paolo?",
+          "options": [
+            "Che non verrà",
+            "Che arriverà presto",
+            "Che ci sarà, anche in ritardo"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "after": "g_congiuntivo",
+      "level": "B1+",
+      "title": "Lo sciopero",
+      "titleFr": "La grève",
+      "paragraphs": [
+        {
+          "it": "Domani c'è uno sciopero dei treni. Il giornale dice che i lavoratori chiedono stipendi più giusti. Penso che abbiano ragione, ma devo andare a Torino per lavoro!",
+          "fr": "Demain, il y a une grève des trains. Le journal dit que les travailleurs demandent des salaires plus justes. Je pense qu'ils ont raison, mais je dois aller à Turin pour le travail !"
+        },
+        {
+          "it": "Il mio collega mi consiglia di prendere la macchina. Credo che sia una buona idea, anche se temo che ci sia molto traffico in autostrada.",
+          "fr": "Mon collègue me conseille de prendre la voiture. Je crois que c'est une bonne idée, même si je crains qu'il y ait beaucoup de circulation sur l'autoroute."
+        },
+        {
+          "it": "Alla fine decido di lavorare da casa. Il capo vuole che io partecipi alla riunione in videochiamata. È strano, ma almeno posso bere il caffè in pigiama.",
+          "fr": "Finalement, je décide de travailler de chez moi. Le chef veut que je participe à la réunion en visio. C'est étrange, mais au moins je peux boire mon café en pyjama."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "il lavoratore",
+          "fr": "le travailleur"
+        },
+        {
+          "it": "giusto",
+          "fr": "juste"
+        },
+        {
+          "it": "avere ragione",
+          "fr": "avoir raison"
+        },
+        {
+          "it": "consigliare",
+          "fr": "conseiller"
+        },
+        {
+          "it": "anche se",
+          "fr": "même si"
+        },
+        {
+          "it": "temere",
+          "fr": "craindre"
+        },
+        {
+          "it": "il traffico",
+          "fr": "la circulation"
+        },
+        {
+          "it": "la videochiamata",
+          "fr": "la visio"
+        },
+        {
+          "it": "strano",
+          "fr": "étrange"
+        },
+        {
+          "it": "almeno",
+          "fr": "au moins"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Che cosa chiedono i lavoratori?",
+          "options": [
+            "Più vacanze",
+            "Stipendi più giusti",
+            "Treni nuovi"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa consiglia il collega?",
+          "options": [
+            "Di prendere la macchina",
+            "Di restare a letto",
+            "Di prendere l'aereo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa decide di fare il narratore?",
+          "options": [
+            "Andare a Torino in autobus",
+            "Lavorare da casa",
+            "Chiamare il capo"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "s32",
+      "after": "connettori",
+      "level": "B1+",
+      "title": "Perché sono in ritardo",
+      "titleFr": "Pourquoi je suis en retard",
+      "paragraphs": [
+        {
+          "it": "« Scusa il ritardo! » dice Giulia entrando nel bar. « Non è colpa mia: prima l'autobus non è arrivato, poi ho perso le chiavi, e infine ha cominciato a piovere. »",
+          "fr": "« Excuse-moi pour le retard ! » dit Giulia en entrant dans le bar. « Ce n'est pas ma faute : d'abord le bus n'est pas arrivé, ensuite j'ai perdu mes clés, et enfin il s'est mis à pleuvoir. »"
+        },
+        {
+          "it": "Marta ride: « Però ti ho aspettata anche se avevo fame. Quindi adesso offri tu! » Giulia accetta, benché abbia pochi soldi.",
+          "fr": "Marta rit : « Mais je t'ai attendue même si j'avais faim. Donc maintenant c'est toi qui offres ! » Giulia accepte, bien qu'elle ait peu d'argent."
+        },
+        {
+          "it": "Mentre bevono il caffè, parlano del weekend. Ma appena arriva il conto, Giulia si accorge che il portafoglio è rimasto a casa!",
+          "fr": "Pendant qu'elles boivent le café, elles parlent du week-end. Mais dès que l'addition arrive, Giulia s'aperçoit que son portefeuille est resté à la maison !"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "il ritardo",
+          "fr": "le retard"
+        },
+        {
+          "it": "la colpa",
+          "fr": "la faute"
+        },
+        {
+          "it": "infine",
+          "fr": "enfin"
+        },
+        {
+          "it": "anche se",
+          "fr": "même si"
+        },
+        {
+          "it": "quindi",
+          "fr": "donc"
+        },
+        {
+          "it": "mentre",
+          "fr": "pendant que"
+        },
+        {
+          "it": "appena",
+          "fr": "dès que"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Perché Giulia è in ritardo?",
+          "options": [
+            "Ha dormito troppo",
+            "Ha avuto vari problemi",
+            "Ha sbagliato strada"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Chi deve offrire?",
+          "options": [
+            "Marta",
+            "Giulia",
+            "Il barista"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa scopre Giulia alla fine?",
+          "options": [
+            "Ha dimenticato il portafoglio",
+            "Ha perso il telefono",
+            "Ha perso l'autobus"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "after": "verbi2",
+      "level": "B1+",
+      "title": "Una mattina storta",
+      "titleFr": "Une matinée de travers",
+      "paragraphs": [
+        {
+          "it": "Stamattina mi sono svegliato tardi perché la sveglia non ha suonato. Mi sono alzato di corsa, mi sono vestito al buio e sono uscito senza fare colazione.",
+          "fr": "Ce matin, je me suis réveillé tard parce que le réveil n'a pas sonné. Je me suis levé en vitesse, habillé dans le noir, et je suis sorti sans petit-déjeuner."
+        },
+        {
+          "it": "Alla fermata ho aspettato l'autobus per venti minuti, però non è arrivato. Allora ho cercato un taxi, ma ero al verde: nel portafoglio avevo solo due euro!",
+          "fr": "À l'arrêt, j'ai attendu le bus vingt minutes, mais il n'est pas venu. Alors j'ai cherché un taxi, mais j'étais fauché : je n'avais que deux euros dans mon portefeuille !"
+        },
+        {
+          "it": "Quando finalmente sono arrivato in ufficio, la mia collega mi ha guardato e ha riso: avevo una scarpa nera e una marrone. Che giornata!",
+          "fr": "Quand je suis enfin arrivé au bureau, ma collègue m'a regardé et a ri : j'avais une chaussure noire et une marron. Quelle journée !"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "storta",
+          "fr": "de travers"
+        },
+        {
+          "it": "la sveglia",
+          "fr": "le réveil"
+        },
+        {
+          "it": "di corsa",
+          "fr": "en vitesse"
+        },
+        {
+          "it": "al buio",
+          "fr": "dans le noir"
+        },
+        {
+          "it": "senza",
+          "fr": "sans"
+        },
+        {
+          "it": "la fermata",
+          "fr": "l'arrêt"
+        },
+        {
+          "it": "essere al verde",
+          "fr": "être fauché"
+        },
+        {
+          "it": "il portafoglio",
+          "fr": "le portefeuille"
+        },
+        {
+          "it": "finalmente",
+          "fr": "enfin"
+        },
+        {
+          "it": "la scarpa",
+          "fr": "la chaussure"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Perché il narratore si è svegliato tardi?",
+          "options": [
+            "La sveglia non ha suonato",
+            "Era malato",
+            "Ha lavorato tutta la notte"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Perché non ha preso un taxi?",
+          "options": [
+            "Non c'erano taxi",
+            "Aveva solo due euro",
+            "L'ufficio era vicino"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Perché la collega ha riso?",
+          "options": [
+            "Aveva due scarpe diverse",
+            "Era in pigiama",
+            "È arrivato in bicicletta"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "s33",
+      "after": "modi",
+      "level": "B1+",
+      "title": "Una giornata no",
+      "titleFr": "Une journée pourrie",
+      "paragraphs": [
+        {
+          "it": "Oggi tutto va storto. Mi sveglio tardi, e il caffè mi cade sul tavolo: sono proprio senza fortuna. In ufficio il capo mi dice: « Ti ho aspettato per un'ora! »",
+          "fr": "Aujourd'hui, tout va de travers. Je me réveille tard, et le café me tombe sur la table : je n'ai vraiment pas de chance. Au bureau, le patron me dit : « Je t'ai attendu pendant une heure ! »"
+        },
+        {
+          "it": "Rispondo che il traffico era terribile, ma lui non ci crede. Un collega mi fa l'occhiolino: « Non preoccuparti, in bocca al lupo per la riunione! »",
+          "fr": "Je réponds que la circulation était terrible, mais il n'y croit pas. Un collègue me fait un clin d'œil : « Ne t'inquiète pas, bonne chance pour la réunion ! »"
+        },
+        {
+          "it": "La riunione va benissimo, invece. La sera, a casa, mi dico che dopo la pioggia viene sempre il sereno.",
+          "fr": "La réunion se passe très bien, au contraire. Le soir, à la maison, je me dis qu'après la pluie vient toujours le beau temps."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "andare storto",
+          "fr": "mal tourner"
+        },
+        {
+          "it": "il capo",
+          "fr": "le patron"
+        },
+        {
+          "it": "fare l'occhiolino",
+          "fr": "faire un clin d'œil"
+        },
+        {
+          "it": "in bocca al lupo",
+          "fr": "bonne chance"
+        },
+        {
+          "it": "invece",
+          "fr": "au contraire"
+        },
+        {
+          "it": "il sereno",
+          "fr": "le beau temps"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Che cosa succede la mattina?",
+          "options": [
+            "Il caffè cade sul tavolo",
+            "Perde l'autobus",
+            "Vince la lotteria"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa dice il collega?",
+          "options": [
+            "Che il capo è arrabbiato",
+            "In bocca al lupo",
+            "Che la riunione è annullata"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Com'è la riunione?",
+          "options": [
+            "Un disastro",
+            "Molto lunga",
+            "Va benissimo"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s34",
+      "after": "verbi_avanzati",
+      "level": "B2",
+      "title": "Il nuovo direttore",
+      "titleFr": "Le nouveau directeur",
+      "paragraphs": [
+        {
+          "it": "Quando il nuovo direttore è arrivato, tutti si sono chiesti se avrebbe mantenuto le promesse fatte durante il colloquio. Ha subito convocato una riunione per illustrare il suo piano.",
+          "fr": "Quand le nouveau directeur est arrivé, tout le monde s'est demandé s'il tiendrait les promesses faites lors de l'entretien. Il a tout de suite convoqué une réunion pour exposer son plan."
+        },
+        {
+          "it": "Ha proposto di ridurre le spese, di migliorare la comunicazione e di coinvolgere i dipendenti nelle decisioni. Alcuni hanno approvato, altri hanno espresso dei dubbi.",
+          "fr": "Il a proposé de réduire les dépenses, d'améliorer la communication et d'impliquer les employés dans les décisions. Certains ont approuvé, d'autres ont exprimé des doutes."
+        },
+        {
+          "it": "Dopo sei mesi, i risultati sono evidenti: l'azienda ha raggiunto gli obiettivi e il clima è cambiato. Nessuno rimpiange il vecchio direttore.",
+          "fr": "Après six mois, les résultats sont évidents : l'entreprise a atteint ses objectifs et le climat a changé. Personne ne regrette l'ancien directeur."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "mantenere",
+          "fr": "tenir"
+        },
+        {
+          "it": "convocare",
+          "fr": "convoquer"
+        },
+        {
+          "it": "illustrare",
+          "fr": "exposer"
+        },
+        {
+          "it": "ridurre",
+          "fr": "réduire"
+        },
+        {
+          "it": "coinvolgere",
+          "fr": "impliquer"
+        },
+        {
+          "it": "raggiungere",
+          "fr": "atteindre"
+        },
+        {
+          "it": "rimpiangere",
+          "fr": "regretter"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Che cosa fa subito il direttore?",
+          "options": [
+            "Convoca una riunione",
+            "Licenzia tutti",
+            "Parte in vacanza"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa propone?",
+          "options": [
+            "Di aumentare le spese",
+            "Di ridurre le spese e migliorare la comunicazione",
+            "Di chiudere l'azienda"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa succede dopo sei mesi?",
+          "options": [
+            "Nessun cambiamento",
+            "I dipendenti scioperano",
+            "L'azienda raggiunge gli obiettivi"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s35",
+      "after": "aggettivi",
+      "level": "B2",
+      "title": "Due gemelli diversi",
+      "titleFr": "Deux jumeaux différents",
+      "paragraphs": [
+        {
+          "it": "Matteo e Michele sono gemelli, ma non potrebbero essere più diversi. Matteo è socievole e spontaneo; Michele, invece, è timido e riservato.",
+          "fr": "Matteo et Michele sont jumeaux, mais ils ne pourraient pas être plus différents. Matteo est sociable et spontané ; Michele, au contraire, est timide et réservé."
+        },
+        {
+          "it": "Matteo ama le feste e fa amicizia con chiunque; Michele preferisce un libro e una tazza di tè. Anche i loro voti a scuola sono diversi: Matteo è disordinato, Michele è molto meticoloso.",
+          "fr": "Matteo aime les fêtes et se fait des amis avec n'importe qui ; Michele préfère un livre et une tasse de thé. Leurs notes à l'école sont aussi différentes : Matteo est désordonné, Michele est très méticuleux."
+        },
+        {
+          "it": "Eppure si completano: quando Matteo è nei guai, Michele è paziente e lo aiuta; quando Michele è triste, Matteo lo fa ridere.",
+          "fr": "Pourtant, ils se complètent : quand Matteo a des ennuis, Michele est patient et l'aide ; quand Michele est triste, Matteo le fait rire."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "socievole",
+          "fr": "sociable"
+        },
+        {
+          "it": "riservato",
+          "fr": "réservé"
+        },
+        {
+          "it": "chiunque",
+          "fr": "n'importe qui"
+        },
+        {
+          "it": "disordinato",
+          "fr": "désordonné"
+        },
+        {
+          "it": "meticoloso",
+          "fr": "méticuleux"
+        },
+        {
+          "it": "eppure",
+          "fr": "pourtant"
+        },
+        {
+          "it": "essere nei guai",
+          "fr": "avoir des ennuis"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Com'è Matteo?",
+          "options": [
+            "Timido",
+            "Socievole e spontaneo",
+            "Silenzioso"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa preferisce Michele?",
+          "options": [
+            "Un libro e una tazza di tè",
+            "Le feste",
+            "Il calcio"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Come si aiutano i gemelli?",
+          "options": [
+            "Non si aiutano",
+            "Con i soldi",
+            "Si completano a vicenda"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "after": "c_remoto",
+      "level": "B2",
+      "title": "La volpe e il corvo",
+      "titleFr": "Le renard et le corbeau",
+      "paragraphs": [
+        {
+          "it": "Un giorno un corvo trovò un pezzo di formaggio e volò sul ramo di un albero per mangiarlo in pace.",
+          "fr": "Un jour, un corbeau trouva un morceau de fromage et s'envola sur la branche d'un arbre pour le manger en paix."
+        },
+        {
+          "it": "Una volpe affamata lo vide e si avvicinò. «Che piume splendide hai!», disse con voce dolce. «Se la tua voce è bella come le tue piume, sei certamente il re del bosco.»",
+          "fr": "Un renard affamé le vit et s'approcha. « Quelles plumes splendides ! » dit-il d'une voix douce. « Si ta voix est aussi belle que tes plumes, tu es sûrement le roi de la forêt. »"
+        },
+        {
+          "it": "Il corvo, orgoglioso, aprì il becco per cantare, e il formaggio cadde. La volpe lo prese al volo e se ne andò ridendo: «Impara che ogni adulatore vive alle spalle di chi lo ascolta.»",
+          "fr": "Le corbeau, fier, ouvrit le bec pour chanter, et le fromage tomba. Le renard l'attrapa au vol et s'en alla en riant : « Apprends que tout flatteur vit aux dépens de celui qui l'écoute. »"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "il corvo",
+          "fr": "le corbeau"
+        },
+        {
+          "it": "il pezzo",
+          "fr": "le morceau"
+        },
+        {
+          "it": "volò",
+          "fr": "s'envola"
+        },
+        {
+          "it": "il ramo",
+          "fr": "la branche"
+        },
+        {
+          "it": "la volpe",
+          "fr": "le renard"
+        },
+        {
+          "it": "affamato",
+          "fr": "affamé"
+        },
+        {
+          "it": "si avvicinò",
+          "fr": "s'approcha"
+        },
+        {
+          "it": "la piuma",
+          "fr": "la plume"
+        },
+        {
+          "it": "il becco",
+          "fr": "le bec"
+        },
+        {
+          "it": "cadde",
+          "fr": "tomba"
+        },
+        {
+          "it": "al volo",
+          "fr": "au vol"
+        },
+        {
+          "it": "l'adulatore",
+          "fr": "le flatteur"
+        },
+        {
+          "it": "alle spalle di",
+          "fr": "aux dépens de"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Che cosa aveva il corvo?",
+          "options": [
+            "Un pezzo di pane",
+            "Un pezzo di formaggio",
+            "Un pesce"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa fece la volpe per avere il formaggio?",
+          "options": [
+            "Attaccò il corvo",
+            "Lodò le piume e la voce del corvo",
+            "Salì sull'albero"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Perché il formaggio cadde?",
+          "options": [
+            "Il corvo aprì il becco per cantare",
+            "Il ramo si ruppe",
+            "Il vento era forte"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "s36",
+      "after": "economia",
+      "level": "B2",
+      "title": "Il budget di famiglia",
+      "titleFr": "Le budget de la famille",
+      "paragraphs": [
+        {
+          "it": "Ogni primo del mese Elisa e suo marito si siedono al tavolo con il computer e controllano le spese. Lo stipendio di lui e quello di lei vanno sullo stesso conto.",
+          "fr": "Chaque premier du mois, Elisa et son mari s'assoient à la table avec l'ordinateur et vérifient les dépenses. Le salaire de l'un et celui de l'autre vont sur le même compte."
+        },
+        {
+          "it": "L'affitto costa novecento euro, le bollette circa centoventi. Quest'anno i prezzi sono aumentati e hanno dovuto tagliare le spese inutili, come gli abbonamenti che non usavano.",
+          "fr": "Le loyer coûte neuf cents euros, les factures environ cent vingt. Cette année, les prix ont augmenté et ils ont dû couper les dépenses inutiles, comme les abonnements qu'ils n'utilisaient pas."
+        },
+        {
+          "it": "Alla fine del mese, quello che resta va in un fondo di risparmio. « Un giorno compreremo una casa tutta nostra », dice Elisa.",
+          "fr": "À la fin du mois, ce qui reste va dans un fonds d'épargne. « Un jour, nous achèterons une maison à nous », dit Elisa."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "lo stipendio",
+          "fr": "le salaire"
+        },
+        {
+          "it": "l'affitto",
+          "fr": "le loyer"
+        },
+        {
+          "it": "la bolletta",
+          "fr": "la facture"
+        },
+        {
+          "it": "tagliare",
+          "fr": "couper"
+        },
+        {
+          "it": "l'abbonamento",
+          "fr": "l'abonnement"
+        },
+        {
+          "it": "il risparmio",
+          "fr": "l'épargne"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quando controllano le spese?",
+          "options": [
+            "Ogni giorno",
+            "Ogni primo del mese",
+            "Ogni anno"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa hanno tagliato?",
+          "options": [
+            "Il cibo",
+            "Il riscaldamento",
+            "Gli abbonamenti inutili"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Dove va quello che resta?",
+          "options": [
+            "In un fondo di risparmio",
+            "In vacanza",
+            "Alla banca di un amico"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "after": "salute",
+      "level": "B2",
+      "title": "Al pronto soccorso",
+      "titleFr": "Aux urgences",
+      "paragraphs": [
+        {
+          "it": "Sabato sera Giorgio si è tagliato il dito mentre affettava il pane. Il taglio era profondo e sanguinava molto, così sua moglie l'ha accompagnato al pronto soccorso.",
+          "fr": "Samedi soir, Giorgio s'est coupé le doigt en tranchant le pain. La coupure était profonde et saignait beaucoup, alors sa femme l'a accompagné aux urgences."
+        },
+        {
+          "it": "Hanno aspettato tre ore in sala d'attesa, tra bambini con la febbre e anziani con la tosse. Finalmente un'infermiera gli ha fatto tre punti e una puntura contro il tetano.",
+          "fr": "Ils ont attendu trois heures en salle d'attente, entre des enfants fiévreux et des personnes âgées qui toussaient. Enfin, une infirmière lui a fait trois points de suture et un vaccin contre le tétanos."
+        },
+        {
+          "it": "«Se avesse usato il tagliere, non sarebbe successo», ha detto il medico. Giorgio ha promesso che d'ora in poi cucinerà con più attenzione. Sua moglie non ci crede molto.",
+          "fr": "« Si vous aviez utilisé la planche à découper, ce ne serait pas arrivé », a dit le médecin. Giorgio a promis de cuisiner désormais avec plus d'attention. Sa femme n'y croit pas trop."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "tagliarsi",
+          "fr": "se couper"
+        },
+        {
+          "it": "il dito",
+          "fr": "le doigt"
+        },
+        {
+          "it": "affettare",
+          "fr": "trancher"
+        },
+        {
+          "it": "sanguinare",
+          "fr": "saigner"
+        },
+        {
+          "it": "così",
+          "fr": "alors"
+        },
+        {
+          "it": "la sala d'attesa",
+          "fr": "la salle d'attente"
+        },
+        {
+          "it": "gli anziani",
+          "fr": "les personnes âgées"
+        },
+        {
+          "it": "i punti",
+          "fr": "les points de suture"
+        },
+        {
+          "it": "il tagliere",
+          "fr": "la planche à découper"
+        },
+        {
+          "it": "succedere",
+          "fr": "arriver (se produire)"
+        },
+        {
+          "it": "d'ora in poi",
+          "fr": "désormais"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Come si è fatto male Giorgio?",
+          "options": [
+            "È caduto dalle scale",
+            "Si è tagliato affettando il pane",
+            "Si è bruciato in cucina"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Quanto tempo hanno aspettato?",
+          "options": [
+            "Un'ora",
+            "Tre ore",
+            "Tutta la notte"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa ha detto il medico?",
+          "options": [
+            "Che doveva usare il tagliere",
+            "Che doveva restare in ospedale",
+            "Che non era niente"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "s37",
+      "after": "g_ipotetico",
+      "level": "B2",
+      "title": "Se avessi un milione",
+      "titleFr": "Si j'avais un million",
+      "paragraphs": [
+        {
+          "it": "« Se avessi un milione di euro, cosa faresti? » chiede Nicola al suo amico. Dario ci pensa un po' e poi risponde: « Mi comprerei una barca e girerei il mondo. »",
+          "fr": "« Si tu avais un million d'euros, que ferais-tu ? » demande Nicola à son ami. Dario y réfléchit un peu puis répond : « Je m'achèterais un bateau et je ferais le tour du monde. »"
+        },
+        {
+          "it": "« Io invece smetterei di lavorare », dice Nicola, « ma se non lavorassi mi annoierei. Probabilmente aprirei un piccolo ristorante. »",
+          "fr": "« Moi, en revanche, j'arrêterais de travailler », dit Nicola, « mais si je ne travaillais pas, je m'ennuierais. Probablement, j'ouvrirais un petit restaurant. »"
+        },
+        {
+          "it": "Se avessero saputo prima che quel biglietto era vincente, oggi sarebbero ricchi. Invece l'hanno buttato via. Ora ridono: « Se solo avessimo guardato! »",
+          "fr": "S'ils avaient su avant que ce billet était gagnant, ils seraient riches aujourd'hui. Mais ils l'ont jeté. Maintenant ils rient : « Si seulement nous avions regardé ! »"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "cosa faresti?",
+          "fr": "que ferais-tu ?"
+        },
+        {
+          "it": "girare il mondo",
+          "fr": "faire le tour du monde"
+        },
+        {
+          "it": "annoiarsi",
+          "fr": "s'ennuyer"
+        },
+        {
+          "it": "aprire",
+          "fr": "ouvrir"
+        },
+        {
+          "it": "vincente",
+          "fr": "gagnant"
+        },
+        {
+          "it": "buttare via",
+          "fr": "jeter"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Che cosa farebbe Dario con un milione?",
+          "options": [
+            "Comprerebbe una barca",
+            "Aprirebbe un ristorante",
+            "Smetterebbe di lavorare"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa farebbe Nicola?",
+          "options": [
+            "Aprirebbe un ristorante",
+            "Comprerebbe una casa",
+            "Girerebbe il mondo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Perché non sono ricchi?",
+          "options": [
+            "Hanno perso il lavoro",
+            "Hanno buttato via il biglietto vincente",
+            "Hanno speso tutto"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "s38",
+      "after": "cucina",
+      "level": "B2",
+      "title": "La ricetta della nonna",
+      "titleFr": "La recette de la grand-mère",
+      "paragraphs": [
+        {
+          "it": "Per fare il ragù come lo faceva mia nonna, ci vogliono pazienza e ingredienti freschi. Si comincia tritando la cipolla, la carota e il sedano.",
+          "fr": "Pour faire le ragù comme le faisait ma grand-mère, il faut de la patience et des ingrédients frais. On commence en hachant l'oignon, la carotte et le céleri."
+        },
+        {
+          "it": "Poi si fa soffriggere il tutto in una pentola con un filo d'olio. Si aggiunge la carne macinata, si sfuma con un bicchiere di vino rosso e si lascia cuocere a fuoco lento.",
+          "fr": "Ensuite on fait revenir le tout dans une casserole avec un filet d'huile. On ajoute la viande hachée, on déglace avec un verre de vin rouge et on laisse cuire à feu doux."
+        },
+        {
+          "it": "Dopo due ore si aggiusta di sale e si aggiunge la salsa di pomodoro. La nonna diceva sempre: « Il segreto è il tempo, non c'è fretta! »",
+          "fr": "Après deux heures, on rectifie le sel et on ajoute la sauce tomate. La grand-mère disait toujours : « Le secret, c'est le temps, il n'y a pas de hâte ! »"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "tritare",
+          "fr": "hacher"
+        },
+        {
+          "it": "il sedano",
+          "fr": "le céleri"
+        },
+        {
+          "it": "soffriggere",
+          "fr": "faire revenir"
+        },
+        {
+          "it": "la carne macinata",
+          "fr": "la viande hachée"
+        },
+        {
+          "it": "sfumare",
+          "fr": "déglacer"
+        },
+        {
+          "it": "a fuoco lento",
+          "fr": "à feu doux"
+        },
+        {
+          "it": "la fretta",
+          "fr": "la hâte"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Che cosa si trita all'inizio?",
+          "options": [
+            "Cipolla, carota e sedano",
+            "Pomodori",
+            "Carne"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Con che cosa si sfuma?",
+          "options": [
+            "Con l'acqua",
+            "Con il vino rosso",
+            "Con l'aceto"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Qual è il segreto secondo la nonna?",
+          "options": [
+            "Il sale",
+            "La carne",
+            "Il tempo"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "after": "casa2",
+      "level": "B2",
+      "title": "Il trasloco",
+      "titleFr": "Le déménagement",
+      "paragraphs": [
+        {
+          "it": "Dopo cinque anni in affitto, Laura e Pietro hanno finalmente comprato un appartamento, grazie a un mutuo di vent'anni. Il trasloco, però, si è rivelato un'avventura.",
+          "fr": "Après cinq ans en location, Laura et Pietro ont enfin acheté un appartement, grâce à un prêt de vingt ans. Le déménagement, pourtant, s'est révélé une aventure."
+        },
+        {
+          "it": "Il primo giorno la lavatrice non entrava in bagno, il rubinetto della cucina perdeva acqua e il vicino del piano di sopra ha cominciato a fare lavori alle sette di mattina.",
+          "fr": "Le premier jour, la machine à laver ne rentrait pas dans la salle de bains, le robinet de la cuisine fuyait et le voisin du dessus a commencé des travaux à sept heures du matin."
+        },
+        {
+          "it": "Pietro, che non sa nemmeno cambiare una lampadina, ha voluto riparare tutto da solo. Risultato: hanno dovuto chiamare l'idraulico, e il conto è stato salatissimo. «Ma almeno è casa nostra», sorride Laura.",
+          "fr": "Pietro, qui ne sait même pas changer une ampoule, a voulu tout réparer seul. Résultat : ils ont dû appeler le plombier, et la note a été très salée. « Mais au moins, c'est chez nous », sourit Laura."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "in affitto",
+          "fr": "en location"
+        },
+        {
+          "it": "rivelarsi",
+          "fr": "se révéler"
+        },
+        {
+          "it": "perdere acqua",
+          "fr": "fuir"
+        },
+        {
+          "it": "il vicino",
+          "fr": "le voisin"
+        },
+        {
+          "it": "il piano di sopra",
+          "fr": "l'étage du dessus"
+        },
+        {
+          "it": "i lavori",
+          "fr": "les travaux"
+        },
+        {
+          "it": "nemmeno",
+          "fr": "même pas"
+        },
+        {
+          "it": "la lampadina",
+          "fr": "l'ampoule"
+        },
+        {
+          "it": "riparare",
+          "fr": "réparer"
+        },
+        {
+          "it": "l'idraulico",
+          "fr": "le plombier"
+        },
+        {
+          "it": "il conto",
+          "fr": "la note"
+        },
+        {
+          "it": "salato",
+          "fr": "salé (cher)"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Come hanno comprato l'appartamento?",
+          "options": [
+            "Con un mutuo",
+            "Con una vincita alla lotteria",
+            "Con l'aiuto dei genitori"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Quale problema c'era in cucina?",
+          "options": [
+            "Il forno non funzionava",
+            "Il rubinetto perdeva acqua",
+            "La finestra era rotta"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Chi hanno dovuto chiamare?",
+          "options": [
+            "L'elettricista",
+            "L'idraulico",
+            "Il proprietario"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "s39",
+      "after": "c_cong_imperfetto",
+      "level": "B2+",
+      "title": "Come se niente fosse",
+      "titleFr": "Comme si de rien n'était",
+      "paragraphs": [
+        {
+          "it": "Giorgio si comporta come se niente fosse successo, ma Elena sa che non è vero. Se fosse stato sincero, le avrebbe detto della lettera.",
+          "fr": "Giorgio se comporte comme si rien ne s'était passé, mais Elena sait que ce n'est pas vrai. S'il avait été sincère, il lui aurait parlé de la lettre."
+        },
+        {
+          "it": "« Vorrei che tu mi dicessi la verità », gli dice lei. « Non pretendo che tu sia perfetto, ma speravo che avessi fiducia in me. »",
+          "fr": "« Je voudrais que tu me dises la vérité », lui dit-elle. « Je ne prétends pas que tu sois parfait, mais j'espérais que tu aies confiance en moi. »"
+        },
+        {
+          "it": "Giorgio abbassa lo sguardo. « Avevo paura che ti arrabbiassi. Se tu fossi stata al mio posto, che cosa avresti fatto? » Elena sospira: non ha una risposta.",
+          "fr": "Giorgio baisse les yeux. « J'avais peur que tu te fâches. Si tu avais été à ma place, qu'aurais-tu fait ? » Elena soupire : elle n'a pas de réponse."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "comportarsi",
+          "fr": "se comporter"
+        },
+        {
+          "it": "sincero",
+          "fr": "sincère"
+        },
+        {
+          "it": "pretendere",
+          "fr": "prétendre"
+        },
+        {
+          "it": "abbassare lo sguardo",
+          "fr": "baisser les yeux"
+        },
+        {
+          "it": "arrabbiarsi",
+          "fr": "se fâcher"
+        },
+        {
+          "it": "sospirare",
+          "fr": "soupirer"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Di che cosa Elena è convinta?",
+          "options": [
+            "Che Giorgio le nasconde qualcosa",
+            "Che Giorgio è malato",
+            "Che Giorgio è partito"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa vorrebbe Elena?",
+          "options": [
+            "Dei soldi",
+            "Che Giorgio dica la verità",
+            "Una vacanza"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Perché Giorgio non ha parlato?",
+          "options": [
+            "Era distratto",
+            "Non ricordava",
+            "Aveva paura della sua reazione"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s40",
+      "after": "ambiente",
+      "level": "B2+",
+      "title": "La raccolta differenziata",
+      "titleFr": "Le tri sélectif",
+      "paragraphs": [
+        {
+          "it": "Nel nostro condominio abbiamo finalmente cominciato la raccolta differenziata. Ci sono quattro bidoni: carta, plastica, vetro e organico.",
+          "fr": "Dans notre immeuble, nous avons enfin commencé le tri sélectif. Il y a quatre bacs : papier, plastique, verre et organique."
+        },
+        {
+          "it": "All'inizio i vicini erano scettici: « Chi controllerà che tutti la facciano bene? » Ma dopo un mese i rifiuti indifferenziati erano diminuiti della metà.",
+          "fr": "Au début, les voisins étaient sceptiques : « Qui vérifiera que tout le monde le fait bien ? » Mais au bout d'un mois, les déchets non triés avaient diminué de moitié."
+        },
+        {
+          "it": "Per ridurre l'impronta ecologica, il comitato propone anche un orto sul tetto e pannelli solari. Se tutti collaborassero, il palazzo potrebbe diventare un esempio per il quartiere.",
+          "fr": "Pour réduire l'empreinte écologique, le comité propose aussi un potager sur le toit et des panneaux solaires. Si tout le monde collaborait, l'immeuble pourrait devenir un exemple pour le quartier."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "il bidone",
+          "fr": "le bac"
+        },
+        {
+          "it": "i rifiuti",
+          "fr": "les déchets"
+        },
+        {
+          "it": "scettico",
+          "fr": "sceptique"
+        },
+        {
+          "it": "diminuire",
+          "fr": "diminuer"
+        },
+        {
+          "it": "l'impronta ecologica",
+          "fr": "l'empreinte écologique"
+        },
+        {
+          "it": "i pannelli solari",
+          "fr": "les panneaux solaires"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quanti bidoni ci sono?",
+          "options": [
+            "Due",
+            "Tre",
+            "Quattro"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Che cosa è successo dopo un mese?",
+          "options": [
+            "I rifiuti indifferenziati sono diminuiti",
+            "I vicini hanno protestato",
+            "I bidoni sono spariti"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa propone il comitato?",
+          "options": [
+            "Un parcheggio",
+            "Un orto sul tetto e pannelli solari",
+            "Un nuovo bidone"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "s41",
+      "after": "astratto",
+      "level": "C1",
+      "title": "La libertà",
+      "titleFr": "La liberté",
+      "paragraphs": [
+        {
+          "it": "Che cos'è la libertà? Per alcuni è poter fare ciò che si vuole; per altri è la possibilità di scegliere senza paura. In ogni caso, nessuno vuole rinunciare ad essa.",
+          "fr": "Qu'est-ce que la liberté ? Pour certains, c'est pouvoir faire ce qu'on veut ; pour d'autres, c'est la possibilité de choisir sans peur. Dans tous les cas, personne ne veut y renoncer."
+        },
+        {
+          "it": "Il filosofo sostiene che la libertà comporta una responsabilità: ogni scelta ha delle conseguenze e non si può attribuire la colpa agli altri.",
+          "fr": "Le philosophe soutient que la liberté entraîne une responsabilité : chaque choix a des conséquences et on ne peut pas rejeter la faute sur les autres."
+        },
+        {
+          "it": "Eppure c'è un paradosso: troppe opzioni possono generare ansia. Forse la vera libertà non sta nella quantità di possibilità, ma nella consapevolezza con cui si sceglie.",
+          "fr": "Pourtant, il y a un paradoxe : trop d'options peuvent engendrer de l'anxiété. Peut-être que la vraie liberté ne réside pas dans la quantité de possibilités, mais dans la conscience avec laquelle on choisit."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "rinunciare",
+          "fr": "renoncer"
+        },
+        {
+          "it": "sostenere",
+          "fr": "soutenir"
+        },
+        {
+          "it": "comportare",
+          "fr": "entraîner"
+        },
+        {
+          "it": "la conseguenza",
+          "fr": "la conséquence"
+        },
+        {
+          "it": "il paradosso",
+          "fr": "le paradoxe"
+        },
+        {
+          "it": "la consapevolezza",
+          "fr": "la conscience"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Che cosa comporta la libertà secondo il filosofo?",
+          "options": [
+            "Una responsabilità",
+            "Più denaro",
+            "Meno scelte"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Quale paradosso c'è nel testo?",
+          "options": [
+            "Troppe opzioni possono creare ansia",
+            "La libertà è gratuita",
+            "Nessuno vuole scegliere"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Dove sta la vera libertà?",
+          "options": [
+            "Nelle leggi",
+            "Nella quantità di possibilità",
+            "Nella consapevolezza con cui si sceglie"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "after": "connettori2",
+      "level": "C1",
+      "title": "La scelta di Giulia",
+      "titleFr": "Le choix de Giulia",
+      "paragraphs": [
+        {
+          "it": "Giulia doveva scegliere tra due offerte di lavoro. La prima, a Milano, era ben pagata; la seconda, in un paesino della Puglia, offriva uno stipendio più basso, eppure le piaceva di più.",
+          "fr": "Giulia devait choisir entre deux offres d'emploi. La première, à Milan, était bien payée ; la seconde, dans un village des Pouilles, offrait un salaire plus bas, et pourtant elle lui plaisait davantage."
+        },
+        {
+          "it": "I suoi genitori avrebbero voluto che accettasse il posto a Milano, affinché avesse una carriera sicura. Benché capisse il loro punto di vista, Giulia sentiva che la vita in città sarebbe stata una sfida continua.",
+          "fr": "Ses parents auraient voulu qu'elle accepte le poste à Milan, pour qu'elle ait une carrière sûre. Bien qu'elle comprenne leur point de vue, Giulia sentait que la vie en ville serait un défi permanent."
+        },
+        {
+          "it": "Alla fine scelse la Puglia. Qualora si fosse pentita, si disse, avrebbe sempre potuto cambiare idea. Sei mesi dopo, guardando il mare dalla finestra, si rese conto di non avere alcun rimpianto.",
+          "fr": "Finalement, elle choisit les Pouilles. Si jamais elle le regrettait, se dit-elle, elle pourrait toujours changer d'avis. Six mois plus tard, en regardant la mer par la fenêtre, elle se rendit compte qu'elle n'avait aucun regret."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "scegliere",
+          "fr": "choisir"
+        },
+        {
+          "it": "l'offerta",
+          "fr": "l'offre"
+        },
+        {
+          "it": "il paesino",
+          "fr": "le petit village"
+        },
+        {
+          "it": "eppure",
+          "fr": "et pourtant"
+        },
+        {
+          "it": "affinché",
+          "fr": "afin que"
+        },
+        {
+          "it": "benché",
+          "fr": "bien que"
+        },
+        {
+          "it": "qualora",
+          "fr": "au cas où"
+        },
+        {
+          "it": "pentirsi",
+          "fr": "regretter"
+        },
+        {
+          "it": "cambiare idea",
+          "fr": "changer d'avis"
+        },
+        {
+          "it": "rendersi conto",
+          "fr": "se rendre compte"
+        },
+        {
+          "it": "il rimpianto",
+          "fr": "le regret"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quale offerta era meglio pagata?",
+          "options": [
+            "Quella di Milano",
+            "Quella in Puglia",
+            "Erano uguali"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa volevano i genitori?",
+          "options": [
+            "Che restasse a casa",
+            "Che accettasse il posto a Milano",
+            "Che studiasse ancora"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Come si sente Giulia sei mesi dopo?",
+          "options": [
+            "Si pente della scelta",
+            "Non ha alcun rimpianto",
+            "Vuole tornare a Milano"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "s42",
+      "after": "falsi_amici",
+      "level": "C1",
+      "title": "Un malinteso a Milano",
+      "titleFr": "Un malentendu à Milan",
+      "paragraphs": [
+        {
+          "it": "Pierre, un ragazzo francese, arriva a Milano per uno stage. Il primo giorno, il capo gli dice: « Domani abbiamo una conferenza importante. Ti prego di assistere. »",
+          "fr": "Pierre, un jeune Français, arrive à Milan pour un stage. Le premier jour, le patron lui dit : « Demain, nous avons une conférence importante. Je te prie d'y assister. »"
+        },
+        {
+          "it": "Pierre capisce « aider » e il giorno dopo si mette a preparare caffè e fotocopie per tutti. In realtà « assistere » significa « être présent ». Il capo ride: « Hai fatto un ottimo lavoro, ma non era questo! »",
+          "fr": "Pierre comprend « aider » et le lendemain se met à préparer des cafés et des photocopies pour tout le monde. En réalité, « assistere » signifie « être présent ». Le patron rit : « Tu as fait un excellent travail, mais ce n'était pas ça ! »"
+        },
+        {
+          "it": "Più tardi Pierre dice a una collega: « Ho comprato una camera nuova! » Lei lo guarda sorpresa: la « camera » italiana è una stanza, non un apparecchio per filmare! Pierre voleva dire « una telecamera ». Imparare l'italiano è un'avventura!",
+          "fr": "Plus tard, Pierre dit à une collègue : « J'ai acheté une caméra neuve ! » Elle le regarde, surprise : la « camera » italienne est une pièce, pas un appareil pour filmer ! Pierre voulait dire « una telecamera ». Apprendre l'italien est une aventure !"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "il malinteso",
+          "fr": "le malentendu"
+        },
+        {
+          "it": "lo stage",
+          "fr": "le stage"
+        },
+        {
+          "it": "assistere",
+          "fr": "assister (être présent)"
+        },
+        {
+          "it": "in realtà",
+          "fr": "en réalité"
+        },
+        {
+          "it": "la stanza",
+          "fr": "la pièce"
+        },
+        {
+          "it": "la telecamera",
+          "fr": "la caméra"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Che cosa capisce Pierre?",
+          "options": [
+            "Che deve aiutare",
+            "Che deve partire",
+            "Che è licenziato"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa significa « assistere » qui?",
+          "options": [
+            "Aiutare",
+            "Essere presente",
+            "Partire"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa significa « camera » in italiano?",
+          "options": [
+            "Una stanza",
+            "Un apparecchio per filmare",
+            "Un film"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "s43",
+      "after": "modi2",
+      "level": "C1",
+      "title": "Piove sul bagnato",
+      "titleFr": "Un malheur n'arrive jamais seul",
+      "paragraphs": [
+        {
+          "it": "Lorenzo ha perso il lavoro a marzo. Ad aprile gli si è rotta l'auto e a maggio il padrone di casa ha aumentato l'affitto: proprio come si dice, piove sul bagnato.",
+          "fr": "Lorenzo a perdu son travail en mars. En avril, sa voiture est tombée en panne et en mai, le propriétaire a augmenté le loyer : comme on dit, un malheur n'arrive jamais seul."
+        },
+        {
+          "it": "Gli amici cercano di consolarlo: « Non buttarti giù, chi la dura la vince! » Ma lui, con il morale a terra, non ha voglia di uscire.",
+          "fr": "Ses amis essaient de le consoler : « Ne te laisse pas abattre, qui persévère gagne ! » Mais lui, le moral à zéro, n'a pas envie de sortir."
+        },
+        {
+          "it": "Poi, a giugno, una telefonata: un'azienda lo vuole conoscere. Ottiene il posto e ride: « Meglio tardi che mai! » Gli amici brindano: dopo la tempesta, torna il sereno.",
+          "fr": "Puis, en juin, un coup de téléphone : une entreprise veut le rencontrer. Il obtient le poste et rit : « Mieux vaut tard que jamais ! » Ses amis trinquent : après la tempête, le beau temps revient."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "consolare",
+          "fr": "consoler"
+        },
+        {
+          "it": "buttarsi giù",
+          "fr": "se laisser abattre"
+        },
+        {
+          "it": "chi la dura la vince",
+          "fr": "qui persévère gagne"
+        },
+        {
+          "it": "avere il morale a terra",
+          "fr": "avoir le moral à zéro"
+        },
+        {
+          "it": "ottenere",
+          "fr": "obtenir"
+        },
+        {
+          "it": "brindare",
+          "fr": "trinquer"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Che cosa succede ad aprile?",
+          "options": [
+            "Si rompe l'auto",
+            "Perde il lavoro",
+            "Trova un lavoro"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa dicono gli amici?",
+          "options": [
+            "Di partire",
+            "Di non buttarsi giù",
+            "Di cambiare città"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Come finisce la storia?",
+          "options": [
+            "Lorenzo parte",
+            "Resta senza lavoro",
+            "Ottiene un posto"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s44",
+      "after": "viaggio",
+      "level": "B1",
+      "title": "All'aeroporto",
+      "titleFr": "À l'aéroport",
+      "paragraphs": [
+        {
+          "it": "Sono le cinque del mattino e Chiara è già all'aeroporto di Fiumicino. Fa la fila al check-in, consegna la valigia e riceve la carta d'imbarco.",
+          "fr": "Il est cinq heures du matin et Chiara est déjà à l'aéroport de Fiumicino. Elle fait la queue à l'enregistrement, dépose sa valise et reçoit sa carte d'embarquement."
+        },
+        {
+          "it": "Poi passa ai controlli di sicurezza. Deve togliere la cintura, le scarpe e il computer dalla borsa. Dietro di lei, un signore sbuffa: ha fretta, il suo volo parte tra quaranta minuti.",
+          "fr": "Ensuite, elle passe les contrôles de sécurité. Elle doit enlever sa ceinture, ses chaussures et l'ordinateur de son sac. Derrière elle, un monsieur soupire : il est pressé, son vol part dans quarante minutes."
+        },
+        {
+          "it": "Al gate, l'altoparlante annuncia un ritardo di mezz'ora. Chiara si siede, prende un caffè e guarda gli aerei dal finestrone. Finalmente può partire per le vacanze!",
+          "fr": "À la porte d'embarquement, le haut-parleur annonce un retard d'une demi-heure. Chiara s'assoit, prend un café et regarde les avions par la grande vitre. Enfin, elle peut partir en vacances !"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "la carta d'imbarco",
+          "fr": "la carte d'embarquement"
+        },
+        {
+          "it": "la valigia",
+          "fr": "la valise"
+        },
+        {
+          "it": "i controlli",
+          "fr": "les contrôles"
+        },
+        {
+          "it": "sbuffare",
+          "fr": "souffler (d'agacement)"
+        },
+        {
+          "it": "l'altoparlante",
+          "fr": "le haut-parleur"
+        },
+        {
+          "it": "il finestrone",
+          "fr": "la grande baie vitrée"
+        }
+      ],
+      "questions": [
+        {
+          "q": "A che ora arriva Chiara?",
+          "options": [
+            "Alle cinque del mattino",
+            "A mezzogiorno",
+            "Alle dieci"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa annuncia l'altoparlante?",
+          "options": [
+            "Un ritardo",
+            "Una cancellazione",
+            "Un cambio di gate"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa fa Chiara mentre aspetta?",
+          "options": [
+            "Dorme",
+            "Prende un caffè e guarda gli aerei",
+            "Fa shopping"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "after": "al_bar",
+      "level": "C1",
+      "title": "Aperitivo a Venezia",
+      "titleFr": "Apéritif à Venise",
+      "paragraphs": [
+        {
+          "it": "Arrivati a Venezia con un'ora di ritardo per colpa di una coincidenza persa, Anna e Tom hanno lasciato le valigie in ostello e sono corsi a fare l'aperitivo.",
+          "fr": "Arrivés à Venise avec une heure de retard à cause d'une correspondance ratée, Anna et Tom ont laissé leurs valises à l'auberge et ont couru prendre l'apéritif."
+        },
+        {
+          "it": "Al bancone di un bacaro, il cameriere li ha accolti con un sorriso: «Prendete uno spritz e assaggiate i cicchetti: quelli al baccalà sono i migliori. Pagate dopo, con calma!»",
+          "fr": "Au comptoir d'un bacaro, le serveur les a accueillis avec un sourire : « Prenez un spritz et goûtez les cicchetti : ceux à la morue sont les meilleurs. Vous paierez après, tranquillement ! »"
+        },
+        {
+          "it": "Tom, che parla poco italiano, ha ordinato «il piatto del giorno» credendo che fosse uno spuntino. È arrivato un enorme piatto di pasta al nero di seppia. L'ha mangiato tutto, con la bocca nera come l'inchiostro.",
+          "fr": "Tom, qui parle peu italien, a commandé « le plat du jour » en croyant que c'était un en-cas. Une énorme assiette de pâtes à l'encre de seiche est arrivée. Il a tout mangé, la bouche noire comme de l'encre."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "per colpa di",
+          "fr": "à cause de"
+        },
+        {
+          "it": "la valigia",
+          "fr": "la valise"
+        },
+        {
+          "it": "il bacaro",
+          "fr": "le bar à vin vénitien"
+        },
+        {
+          "it": "accogliere",
+          "fr": "accueillir"
+        },
+        {
+          "it": "assaggiare",
+          "fr": "goûter"
+        },
+        {
+          "it": "i cicchetti",
+          "fr": "les bouchées vénitiennes"
+        },
+        {
+          "it": "il baccalà",
+          "fr": "la morue"
+        },
+        {
+          "it": "lo spuntino",
+          "fr": "l'en-cas"
+        },
+        {
+          "it": "il nero di seppia",
+          "fr": "l'encre de seiche"
+        },
+        {
+          "it": "l'inchiostro",
+          "fr": "l'encre"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Perché sono arrivati in ritardo?",
+          "options": [
+            "Hanno perso una coincidenza",
+            "Hanno sbagliato città",
+            "L'aereo era in ritardo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa consiglia il cameriere?",
+          "options": [
+            "I cicchetti al baccalà",
+            "La pizza",
+            "Un caffè"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa ha ricevuto Tom?",
+          "options": [
+            "Un piccolo spuntino",
+            "Un piatto di pasta al nero di seppia",
+            "Un gelato"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "s46",
+      "after": "g_imperativo",
+      "level": "B1",
+      "title": "Segui le istruzioni",
+      "titleFr": "Suis les instructions",
+      "paragraphs": [
+        {
+          "it": "Elena lascia un biglietto per il nipote Tommaso: « Tommaso, svegliati alle otto! Fai colazione, lavati i denti e preparati per la scuola. Non dimenticare la merenda! »",
+          "fr": "Elena laisse un mot pour son neveu Tommaso : « Tommaso, réveille-toi à huit heures ! Prends ton petit-déjeuner, lave-toi les dents et prépare-toi pour l'école. N'oublie pas le goûter ! »"
+        },
+        {
+          "it": "Poi aggiunge: « Se suona il telefono, rispondi e di' che torno alle sei. Non aprire la porta agli sconosciuti. Se hai bisogno, chiamami! »",
+          "fr": "Puis elle ajoute : « Si le téléphone sonne, réponds et dis que je rentre à six heures. N'ouvre pas la porte aux inconnus. Si tu as besoin, appelle-moi ! »"
+        },
+        {
+          "it": "Quando torna a casa, Tommaso è davanti alla tv. « Spegni subito! » dice Elena ridendo. « Vieni qui, mostrami i compiti! »",
+          "fr": "Quand elle rentre, Tommaso est devant la télé. « Éteins tout de suite ! » dit Elena en riant. « Viens ici, montre-moi tes devoirs ! »"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "il nipote",
+          "fr": "le neveu / le petit-fils"
+        },
+        {
+          "it": "svegliarsi",
+          "fr": "se réveiller"
+        },
+        {
+          "it": "la merenda",
+          "fr": "le goûter"
+        },
+        {
+          "it": "lavarsi",
+          "fr": "se laver"
+        },
+        {
+          "it": "sconosciuti",
+          "fr": "inconnus"
+        },
+        {
+          "it": "spegnere",
+          "fr": "éteindre"
+        }
+      ],
+      "questions": [
+        {
+          "q": "A che ora deve svegliarsi Tommaso?",
+          "options": [
+            "Alle sette",
+            "Alle otto",
+            "Alle nove"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa non deve fare?",
+          "options": [
+            "Aprire la porta agli sconosciuti",
+            "Fare i compiti",
+            "Mangiare"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa fa Tommaso quando Elena torna?",
+          "options": [
+            "Dorme",
+            "Fa i compiti",
+            "Guarda la tv"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s45",
+      "after": "shopping",
+      "level": "B1",
+      "title": "I saldi",
+      "titleFr": "Les soldes",
+      "paragraphs": [
+        {
+          "it": "Sono arrivati i saldi e Federica non resiste. Entra in un negozio di abbigliamento e prova una giacca blu: è in offerta, scontata del trenta per cento.",
+          "fr": "Les soldes sont arrivés et Federica ne résiste pas. Elle entre dans un magasin de vêtements et essaie une veste bleue : elle est en promotion, avec trente pour cent de réduction."
+        },
+        {
+          "it": "« Mi sta un po' stretta », dice alla commessa. « Ha la taglia più grande? » — « Mi dispiace, è l'ultimo pezzo. Però abbiamo un modello simile in grigio. »",
+          "fr": "« Elle me serre un peu », dit-elle à la vendeuse. « Avez-vous la taille au-dessus ? » — « Je suis désolée, c'est la dernière pièce. Mais nous avons un modèle semblable en gris. »"
+        },
+        {
+          "it": "Federica prova la giacca grigia: le sta perfettamente. Alla cassa paga con la carta e chiede lo scontrino. Esce con due sacchetti: aveva detto che avrebbe comprato una sola cosa!",
+          "fr": "Federica essaie la veste grise : elle lui va parfaitement. À la caisse, elle paie par carte et demande le ticket. Elle sort avec deux sacs : elle avait dit qu'elle n'achèterait qu'une seule chose !"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "i saldi",
+          "fr": "les soldes"
+        },
+        {
+          "it": "scontato",
+          "fr": "réduit"
+        },
+        {
+          "it": "stretta",
+          "fr": "serrée"
+        },
+        {
+          "it": "la taglia",
+          "fr": "la taille"
+        },
+        {
+          "it": "lo scontrino",
+          "fr": "le ticket de caisse"
+        },
+        {
+          "it": "il sacchetto",
+          "fr": "le sac"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quanto è lo sconto?",
+          "options": [
+            "Il dieci per cento",
+            "Il trenta per cento",
+            "Il cinquanta per cento"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Perché la prima giacca non va bene?",
+          "options": [
+            "È troppo cara",
+            "È troppo stretta",
+            "È rovinata"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa fa Federica alla fine?",
+          "options": [
+            "Non compra niente",
+            "Compra solo una cosa",
+            "Compra più di quello che voleva"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s47",
+      "after": "c_trapassato",
+      "level": "B1+",
+      "title": "Non avevo capito",
+      "titleFr": "Je n'avais pas compris",
+      "paragraphs": [
+        {
+          "it": "Quando sono arrivata alla stazione, il treno era già partito. Avevo guardato l'orario due volte, ma avevo letto male: la partenza era alle 8:15, non alle 8:50.",
+          "fr": "Quand je suis arrivée à la gare, le train était déjà parti. J'avais regardé l'horaire deux fois, mais j'avais mal lu : le départ était à 8h15, pas à 8h50."
+        },
+        {
+          "it": "Ho chiamato mia sorella, che mi aveva avvertita: « Te l'avevo detto di controllare sul sito! » Aveva ragione, ma in quel momento non volevo ascoltarla.",
+          "fr": "J'ai appelé ma sœur, qui m'avait prévenue : « Je t'avais dit de vérifier sur le site ! » Elle avait raison, mais à ce moment-là je ne voulais pas l'écouter."
+        },
+        {
+          "it": "Ho preso il treno successivo. Quando sono arrivata a Bologna, la riunione era già cominciata e i miei colleghi avevano già deciso tutto. Non avevo capito che l'orario fosse così importante!",
+          "fr": "J'ai pris le train suivant. Quand je suis arrivée à Bologne, la réunion avait déjà commencé et mes collègues avaient déjà tout décidé. Je n'avais pas compris que l'horaire était si important !"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "la partenza",
+          "fr": "le départ"
+        },
+        {
+          "it": "avvertire",
+          "fr": "prévenir"
+        },
+        {
+          "it": "il sito",
+          "fr": "le site"
+        },
+        {
+          "it": "il successivo",
+          "fr": "le suivant"
+        },
+        {
+          "it": "già",
+          "fr": "déjà"
+        },
+        {
+          "it": "decidere",
+          "fr": "décider"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Perché ha perso il treno?",
+          "options": [
+            "Ha letto male l'orario",
+            "Si è svegliata tardi",
+            "Ha perso la strada"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa le aveva detto la sorella?",
+          "options": [
+            "Di partire presto",
+            "Di controllare sul sito",
+            "Di non andare"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa ha trovato a Bologna?",
+          "options": [
+            "La riunione già cominciata",
+            "Nessuno",
+            "Una festa"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "s48",
+      "after": "g_si_impersonale",
+      "level": "B1+",
+      "title": "Come si fa a Napoli",
+      "titleFr": "Comment on fait à Naples",
+      "paragraphs": [
+        {
+          "it": "A Napoli si mangia la pizza a qualsiasi ora. Si ordina al banco, si paga subito e si mangia in piedi, magari per strada.",
+          "fr": "À Naples, on mange la pizza à n'importe quelle heure. On commande au comptoir, on paie tout de suite et on mange debout, peut-être dans la rue."
+        },
+        {
+          "it": "Non si dice mai « pizza al coltello e forchetta »: si piega in quattro e si mangia con le mani. Si parla ad alta voce e si ride molto.",
+          "fr": "On ne dit jamais « pizza au couteau et à la fourchette » : on la plie en quatre et on la mange avec les mains. On parle fort et on rit beaucoup."
+        },
+        {
+          "it": "Se ci si perde, non bisogna preoccuparsi: si chiede a un passante e ci si ritrova subito. Qui si è accolti come amici, anche se non ci si conosce.",
+          "fr": "Si on se perd, il ne faut pas s'inquiéter : on demande à un passant et on se retrouve tout de suite. Ici, on est accueilli comme un ami, même si on ne se connaît pas."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "a qualsiasi ora",
+          "fr": "à n'importe quelle heure"
+        },
+        {
+          "it": "il banco",
+          "fr": "le comptoir"
+        },
+        {
+          "it": "in piedi",
+          "fr": "debout"
+        },
+        {
+          "it": "piegare",
+          "fr": "plier"
+        },
+        {
+          "it": "il passante",
+          "fr": "le passant"
+        },
+        {
+          "it": "accolto",
+          "fr": "accueilli"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Dove si mangia la pizza a Napoli?",
+          "options": [
+            "Solo al ristorante",
+            "Anche in piedi, per strada",
+            "Solo a casa"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Con che cosa si mangia?",
+          "options": [
+            "Con coltello e forchetta",
+            "Con le bacchette",
+            "Con le mani"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Come si è accolti?",
+          "options": [
+            "Con freddezza",
+            "Come amici",
+            "Con diffidenza"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "after": "opinioni",
+      "level": "C1",
+      "title": "Il dibattito",
+      "titleFr": "Le débat",
+      "paragraphs": [
+        {
+          "it": "In classe stiamo discutendo se i cellulari debbano essere vietati a scuola. Secondo Marco, sono una distrazione continua: mentre il professore sta spiegando, metà della classe sta guardando lo schermo.",
+          "fr": "En classe, nous débattons pour savoir si les portables doivent être interdits à l'école. Selon Marco, c'est une distraction permanente : pendant que le professeur explique, la moitié de la classe regarde l'écran."
+        },
+        {
+          "it": "Elena non è d'accordo: a suo parere, vietare non serve a niente. Sostiene che bisognerebbe piuttosto insegnare a usarli bene, per esempio per cercare informazioni o tradurre una parola.",
+          "fr": "Elena n'est pas d'accord : à son avis, interdire ne sert à rien. Elle soutient qu'il faudrait plutôt apprendre à bien s'en servir, par exemple pour chercher des informations ou traduire un mot."
+        },
+        {
+          "it": "Il professore ascolta, poi ammette che entrambi hanno un po' di ragione. Propone un compromesso: cellulari spenti durante la lezione, ma permessi per le ricerche. Nessuno è del tutto convinto, ma tutti accettano.",
+          "fr": "Le professeur écoute, puis admet que tous deux ont un peu raison. Il propose un compromis : portables éteints pendant le cours, mais autorisés pour les recherches. Personne n'est totalement convaincu, mais tout le monde accepte."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "vietare",
+          "fr": "interdire"
+        },
+        {
+          "it": "la distrazione",
+          "fr": "la distraction"
+        },
+        {
+          "it": "metà",
+          "fr": "la moitié"
+        },
+        {
+          "it": "non serve a niente",
+          "fr": "ça ne sert à rien"
+        },
+        {
+          "it": "piuttosto",
+          "fr": "plutôt"
+        },
+        {
+          "it": "tradurre",
+          "fr": "traduire"
+        },
+        {
+          "it": "entrambi",
+          "fr": "tous les deux"
+        },
+        {
+          "it": "spento",
+          "fr": "éteint"
+        },
+        {
+          "it": "permesso",
+          "fr": "autorisé"
+        },
+        {
+          "it": "del tutto",
+          "fr": "totalement"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Qual è l'opinione di Marco?",
+          "options": [
+            "I cellulari sono utili",
+            "I cellulari sono una distrazione",
+            "I professori parlano troppo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa propone Elena?",
+          "options": [
+            "Vietare i cellulari",
+            "Insegnare a usarli bene",
+            "Comprare dei tablet"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Qual è il compromesso del professore?",
+          "options": [
+            "Cellulari spenti a lezione ma permessi per le ricerche",
+            "Cellulari sempre permessi",
+            "Nessun cellulare a scuola"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "s49",
+      "after": "c_gerundio",
+      "level": "B2",
+      "title": "Sto studiando",
+      "titleFr": "Je suis en train d'étudier",
+      "paragraphs": [
+        {
+          "it": "Sono le nove di sera e sto studiando per l'esame di storia. Mia sorella sta guardando la televisione in salotto e mia madre sta cucinando.",
+          "fr": "Il est neuf heures du soir et je suis en train d'étudier pour l'examen d'histoire. Ma sœur regarde la télévision dans le salon et ma mère est en train de cuisiner."
+        },
+        {
+          "it": "Il telefono squilla: è Marco. « Che stai facendo? » — « Sto ripassando il Rinascimento. E tu? » — « Sto aspettando l'autobus, fa un freddo terribile! »",
+          "fr": "Le téléphone sonne : c'est Marco. « Qu'es-tu en train de faire ? » — « Je révise la Renaissance. Et toi ? » — « J'attends le bus, il fait un froid terrible ! »"
+        },
+        {
+          "it": "Mentre parliamo, sento mia sorella che sta ridendo a voce alta. « Cosa sta succedendo? » chiedo. Lei risponde: « Sto guardando un video buffissimo! Vieni a vedere! »",
+          "fr": "Pendant que nous parlons, j'entends ma sœur qui rit à voix haute. « Qu'est-ce qui se passe ? » je demande. Elle répond : « Je regarde une vidéo hilarante ! Viens voir ! »"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "ripassare",
+          "fr": "réviser"
+        },
+        {
+          "it": "il Rinascimento",
+          "fr": "la Renaissance"
+        },
+        {
+          "it": "aspettare",
+          "fr": "attendre"
+        },
+        {
+          "it": "ridere",
+          "fr": "rire"
+        },
+        {
+          "it": "buffissimo",
+          "fr": "très drôle"
+        },
+        {
+          "it": "succedere",
+          "fr": "arriver (se passer)"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Che cosa sta facendo il narratore?",
+          "options": [
+            "Guarda la tv",
+            "Studia per un esame",
+            "Cucina"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa sta facendo Marco?",
+          "options": [
+            "Aspetta l'autobus",
+            "Dorme",
+            "Mangia"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Perché la sorella ride?",
+          "options": [
+            "Sta leggendo",
+            "Sta guardando un video buffo",
+            "Sta parlando con Marco"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "s50",
+      "after": "g_relativi",
+      "level": "B2",
+      "title": "Il libro che ho perso",
+      "titleFr": "Le livre que j'ai perdu",
+      "paragraphs": [
+        {
+          "it": "Ho perso il libro che mi aveva regalato mio nonno. È un vecchio romanzo di cui lui andava molto fiero: l'aveva letto dieci volte.",
+          "fr": "J'ai perdu le livre que m'avait offert mon grand-père. C'est un vieux roman dont il était très fier : il l'avait lu dix fois."
+        },
+        {
+          "it": "Ho cercato nella stanza in cui studio, nel negozio dove l'avevo comprato di seconda mano e perfino sull'autobus con cui vado all'università. Niente.",
+          "fr": "J'ai cherché dans la pièce où j'étudie, dans le magasin où je l'avais acheté d'occasion et même dans le bus avec lequel je vais à l'université. Rien."
+        },
+        {
+          "it": "Poi un amico, il cui padre lavora in biblioteca, mi ha chiamato: « Ho trovato un libro che porta il tuo nome! » Era lì, tra i volumi che avevo restituito per sbaglio.",
+          "fr": "Puis un ami, dont le père travaille à la bibliothèque, m'a appelé : « J'ai trouvé un livre qui porte ton nom ! » Il était là, parmi les volumes que j'avais rendus par erreur."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "fiero",
+          "fr": "fier"
+        },
+        {
+          "it": "di seconda mano",
+          "fr": "d'occasion"
+        },
+        {
+          "it": "perfino",
+          "fr": "même"
+        },
+        {
+          "it": "restituire",
+          "fr": "rendre"
+        },
+        {
+          "it": "per sbaglio",
+          "fr": "par erreur"
+        },
+        {
+          "it": "il volume",
+          "fr": "le volume"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Chi aveva regalato il libro?",
+          "options": [
+            "Il nonno",
+            "Un amico",
+            "Il padre"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Dove l'aveva comprato?",
+          "options": [
+            "In biblioteca",
+            "In un negozio di seconda mano",
+            "Online"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Dove era il libro?",
+          "options": [
+            "Sull'autobus",
+            "A casa",
+            "Tra i volumi restituiti"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s51",
+      "after": "tecnologia",
+      "level": "B2",
+      "title": "Il telefono nuovo",
+      "titleFr": "Le nouveau téléphone",
+      "paragraphs": [
+        {
+          "it": "Dopo cinque anni, Roberto ha deciso di cambiare telefono. Il vecchio non reggeva più la batteria, lo schermo era incrinato e la memoria sempre piena.",
+          "fr": "Après cinq ans, Roberto a décidé de changer de téléphone. L'ancien ne tenait plus la batterie, l'écran était fissuré et la mémoire toujours pleine."
+        },
+        {
+          "it": "Quello nuovo ha una fotocamera eccellente e si ricarica in mezz'ora. Per trasferire i dati ha scaricato un'applicazione, ma ha dimenticato la password dell'account e ha dovuto reimpostarla.",
+          "fr": "Le nouveau a un excellent appareil photo et se recharge en une demi-heure. Pour transférer les données, il a téléchargé une application, mais il a oublié le mot de passe du compte et a dû le réinitialiser."
+        },
+        {
+          "it": "Ora è soddisfatto, anche se passa troppo tempo online. Sua moglie scherza: « Il telefono è così intelligente che il problema siamo noi! »",
+          "fr": "Maintenant, il est satisfait, même s'il passe trop de temps en ligne. Sa femme plaisante : « Le téléphone est si intelligent que le problème, c'est nous ! »"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "reggere",
+          "fr": "tenir"
+        },
+        {
+          "it": "incrinato",
+          "fr": "fissuré"
+        },
+        {
+          "it": "la fotocamera",
+          "fr": "l'appareil photo"
+        },
+        {
+          "it": "scaricare",
+          "fr": "télécharger"
+        },
+        {
+          "it": "reimpostare",
+          "fr": "réinitialiser"
+        },
+        {
+          "it": "soddisfatto",
+          "fr": "satisfait"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Perché Roberto cambia telefono?",
+          "options": [
+            "Il vecchio è rotto e lento",
+            "Gli piace cambiare",
+            "Ha vinto un premio"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa ha dimenticato?",
+          "options": [
+            "Il caricabatterie",
+            "La password",
+            "Il telefono vecchio"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa dice la moglie?",
+          "options": [
+            "Il telefono è inutile",
+            "Il telefono è troppo caro",
+            "Il problema siamo noi"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s52",
+      "after": "c_cond_passato",
+      "level": "C1",
+      "title": "Avrei dovuto",
+      "titleFr": "J'aurais dû",
+      "paragraphs": [
+        {
+          "it": "« Avrei dovuto studiare di più », sospira Davide guardando il voto dell'esame. « Avrei potuto prendere un voto migliore, se non avessi perso tanto tempo con i videogiochi. »",
+          "fr": "« J'aurais dû étudier davantage », soupire Davide en regardant sa note à l'examen. « J'aurais pu avoir une meilleure note, si je n'avais pas perdu tant de temps avec les jeux vidéo. »"
+        },
+        {
+          "it": "Sua madre risponde: « Ti avevo detto che sarebbe stato difficile. Avresti dovuto ascoltarmi! » Davide annuisce, senza replicare.",
+          "fr": "Sa mère répond : « Je t'avais dit que ce serait difficile. Tu aurais dû m'écouter ! » Davide acquiesce sans répliquer."
+        },
+        {
+          "it": "« Cosa avresti fatto tu al mio posto? » — « Avrei cominciato a ripassare un mese prima. Ma non è tardi: potresti ritentare a settembre, e questa volta ti aiuterei io. »",
+          "fr": "« Qu'aurais-tu fait à ma place ? » — « J'aurais commencé à réviser un mois avant. Mais il n'est pas tard : tu pourrais retenter en septembre, et cette fois je t'aiderais. »"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "sospirare",
+          "fr": "soupirer"
+        },
+        {
+          "it": "il voto",
+          "fr": "la note"
+        },
+        {
+          "it": "i videogiochi",
+          "fr": "les jeux vidéo"
+        },
+        {
+          "it": "annuire",
+          "fr": "acquiescer"
+        },
+        {
+          "it": "replicare",
+          "fr": "répliquer"
+        },
+        {
+          "it": "ritentare",
+          "fr": "retenter"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Perché Davide è deluso?",
+          "options": [
+            "Il voto è basso",
+            "Ha perso il telefono",
+            "Ha litigato"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa rimprovera la madre?",
+          "options": [
+            "Di aver mentito",
+            "Di non averla ascoltata",
+            "Di non aver cenato"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa propone la madre?",
+          "options": [
+            "Di rinunciare",
+            "Di cambiare scuola",
+            "Di ritentare a settembre con il suo aiuto"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s53",
+      "after": "g_passivo",
+      "level": "C1",
+      "title": "Il quadro rubato",
+      "titleFr": "Le tableau volé",
+      "paragraphs": [
+        {
+          "it": "Il quadro è stato rubato durante la notte. Secondo la polizia, il museo è stato aperto con una chiave falsa e le telecamere sono state spente.",
+          "fr": "Le tableau a été volé pendant la nuit. Selon la police, le musée a été ouvert avec une fausse clé et les caméras ont été éteintes."
+        },
+        {
+          "it": "L'opera era stata dipinta da un grande maestro del Cinquecento. Era considerata un tesoro nazionale e veniva custodita con grande cura.",
+          "fr": "L'œuvre avait été peinte par un grand maître du XVIe siècle. Elle était considérée comme un trésor national et était gardée avec grand soin."
+        },
+        {
+          "it": "Dopo due settimane, il quadro è stato ritrovato in un garage di periferia. Il ladro è stato arrestato e la tela, per fortuna, non è stata danneggiata.",
+          "fr": "Au bout de deux semaines, le tableau a été retrouvé dans un garage de banlieue. Le voleur a été arrêté et la toile, heureusement, n'a pas été endommagée."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "rubare",
+          "fr": "voler"
+        },
+        {
+          "it": "la chiave falsa",
+          "fr": "la fausse clé"
+        },
+        {
+          "it": "il maestro",
+          "fr": "le maître"
+        },
+        {
+          "it": "custodire",
+          "fr": "garder"
+        },
+        {
+          "it": "la tela",
+          "fr": "la toile"
+        },
+        {
+          "it": "danneggiare",
+          "fr": "endommager"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quando è stato rubato il quadro?",
+          "options": [
+            "Di giorno",
+            "Durante la notte",
+            "Di sera"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Dov'è stato ritrovato?",
+          "options": [
+            "In un garage",
+            "In un museo",
+            "In un fiume"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Com'è la tela alla fine?",
+          "options": [
+            "Distrutta",
+            "Danneggiata",
+            "Intatta"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "after": "proverbi",
+      "level": "C1+",
+      "title": "La lettera del nonno",
+      "titleFr": "La lettre du grand-père",
+      "paragraphs": [
+        {
+          "it": "Mettendo in ordine la soffitta, Chiara trovò una lettera che era stata scritta da suo nonno nel 1956, quando era emigrato in Belgio per lavorare nelle miniere.",
+          "fr": "En rangeant le grenier, Chiara trouva une lettre écrite par son grand-père en 1956, quand il avait émigré en Belgique pour travailler dans les mines."
+        },
+        {
+          "it": "«Cara Maria», scriveva, «avrei voluto partire con te, ma il viaggio sarebbe costato troppo. Qui il lavoro è duro e il cielo è sempre grigio, però i colleghi, con cui divido tutto, sono diventati la mia famiglia. Chi trova un amico trova un tesoro.»",
+          "fr": "« Chère Maria, écrivait-il, j'aurais voulu partir avec toi, mais le voyage aurait coûté trop cher. Ici le travail est dur et le ciel toujours gris, mais les collègues, avec qui je partage tout, sont devenus ma famille. Qui trouve un ami trouve un trésor. »"
+        },
+        {
+          "it": "La lettera finiva con una promessa: «Roma non fu fatta in un giorno: tra due anni avremo una casa nostra.» Chiara sapeva che quella promessa era stata mantenuta, perché era proprio in quella casa che lei era cresciuta.",
+          "fr": "La lettre se terminait par une promesse : « Rome ne s'est pas faite en un jour : dans deux ans, nous aurons une maison à nous. » Chiara savait que la promesse avait été tenue, car c'est justement dans cette maison qu'elle avait grandi."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "mettere in ordine",
+          "fr": "ranger"
+        },
+        {
+          "it": "la soffitta",
+          "fr": "le grenier"
+        },
+        {
+          "it": "emigrare",
+          "fr": "émigrer"
+        },
+        {
+          "it": "la miniera",
+          "fr": "la mine"
+        },
+        {
+          "it": "duro",
+          "fr": "dur"
+        },
+        {
+          "it": "dividere",
+          "fr": "partager"
+        },
+        {
+          "it": "mantenere una promessa",
+          "fr": "tenir une promesse"
+        },
+        {
+          "it": "proprio",
+          "fr": "justement"
+        },
+        {
+          "it": "crescere",
+          "fr": "grandir"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Dove si trovava il nonno quando scrisse la lettera?",
+          "options": [
+            "In Belgio",
+            "In America",
+            "In Germania"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Perché Maria non era partita con lui?",
+          "options": [
+            "Non voleva lasciare l'Italia",
+            "Il viaggio sarebbe costato troppo",
+            "Era malata"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Come sa Chiara che la promessa è stata mantenuta?",
+          "options": [
+            "L'ha letto in un'altra lettera",
+            "È cresciuta in quella casa",
+            "Glielo ha detto la nonna"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "s54",
+      "after": "sport",
+      "level": "A2",
+      "title": "La partita della domenica",
+      "titleFr": "Le match du dimanche",
+      "paragraphs": [
+        {
+          "it": "Ogni domenica Paolo va allo stadio con suo padre. Sono tifosi della squadra della città e non perdono mai una partita in casa.",
+          "fr": "Chaque dimanche, Paolo va au stade avec son père. Ils sont supporters de l'équipe de la ville et ne ratent jamais un match à domicile."
+        },
+        {
+          "it": "Oggi la partita è difficile. All'inizio la squadra perde uno a zero, ma nel secondo tempo il campione della squadra segna due gol. Lo stadio esplode di gioia!",
+          "fr": "Aujourd'hui, le match est difficile. Au début, l'équipe perd un à zéro, mais en seconde mi-temps, le champion de l'équipe marque deux buts. Le stade explose de joie !"
+        },
+        {
+          "it": "Dopo la gara Paolo e suo padre vanno a mangiare un panino. « Domani mi alleno anch'io », dice Paolo. « Voglio diventare un campione! »",
+          "fr": "Après le match, Paolo et son père vont manger un sandwich. « Demain, je m'entraîne moi aussi », dit Paolo. « Je veux devenir un champion ! »"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "lo stadio",
+          "fr": "le stade"
+        },
+        {
+          "it": "il tifoso",
+          "fr": "le supporter"
+        },
+        {
+          "it": "la squadra",
+          "fr": "l'équipe"
+        },
+        {
+          "it": "segnare un gol",
+          "fr": "marquer un but"
+        },
+        {
+          "it": "esplodere",
+          "fr": "exploser"
+        },
+        {
+          "it": "allenarsi",
+          "fr": "s'entraîner"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Con chi va Paolo allo stadio?",
+          "options": [
+            "Con un amico",
+            "Con suo padre",
+            "Da solo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Com'è il risultato all'inizio?",
+          "options": [
+            "Uno a zero per gli avversari",
+            "Due a zero",
+            "Pareggio"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa vuole fare Paolo?",
+          "options": [
+            "Diventare un campione",
+            "Smettere di giocare",
+            "Fare l'arbitro"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "s63",
+      "after": "c_futuro_anteriore",
+      "level": "B2",
+      "title": "Quando avrò finito",
+      "titleFr": "Quand j'aurai fini",
+      "paragraphs": [
+        {
+          "it": "« Quando avrò finito questo progetto, mi prenderò una settimana di vacanza », dice Andrea. « Appena avrò consegnato il lavoro, partirò per il mare. »",
+          "fr": "« Quand j'aurai fini ce projet, je prendrai une semaine de vacances », dit Andrea. « Dès que j'aurai rendu le travail, je partirai pour la mer. »"
+        },
+        {
+          "it": "Sua moglie, scettica, ride: « Quante volte l'hai già detto? Dopo che avrai finito, ci sarà un altro progetto! » Ha ragione, e lui lo sa.",
+          "fr": "Sa femme, sceptique, rit : « Combien de fois l'as-tu déjà dit ? Après que tu auras fini, il y aura un autre projet ! » Elle a raison, et il le sait."
+        },
+        {
+          "it": "Una sera il telefono squilla. « Chi sarà a quest'ora? Avrà dimenticato qualcosa... » Andrea risponde: è il capo, che gli offre una settimana libera. Ha già fatto le valigie!",
+          "fr": "Un soir, le téléphone sonne. « Qui ça peut être à cette heure ? Il aura oublié quelque chose... » Andrea répond : c'est le patron, qui lui offre une semaine libre. Il a déjà fait les valises !"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "consegnare",
+          "fr": "rendre / remettre"
+        },
+        {
+          "it": "appena",
+          "fr": "dès que"
+        },
+        {
+          "it": "scettico",
+          "fr": "sceptique"
+        },
+        {
+          "it": "chi sarà?",
+          "fr": "qui est-ce que ça peut être ?"
+        },
+        {
+          "it": "avrà dimenticato",
+          "fr": "il aura oublié"
+        },
+        {
+          "it": "fare le valigie",
+          "fr": "faire les valises"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Che cosa vuole fare Andrea dopo il progetto?",
+          "options": [
+            "Cambiare lavoro",
+            "Prendersi una settimana di vacanza",
+            "Comprare una casa"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa pensa la moglie?",
+          "options": [
+            "Che ci sarà un altro progetto",
+            "Che è una buona idea",
+            "Che deve smettere"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Chi telefona la sera?",
+          "options": [
+            "Un amico",
+            "La moglie",
+            "Il capo"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s55",
+      "after": "relazioni",
+      "level": "B1",
+      "title": "Una cena tra amici",
+      "titleFr": "Un dîner entre amis",
+      "paragraphs": [
+        {
+          "it": "Chiara ha invitato a cena le sue amiche: la loro amicizia dura da vent'anni. Quando si vedono, parlano di tutto, dalle storie d'amore alle preoccupazioni del lavoro.",
+          "fr": "Chiara a invité à dîner ses amies : leur amitié dure depuis vingt ans. Quand elles se voient, elles parlent de tout, des histoires d'amour aux soucis du travail."
+        },
+        {
+          "it": "Giulia racconta del suo fidanzato: « Abbiamo litigato per una sciocchezza, poi ci siamo abbracciati. Mi fido di lui, ma a volte sono gelosa. » Le altre sorridono.",
+          "fr": "Giulia raconte son petit ami : « Nous nous sommes disputés pour une bêtise, puis nous nous sommes étreints. J'ai confiance en lui, mais parfois je suis jalouse. » Les autres sourient."
+        },
+        {
+          "it": "Alla fine della serata Chiara dice: « Mi mancherete quando partirò per Londra. » — « Non ti preoccupare, ci vedremo presto! » rispondono, con un lungo abbraccio.",
+          "fr": "À la fin de la soirée, Chiara dit : « Vous allez me manquer quand je partirai pour Londres. » — « Ne t'inquiète pas, on se verra bientôt ! » répondent-elles, avec une longue étreinte."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "la cena",
+          "fr": "le dîner"
+        },
+        {
+          "it": "la sciocchezza",
+          "fr": "la bêtise"
+        },
+        {
+          "it": "fidarsi",
+          "fr": "avoir confiance"
+        },
+        {
+          "it": "geloso",
+          "fr": "jaloux"
+        },
+        {
+          "it": "mancare",
+          "fr": "manquer"
+        },
+        {
+          "it": "l'abbraccio",
+          "fr": "l'étreinte"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Da quanto durano le amicizie?",
+          "options": [
+            "Da dieci anni",
+            "Da venti anni",
+            "Da cinque anni"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Perché Giulia e il fidanzato hanno litigato?",
+          "options": [
+            "Per una sciocchezza",
+            "Per i soldi",
+            "Per un viaggio"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Dove andrà Chiara?",
+          "options": [
+            "A Parigi",
+            "A Madrid",
+            "A Londra"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s56",
+      "after": "arte",
+      "level": "B1+",
+      "title": "Una domenica al museo",
+      "titleFr": "Un dimanche au musée",
+      "paragraphs": [
+        {
+          "it": "Domenica scorsa sono andata a una mostra di pittura moderna. L'ingresso era gratuito e c'era una fila lunghissima davanti al museo.",
+          "fr": "Dimanche dernier, je suis allée à une exposition de peinture moderne. L'entrée était gratuite et il y avait une très longue file devant le musée."
+        },
+        {
+          "it": "Dentro, un'artista giovane presentava le sue sculture. Mi ha colpito un quadro enorme: tutto blu, con un solo punto rosso al centro. Una guida spiegava: « Rappresenta la solitudine. »",
+          "fr": "À l'intérieur, une jeune artiste présentait ses sculptures. Un tableau énorme m'a frappée : tout bleu, avec un seul point rouge au centre. Une guide expliquait : « Il représente la solitude. »"
+        },
+        {
+          "it": "Io, sinceramente, ci vedevo un tramonto! Ma forse è questo il bello dell'arte: ognuno ci vede qualcosa di diverso. Sono uscita felice e con un catalogo sotto il braccio.",
+          "fr": "Moi, honnêtement, j'y voyais un coucher de soleil ! Mais c'est peut-être ça, la beauté de l'art : chacun y voit quelque chose de différent. Je suis sortie heureuse, avec un catalogue sous le bras."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "la mostra",
+          "fr": "l'exposition"
+        },
+        {
+          "it": "l'ingresso",
+          "fr": "l'entrée"
+        },
+        {
+          "it": "gratuito",
+          "fr": "gratuit"
+        },
+        {
+          "it": "colpire",
+          "fr": "frapper"
+        },
+        {
+          "it": "la solitudine",
+          "fr": "la solitude"
+        },
+        {
+          "it": "il tramonto",
+          "fr": "le coucher de soleil"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Com'era l'ingresso?",
+          "options": [
+            "Costoso",
+            "Gratuito",
+            "Riservato"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa rappresentava il quadro blu?",
+          "options": [
+            "La solitudine",
+            "Il mare",
+            "La felicità"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa vedeva la narratrice nel quadro?",
+          "options": [
+            "Un tramonto",
+            "Una nave",
+            "Un uccello"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "s57",
+      "after": "scuola",
+      "level": "B1",
+      "title": "Il primo giorno di università",
+      "titleFr": "Le premier jour d'université",
+      "paragraphs": [
+        {
+          "it": "Il primo giorno all'università, Sofia si perde tra le aule. Chiede aiuto a uno studente più grande, che le indica la segreteria.",
+          "fr": "Le premier jour à l'université, Sofia se perd parmi les salles. Elle demande de l'aide à un étudiant plus âgé, qui lui indique le secrétariat."
+        },
+        {
+          "it": "Lì deve iscriversi ai corsi e consegnare dei documenti. Poi riceve l'orario delle lezioni: il lunedì ha storia moderna, il mercoledì letteratura e il venerdì un esame orale.",
+          "fr": "Là, elle doit s'inscrire aux cours et remettre des documents. Puis elle reçoit l'emploi du temps : le lundi, elle a histoire moderne, le mercredi littérature et le vendredi un examen oral."
+        },
+        {
+          "it": "Nel pomeriggio va in biblioteca per studiare. Incontra una compagna, Marta, che ha già dato tre esami. « Non preoccuparti, » dice, « con un buon metodo si può laurearsi in tempo! »",
+          "fr": "L'après-midi, elle va à la bibliothèque pour étudier. Elle rencontre une camarade, Marta, qui a déjà passé trois examens. « Ne t'inquiète pas, » dit-elle, « avec une bonne méthode, on peut obtenir son diplôme à temps ! »"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "la segreteria",
+          "fr": "le secrétariat"
+        },
+        {
+          "it": "iscriversi",
+          "fr": "s'inscrire"
+        },
+        {
+          "it": "consegnare",
+          "fr": "remettre"
+        },
+        {
+          "it": "l'orario",
+          "fr": "l'emploi du temps"
+        },
+        {
+          "it": "la compagna",
+          "fr": "la camarade"
+        },
+        {
+          "it": "laurearsi",
+          "fr": "obtenir son diplôme"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Dove la manda lo studente?",
+          "options": [
+            "In biblioteca",
+            "In segreteria",
+            "Al bar"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa ha il venerdì?",
+          "options": [
+            "Letteratura",
+            "Storia moderna",
+            "Un esame orale"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Che cosa dice Marta?",
+          "options": [
+            "Che è impossibile",
+            "Che con un buon metodo ce la farà",
+            "Che è meglio smettere"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "s64",
+      "after": "g_discorso",
+      "level": "B2",
+      "title": "Che cosa ha detto?",
+      "titleFr": "Qu'a-t-il dit ?",
+      "paragraphs": [
+        {
+          "it": "Ieri Marco mi ha telefonato: « Domani vengo a trovarti. » Così ho detto a Elena che Marco avrebbe fatto visita il giorno dopo.",
+          "fr": "Hier, Marco m'a téléphoné : « Demain, je viens te voir. » Alors j'ai dit à Elena que Marco viendrait nous rendre visite le lendemain."
+        },
+        {
+          "it": "Elena mi ha chiesto: « Ha detto a che ora arriva? » Io le ho risposto che non lo sapeva ancora, ma che aveva promesso di avvertirci.",
+          "fr": "Elena m'a demandé : « A-t-il dit à quelle heure il arrive ? » Je lui ai répondu qu'il ne le savait pas encore, mais qu'il avait promis de nous prévenir."
+        },
+        {
+          "it": "Il giorno dopo Marco è arrivato alle tre. « Perché non hai telefonato? » gli ho chiesto. Lui ha spiegato che aveva perso il telefono e che era venuto direttamente.",
+          "fr": "Le lendemain, Marco est arrivé à trois heures. « Pourquoi n'as-tu pas téléphoné ? » lui ai-je demandé. Il a expliqué qu'il avait perdu son téléphone et qu'il était venu directement."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "fare visita",
+          "fr": "rendre visite"
+        },
+        {
+          "it": "il giorno dopo",
+          "fr": "le lendemain"
+        },
+        {
+          "it": "promettere",
+          "fr": "promettre"
+        },
+        {
+          "it": "avvertire",
+          "fr": "prévenir"
+        },
+        {
+          "it": "direttamente",
+          "fr": "directement"
+        },
+        {
+          "it": "spiegare",
+          "fr": "expliquer"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Che cosa ha detto Marco al telefono?",
+          "options": [
+            "Che veniva domani",
+            "Che veniva ieri",
+            "Che non veniva"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Marco ha detto a che ora arrivava?",
+          "options": [
+            "Sì, alle tre",
+            "Sì, alle due",
+            "No, ma ha promesso di avvertire"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Perché non ha telefonato?",
+          "options": [
+            "Aveva perso il telefono",
+            "Non aveva tempo",
+            "Era arrabbiato"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "s58",
+      "after": "meteo",
+      "level": "B1",
+      "title": "La tempesta",
+      "titleFr": "La tempête",
+      "paragraphs": [
+        {
+          "it": "Il bollettino meteo annuncia un temporale in arrivo sul Nord Italia. Il cielo si copre di nuvole nere, il vento si fa più forte e la temperatura scende di dieci gradi.",
+          "fr": "Le bulletin météo annonce un orage sur le nord de l'Italie. Le ciel se couvre de nuages noirs, le vent se renforce et la température baisse de dix degrés."
+        },
+        {
+          "it": "Alle sei cominciano i primi tuoni e i fulmini illuminano le montagne. Poi arriva la grandine: i chicchi sono grandi come noci e battono sui tetti con un rumore assordante.",
+          "fr": "À six heures, les premiers tonnerres éclatent et les éclairs illuminent les montagnes. Puis arrive la grêle : les grêlons sont gros comme des noix et frappent les toits dans un bruit assourdissant."
+        },
+        {
+          "it": "All'alba la tempesta è passata. Il sole spunta tra le nuvole, l'aria è fresca e profumata, e le strade sono coperte di foglie. Ognuno esce per controllare i danni.",
+          "fr": "À l'aube, la tempête est passée. Le soleil perce entre les nuages, l'air est frais et parfumé, et les rues sont couvertes de feuilles. Chacun sort pour constater les dégâts."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "il bollettino",
+          "fr": "le bulletin"
+        },
+        {
+          "it": "il temporale",
+          "fr": "l'orage"
+        },
+        {
+          "it": "il tuono",
+          "fr": "le tonnerre"
+        },
+        {
+          "it": "il fulmine",
+          "fr": "l'éclair"
+        },
+        {
+          "it": "la grandine",
+          "fr": "la grêle"
+        },
+        {
+          "it": "assordante",
+          "fr": "assourdissant"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Che cosa annuncia il bollettino?",
+          "options": [
+            "Un temporale",
+            "Una nevicata",
+            "Un'ondata di caldo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Come sono i chicchi di grandine?",
+          "options": [
+            "Piccoli",
+            "Grandi come noci",
+            "Rossi"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Com'è l'aria all'alba?",
+          "options": [
+            "Pesante",
+            "Calda",
+            "Fresca e profumata"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "s59",
+      "after": "mestieri",
+      "level": "A2",
+      "title": "Il quartiere dei mestieri",
+      "titleFr": "Le quartier des métiers",
+      "paragraphs": [
+        {
+          "it": "Nel mio quartiere ci sono tanti mestieri. Il panettiere si alza alle quattro per fare il pane; il macellaio apre alle sette e la sua bottega profuma di carne fresca.",
+          "fr": "Dans mon quartier, il y a beaucoup de métiers. Le boulanger se lève à quatre heures pour faire le pain ; le boucher ouvre à sept heures et sa boutique sent la viande fraîche."
+        },
+        {
+          "it": "Quando un tubo si rompe, chiamo l'idraulico; quando salta la luce, arriva l'elettricista. Mia sorella fa l'infermiera e lavora in ospedale, mentre mio zio è architetto.",
+          "fr": "Quand un tuyau casse, j'appelle le plombier ; quand le courant saute, l'électricien arrive. Ma sœur est infirmière et travaille à l'hôpital, tandis que mon oncle est architecte."
+        },
+        {
+          "it": "Io, invece, non so ancora che lavoro farò da grande. « Prima finisci la scuola, » dice mia nonna, « poi scegli il mestiere che ti rende felice! »",
+          "fr": "Moi, en revanche, je ne sais pas encore quel métier je ferai plus tard. « D'abord finis l'école, » dit ma grand-mère, « puis choisis le métier qui te rend heureux ! »"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "il mestiere",
+          "fr": "le métier"
+        },
+        {
+          "it": "la bottega",
+          "fr": "la boutique"
+        },
+        {
+          "it": "l'idraulico",
+          "fr": "le plombier"
+        },
+        {
+          "it": "l'elettricista",
+          "fr": "l'électricien"
+        },
+        {
+          "it": "l'infermiera",
+          "fr": "l'infirmière"
+        },
+        {
+          "it": "da grande",
+          "fr": "quand je serai grand"
+        }
+      ],
+      "questions": [
+        {
+          "q": "A che ora si alza il panettiere?",
+          "options": [
+            "Alle sette",
+            "Alle quattro",
+            "Alle sei"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Chi chiami per un tubo rotto?",
+          "options": [
+            "L'idraulico",
+            "L'elettricista",
+            "Il macellaio"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa consiglia la nonna?",
+          "options": [
+            "Di scegliere un mestiere che renda felici",
+            "Di fare l'architetto",
+            "Di lavorare subito"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "s60",
+      "after": "feste",
+      "level": "A2",
+      "title": "Il Natale in Italia",
+      "titleFr": "Noël en Italie",
+      "paragraphs": [
+        {
+          "it": "In Italia le feste di Natale cominciano l'otto dicembre, con l'albero e il presepe. In ogni casa i bambini aspettano i regali e scrivono la lettera a Babbo Natale.",
+          "fr": "En Italie, les fêtes de Noël commencent le huit décembre, avec le sapin et la crèche. Dans chaque maison, les enfants attendent les cadeaux et écrivent la lettre au Père Noël."
+        },
+        {
+          "it": "La vigilia si mangia il pesce, mentre il giorno di Natale la tavola è piena di lasagne, arrosto e panettone. Dopo il pranzo, tutta la famiglia gioca a tombola.",
+          "fr": "La veille, on mange du poisson, tandis que le jour de Noël, la table est pleine de lasagnes, de rôti et de panettone. Après le déjeuner, toute la famille joue au loto."
+        },
+        {
+          "it": "A mezzanotte di Capodanno si brinda con lo spumante e si guardano i fuochi d'artificio. Poi il sei gennaio arriva la Befana, che porta dolci ai bambini buoni e carbone a quelli cattivi.",
+          "fr": "À minuit, le Nouvel An, on trinque avec du mousseux et on regarde les feux d'artifice. Puis le six janvier arrive la Befana, qui apporte des bonbons aux enfants sages et du charbon aux méchants."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "il presepe",
+          "fr": "la crèche"
+        },
+        {
+          "it": "la vigilia",
+          "fr": "la veille"
+        },
+        {
+          "it": "la tombola",
+          "fr": "le loto"
+        },
+        {
+          "it": "lo spumante",
+          "fr": "le vin mousseux"
+        },
+        {
+          "it": "i fuochi d'artificio",
+          "fr": "les feux d'artifice"
+        },
+        {
+          "it": "il carbone",
+          "fr": "le charbon"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quando cominciano le feste di Natale?",
+          "options": [
+            "Il primo dicembre",
+            "L'otto dicembre",
+            "Il venticinque dicembre"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa si mangia la vigilia?",
+          "options": [
+            "Il pesce",
+            "La carne",
+            "Il panettone"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Chi porta il carbone ai bambini cattivi?",
+          "options": [
+            "Babbo Natale",
+            "La Befana",
+            "Il nonno"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "s61",
+      "after": "politica",
+      "level": "B2",
+      "title": "Il giorno delle elezioni",
+      "titleFr": "Le jour des élections",
+      "paragraphs": [
+        {
+          "it": "Domenica sono le elezioni comunali. Fin dal mattino i cittadini fanno la fila davanti ai seggi per votare il nuovo sindaco e il consiglio.",
+          "fr": "Dimanche, ce sont les élections municipales. Dès le matin, les citoyens font la queue devant les bureaux de vote pour élire le nouveau maire et le conseil."
+        },
+        {
+          "it": "Ci sono quattro candidati e ognuno ha promesso qualcosa: più parchi, meno tasse, trasporti migliori. Marta non è sicura: « Le promesse sono facili, la riforma vera è un'altra cosa. »",
+          "fr": "Il y a quatre candidats et chacun a promis quelque chose : plus de parcs, moins d'impôts, de meilleurs transports. Marta n'est pas sûre : « Les promesses sont faciles, la vraie réforme est autre chose. »"
+        },
+        {
+          "it": "Alla fine della giornata lo spoglio comincia. Verso mezzanotte si conosce il risultato: un candidato ha vinto con il cinquantadue per cento. Il nuovo sindaco ringrazia tutti, anche chi non l'ha votato.",
+          "fr": "À la fin de la journée, le dépouillement commence. Vers minuit, on connaît le résultat : un candidat a gagné avec cinquante-deux pour cent. Le nouveau maire remercie tout le monde, même ceux qui n'ont pas voté pour lui."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "i seggi",
+          "fr": "les bureaux de vote"
+        },
+        {
+          "it": "il candidato",
+          "fr": "le candidat"
+        },
+        {
+          "it": "la promessa",
+          "fr": "la promesse"
+        },
+        {
+          "it": "le tasse",
+          "fr": "les impôts"
+        },
+        {
+          "it": "lo spoglio",
+          "fr": "le dépouillement"
+        },
+        {
+          "it": "ringraziare",
+          "fr": "remercier"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Che elezioni sono?",
+          "options": [
+            "Nazionali",
+            "Europee",
+            "Comunali"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Quanti candidati ci sono?",
+          "options": [
+            "Quattro",
+            "Due",
+            "Dieci"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Quanto ha ottenuto il vincitore?",
+          "options": [
+            "Il quaranta per cento",
+            "Il cinquantadue per cento",
+            "Il settanta per cento"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "s62",
+      "after": "servizi",
+      "level": "B1",
+      "title": "Una mattina in posta e in banca",
+      "titleFr": "Une matinée à la poste et à la banque",
+      "paragraphs": [
+        {
+          "it": "Oggi Luca deve fare molte cose. Prima va in posta per spedire un pacco a sua zia, che compie gli anni lunedì. C'è una lunga fila allo sportello.",
+          "fr": "Aujourd'hui, Luca a beaucoup de choses à faire. D'abord, il va à la poste pour envoyer un colis à sa tante, qui fête son anniversaire lundi. Il y a une longue file au guichet."
+        },
+        {
+          "it": "Poi va in banca per fare un bonifico: l'affitto è da pagare entro il cinque. L'impiegata gli chiede un documento e il codice fiscale, poi stampa la ricevuta.",
+          "fr": "Puis il va à la banque pour faire un virement : le loyer est à payer avant le cinq. L'employée lui demande un document et le code fiscal, puis imprime le reçu."
+        },
+        {
+          "it": "Infine passa all'ufficio anagrafe per rinnovare la carta d'identità. Deve compilare un modulo e aspettare. Alle dodici e mezza esce, stanco ma soddisfatto: ha finito tutto!",
+          "fr": "Enfin, il passe au bureau de l'état civil pour renouveler sa carte d'identité. Il doit remplir un formulaire et attendre. À midi et demi, il sort, fatigué mais satisfait : il a tout terminé !"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "spedire",
+          "fr": "envoyer"
+        },
+        {
+          "it": "il pacco",
+          "fr": "le colis"
+        },
+        {
+          "it": "lo sportello",
+          "fr": "le guichet"
+        },
+        {
+          "it": "il bonifico",
+          "fr": "le virement"
+        },
+        {
+          "it": "la ricevuta",
+          "fr": "le reçu"
+        },
+        {
+          "it": "rinnovare",
+          "fr": "renouveler"
+        },
+        {
+          "it": "il modulo",
+          "fr": "le formulaire"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Perché Luca va in posta?",
+          "options": [
+            "Per ritirare i soldi",
+            "Per spedire un pacco",
+            "Per comprare francobolli"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa paga con il bonifico?",
+          "options": [
+            "La spesa",
+            "Il telefono",
+            "L'affitto"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Dove va alla fine?",
+          "options": [
+            "All'ufficio anagrafe",
+            "Dal medico",
+            "In biblioteca"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "s65",
+      "after": "citta2",
+      "level": "B1",
+      "title": "Perdersi in centro",
+      "titleFr": "Se perdre en centre-ville",
+      "paragraphs": [
+        {
+          "it": "Sono arrivato a Bologna da un'ora e sono già perso. Cerco la piazza principale, ma ogni vicolo del centro storico sembra uguale all'altro.",
+          "fr": "Je suis arrivé à Bologne il y a une heure et je suis déjà perdu. Je cherche la place principale, mais chaque ruelle du centre historique semble identique à l'autre."
+        },
+        {
+          "it": "Chiedo a un'anziana signora vicino all'edicola. « Vada dritto fino alla rotonda, poi attraversi sul passaggio pedonale e giri a destra sotto il portico. »",
+          "fr": "Je demande à une vieille dame près du kiosque. « Allez tout droit jusqu'au rond-point, puis traversez sur le passage piéton et tournez à droite sous le portique. »"
+        },
+        {
+          "it": "Seguo i consigli e dopo dieci minuti arrivo in piazza. C'è una fontana, un po' di traffico e tante persone: finalmente posso sedermi e riposare.",
+          "fr": "Je suis les conseils et après dix minutes j'arrive sur la place. Il y a une fontaine, un peu de circulation et beaucoup de gens : enfin je peux m'asseoir et me reposer."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "il vicolo",
+          "fr": "la ruelle"
+        },
+        {
+          "it": "l'edicola",
+          "fr": "le kiosque"
+        },
+        {
+          "it": "la rotonda",
+          "fr": "le rond-point"
+        },
+        {
+          "it": "il portico",
+          "fr": "le portique"
+        },
+        {
+          "it": "la fontana",
+          "fr": "la fontaine"
+        },
+        {
+          "it": "il traffico",
+          "fr": "la circulation"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Da quanto tempo è a Bologna il narratore?",
+          "options": [
+            "Da un giorno",
+            "Da un'ora",
+            "Da una settimana"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Dove deve girare a destra?",
+          "options": [
+            "Sotto il portico",
+            "Davanti al ponte",
+            "Dopo il semaforo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Che cosa trova in piazza?",
+          "options": [
+            "Un mercato",
+            "Una fontana",
+            "Un museo"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "s66",
+      "after": "campagna",
+      "level": "B1",
+      "title": "La vendemmia",
+      "titleFr": "Les vendanges",
+      "paragraphs": [
+        {
+          "it": "A settembre vado dai nonni in campagna per la vendemmia. La vigna è dietro la fattoria e l'uva è matura: è il momento giusto per raccoglierla.",
+          "fr": "En septembre, je vais chez mes grands-parents à la campagne pour les vendanges. La vigne est derrière la ferme et le raisin est mûr : c'est le bon moment pour le cueillir."
+        },
+        {
+          "it": "Il nonno guida il trattore, la nonna prepara il pranzo per tutti e io lavoro nel campo con i cugini. Fa caldo, ma il raccolto è abbondante.",
+          "fr": "Grand-père conduit le tracteur, grand-mère prépare le déjeuner pour tous et moi je travaille dans le champ avec mes cousins. Il fait chaud, mais la récolte est abondante."
+        },
+        {
+          "it": "La sera mangiamo sotto il pergolato e il nonno racconta che da giovane faceva la vendemmia a mano. Domani ricomincia: sono stanco, ma felice.",
+          "fr": "Le soir, nous mangeons sous la tonnelle et grand-père raconte que, jeune, il faisait les vendanges à la main. Demain, ça recommence : je suis fatigué, mais heureux."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "la vigna",
+          "fr": "la vigne"
+        },
+        {
+          "it": "l'uva",
+          "fr": "le raisin"
+        },
+        {
+          "it": "maturo",
+          "fr": "mûr"
+        },
+        {
+          "it": "il raccolto",
+          "fr": "la récolte"
+        },
+        {
+          "it": "abbondante",
+          "fr": "abondant"
+        },
+        {
+          "it": "il pergolato",
+          "fr": "la tonnelle"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quando va il narratore dai nonni?",
+          "options": [
+            "A giugno",
+            "A settembre",
+            "A dicembre"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Chi guida il trattore?",
+          "options": [
+            "Il nonno",
+            "La nonna",
+            "Il cugino"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Come si sente il narratore alla fine?",
+          "options": [
+            "Stanco ma felice",
+            "Annoiato",
+            "Arrabbiato"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "s67",
+      "after": "emozioni2",
+      "level": "B2",
+      "title": "Una lettera d'estate",
+      "titleFr": "Une lettre d'été",
+      "paragraphs": [
+        {
+          "it": "Ho ritrovato una vecchia lettera di un amico d'infanzia. Leggendola provo una dolce nostalgia: ricordo le estati sul mare e le nostre promesse.",
+          "fr": "J'ai retrouvé une vieille lettre d'un ami d'enfance. En la lisant, j'éprouve une douce nostalgie : je me souviens des étés au bord de la mer et de nos promesses."
+        },
+        {
+          "it": "Ho un rimpianto: non ci siamo più visti dopo il liceo. Per curiosità cerco il suo nome su internet e, con sorpresa, trovo il suo indirizzo.",
+          "fr": "J'ai un regret : nous ne nous sommes plus vus après le lycée. Par curiosité, je cherche son nom sur internet et, à ma grande surprise, je trouve son adresse."
+        },
+        {
+          "it": "Gli scrivo con un po' di ansia e di speranza. La risposta arriva il giorno dopo: « Che sollievo sentirti! Ti aspetto a braccia aperte. »",
+          "fr": "Je lui écris avec un peu d'anxiété et d'espoir. La réponse arrive le lendemain : « Quel soulagement de t'entendre ! Je t'attends à bras ouverts. »"
+        }
+      ],
+      "glossary": [
+        {
+          "it": "ritrovare",
+          "fr": "retrouver"
+        },
+        {
+          "it": "la promessa",
+          "fr": "la promesse"
+        },
+        {
+          "it": "il liceo",
+          "fr": "le lycée"
+        },
+        {
+          "it": "l'indirizzo",
+          "fr": "l'adresse"
+        },
+        {
+          "it": "a braccia aperte",
+          "fr": "à bras ouverts"
+        },
+        {
+          "it": "con sorpresa",
+          "fr": "avec surprise"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Che cosa ha ritrovato il narratore?",
+          "options": [
+            "Una foto",
+            "Una lettera",
+            "Un libro"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Quale rimpianto ha?",
+          "options": [
+            "Non ha studiato",
+            "Non ha più visto l'amico",
+            "Ha perso un viaggio"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Come risponde l'amico?",
+          "options": [
+            "Con sollievo",
+            "Con rabbia",
+            "Non risponde"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "s68",
+      "after": "salute2",
+      "level": "B1",
+      "title": "Una brutta influenza",
+      "titleFr": "Une mauvaise grippe",
+      "paragraphs": [
+        {
+          "it": "Da due giorni ho la febbre, il mal di gola e uno starnuto dopo l'altro. Misuro la temperatura: trentotto e mezzo. Meglio andare dal medico.",
+          "fr": "Depuis deux jours j'ai de la fièvre, mal à la gorge et un éternuement après l'autre. Je prends ma température : trente-huit et demi. Mieux vaut aller chez le médecin."
+        },
+        {
+          "it": "Il medico mi visita e dice che è l'influenza. Mi prescrive una terapia di cinque giorni: una pastiglia dopo i pasti e uno sciroppo per la tosse.",
+          "fr": "Le médecin m'examine et dit que c'est la grippe. Il me prescrit un traitement de cinq jours : un comprimé après les repas et un sirop pour la toux."
+        },
+        {
+          "it": "Il farmacista mi consiglia anche di riposare e di bere molta acqua. Dopo una settimana la guarigione è completa e posso tornare al lavoro.",
+          "fr": "Le pharmacien me conseille aussi de me reposer et de boire beaucoup d'eau. Après une semaine, la guérison est complète et je peux retourner au travail."
+        }
+      ],
+      "glossary": [
+        {
+          "it": "la febbre",
+          "fr": "la fièvre"
+        },
+        {
+          "it": "la tosse",
+          "fr": "la toux"
+        },
+        {
+          "it": "visitare",
+          "fr": "examiner"
+        },
+        {
+          "it": "prescrivere",
+          "fr": "prescrire"
+        },
+        {
+          "it": "riposare",
+          "fr": "se reposer"
+        },
+        {
+          "it": "completo",
+          "fr": "complet"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quanti gradi ha il narratore?",
+          "options": [
+            "Trentasette",
+            "Trentotto e mezzo",
+            "Quaranta"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Che cosa dice il medico?",
+          "options": [
+            "È l'influenza",
+            "È un'allergia",
+            "Sta bene"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Quando torna al lavoro?",
+          "options": [
+            "Dopo un giorno",
+            "Dopo una settimana",
+            "Dopo un mese"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1180 @@
+{
+ "texts": [
+  {
+   "id": "infinito",
+   "title": "L'infinito",
+   "author": "Giacomo Leopardi",
+   "year": "1819",
+   "lang": "it",
+   "note": "Le poème le plus célèbre de Leopardi : une haie cache l'horizon et l'imagination s'élance vers l'infini.",
+   "stanzas": [
+    [
+     "Sempre caro mi fu quest'ermo colle,",
+     "e questa siepe, che da tanta parte",
+     "dell'ultimo orizzonte il guardo esclude."
+    ],
+    [
+     "Ma sedendo e mirando, interminati",
+     "spazi di là da quella, e sovrumani",
+     "silenzi, e profondissima quiete",
+     "io nel pensier mi fingo; ove per poco",
+     "il cor non si spaura."
+    ],
+    [
+     "E come il vento",
+     "odo stormir tra queste piante, io quello",
+     "infinito silenzio a questa voce",
+     "vo comparando: e mi sovvien l'eterno,",
+     "e le morte stagioni, e la presente",
+     "e viva, e il suon di lei."
+    ],
+    [
+     "Così tra questa",
+     "immensità s'annega il pensier mio:",
+     "e il naufragar m'è dolce in questo mare."
+    ]
+   ],
+   "about": "Écrit à Recanati en 1819, publié en 1826, L'infinito compte 15 vers libres (hendécasyllabes non rimés). Le poète est assis sur une colline familière ; une haie lui cache l'horizon, et c'est justement cet obstacle qui libère l'imagination : il se figure des espaces sans fin et des silences surhumains. Le bruit du vent le ramène au présent, qu'il compare à l'éternité. Le dernier vers, « et le naufrage m'est doux dans cette mer », est l'un des plus célèbres de la littérature italienne.",
+   "poet": "Giacomo Leopardi (1798-1837), né à Recanati dans les Marches, est le plus grand poète italien du XIXe siècle. Enfant prodige, il passe sa jeunesse enfermé dans l'immense bibliothèque de son père, où il apprend seul le grec, le latin et l'hébreu, au prix d'une santé ruinée. Ses Canti mêlent une musique très pure à un pessimisme lucide : la nature est indifférente au bonheur des hommes, mais l'imagination, le souvenir et l'amitié restent des refuges. Il meurt à Naples à 38 ans.",
+   "translation": [
+    [
+     "Toujours chère me fut cette colline solitaire,",
+     "et cette haie, qui de tant de côtés",
+     "dérobe au regard l'ultime horizon."
+    ],
+    [
+     "Mais assis et contemplant, d'interminables",
+     "espaces au-delà d'elle, et de surhumains",
+     "silences, et une très profonde quiétude",
+     "je me figure en pensée ; où pour un peu",
+     "le cœur ne s'effraie."
+    ],
+    [
+     "Et comme le vent",
+     "j'entends bruire parmi ces plantes, ce",
+     "silence infini, à cette voix",
+     "je le vais comparant : et me revient l'éternel,",
+     "et les saisons mortes, et la présente",
+     "et vivante, et sa rumeur."
+    ],
+    [
+     "Ainsi dans cette",
+     "immensité se noie ma pensée :",
+     "et le naufrage m'est doux dans cette mer."
+    ]
+   ],
+   "group": ""
+  },
+  {
+   "id": "inferno1",
+   "title": "Inferno, canto I (v. 1-12)",
+   "author": "Dante Alighieri",
+   "year": "vers 1306",
+   "lang": "it",
+   "note": "Les premiers vers de la Divine Comédie : Dante, perdu dans une forêt obscure, au milieu de sa vie.",
+   "stanzas": [
+    [
+     "Nel mezzo del cammin di nostra vita",
+     "mi ritrovai per una selva oscura,",
+     "ché la diritta via era smarrita."
+    ],
+    [
+     "Ahi quanto a dir qual era è cosa dura",
+     "esta selva selvaggia e aspra e forte",
+     "che nel pensier rinova la paura!"
+    ],
+    [
+     "Tant'è amara che poco è più morte;",
+     "ma per trattar del ben ch'i' vi trovai,",
+     "dirò de l'altre cose ch'i' v'ho scorte."
+    ],
+    [
+     "Io non so ben ridir com'i' v'intrai,",
+     "tant'era pien di sonno a quel punto",
+     "che la verace via abbandonai."
+    ]
+   ],
+   "about": "Les premiers vers de la Divine Comédie (commencée vers 1307). À 35 ans, « au milieu du chemin de notre vie », Dante se perd dans une forêt obscure, image du péché et de l'égarement moral. Il y rencontrera trois bêtes féroces, puis le poète latin Virgile, qui le guidera à travers l'Enfer et le Purgatoire. Les vers sont des tercets d'hendécasyllabes à rimes enchaînées (ABA BCB CDC…), la terza rima inventée par Dante.",
+   "poet": "Dante Alighieri (1265-1321), Florentin, est le « père de la langue italienne ». Engagé en politique, il est exilé de Florence en 1302 et ne la reverra jamais. En exil, il écrit la Divine Comédie, voyage imaginaire à travers l'Enfer, le Purgatoire et le Paradis, en tercets d'hendécasyllabes (terza rima). En choisissant le toscan plutôt que le latin, il fonde l'italien littéraire. Béatrice, aimée dans sa jeunesse, y devient son guide vers Dieu.",
+   "translation": [
+    [
+     "Au milieu du chemin de notre vie",
+     "je me retrouvai dans une forêt obscure,",
+     "car la voie droite était perdue."
+    ],
+    [
+     "Ah, qu'il est dur de dire ce qu'était",
+     "cette forêt sauvage, âpre et puissante,",
+     "qui dans la pensée renouvelle la peur !"
+    ],
+    [
+     "Elle est si amère que la mort l'est à peine plus ;",
+     "mais pour parler du bien que j'y trouvai,",
+     "je dirai les autres choses que j'y ai vues."
+    ],
+    [
+     "Je ne sais pas bien redire comment j'y entrai,",
+     "tant j'étais plein de sommeil à ce moment",
+     "où j'abandonnai la vraie voie."
+    ]
+   ],
+   "group": ""
+  },
+  {
+   "id": "inferno5",
+   "title": "Inferno, canto V (v. 100-107)",
+   "author": "Dante Alighieri",
+   "year": "vers 1306",
+   "lang": "it",
+   "note": "Francesca da Rimini raconte son amour pour Paolo : trois tercets qui commencent par « Amor ».",
+   "stanzas": [
+    [
+     "Amor, ch'al cor gentil ratto s'apprende,",
+     "prese costui de la bella persona",
+     "che mi fu tolta; e 'l modo ancor m'offende."
+    ],
+    [
+     "Amor, ch'a nullo amato amar perdona,",
+     "mi prese del costui piacer sì forte,",
+     "che, come vedi, ancor non m'abbandona."
+    ],
+    [
+     "Amor condusse noi ad una morte.",
+     "Caina attende chi a vita ci spense."
+    ]
+   ],
+   "about": "Au deuxième cercle de l'Enfer, celui des luxurieux emportés par une tempête éternelle, Dante rencontre Francesca da Rimini et Paolo Malatesta. Francesca, mariée à Gianciotto Malatesta, s'éprit de son beau-frère Paolo ; le mari les surprit et les tua tous les deux (vers 1285). Les trois tercets qui commencent par « Amor » sont parmi les plus célèbres de la Comédie. La Caïne, où est attendu l'assassin, est la zone de l'Enfer réservée aux traîtres envers leurs proches.",
+   "poet": "Dante Alighieri (1265-1321), Florentin, est le « père de la langue italienne ». Engagé en politique, il est exilé de Florence en 1302 et ne la reverra jamais. En exil, il écrit la Divine Comédie, voyage imaginaire à travers l'Enfer, le Purgatoire et le Paradis, en tercets d'hendécasyllabes (terza rima). En choisissant le toscan plutôt que le latin, il fonde l'italien littéraire. Béatrice, aimée dans sa jeunesse, y devient son guide vers Dieu.",
+   "translation": [
+    [
+     "L'amour, qui s'empare vite d'un cœur noble,",
+     "prit celui-ci pour le beau corps",
+     "qui me fut ravi ; et la manière m'offense encore."
+    ],
+    [
+     "L'amour, qui ne dispense aucun aimé d'aimer,",
+     "me prit si fort du charme de celui-ci",
+     "que, comme tu vois, il ne m'abandonne pas encore."
+    ],
+    [
+     "L'amour nous conduisit à une même mort.",
+     "La Caïne attend celui qui nous ôta la vie."
+    ]
+   ],
+   "group": ""
+  },
+  {
+   "id": "paradiso33",
+   "title": "Paradiso, canto XXXIII (v. 1-9)",
+   "author": "Dante Alighieri",
+   "year": "vers 1320",
+   "lang": "it",
+   "note": "La prière de saint Bernard à la Vierge, au sommet du Paradis.",
+   "stanzas": [
+    [
+     "Vergine Madre, figlia del tuo figlio,",
+     "umile e alta più che creatura,",
+     "termine fisso d'etterno consiglio,"
+    ],
+    [
+     "tu se' colei che l'umana natura",
+     "nobilitasti sì, che 'l suo fattore",
+     "non disdegnò di farsi sua fattura."
+    ],
+    [
+     "Nel ventre tuo si raccese l'amore,",
+     "per lo cui caldo ne l'etterna pace",
+     "così è germinato questo fiore."
+    ]
+   ],
+   "about": "Le dernier chant de la Divine Comédie s'ouvre sur la prière de saint Bernard à la Vierge Marie, pour qu'elle obtienne à Dante la grâce de voir Dieu. Ces tercets jouent sur des paradoxes théologiques : vierge et mère, fille de son propre fils, humble et pourtant la plus haute des créatures. La « fleur » est la rose céleste formée par les bienheureux.",
+   "poet": "Dante Alighieri (1265-1321), Florentin, est le « père de la langue italienne ». Engagé en politique, il est exilé de Florence en 1302 et ne la reverra jamais. En exil, il écrit la Divine Comédie, voyage imaginaire à travers l'Enfer, le Purgatoire et le Paradis, en tercets d'hendécasyllabes (terza rima). En choisissant le toscan plutôt que le latin, il fonde l'italien littéraire. Béatrice, aimée dans sa jeunesse, y devient son guide vers Dieu.",
+   "translation": [
+    [
+     "Vierge Mère, fille de ton fils,",
+     "humble et haute plus qu'aucune créature,",
+     "terme fixé d'un éternel dessein,"
+    ],
+    [
+     "tu es celle qui la nature humaine",
+     "as ennoblie au point que son Créateur",
+     "ne dédaigna pas de se faire sa créature."
+    ],
+    [
+     "Dans ton sein se ralluma l'amour,",
+     "par la chaleur duquel, dans la paix éternelle,",
+     "cette fleur a ainsi germé."
+    ]
+   ],
+   "group": ""
+  },
+  {
+   "id": "cantico",
+   "title": "Cantico delle creature",
+   "author": "San Francesco d'Assisi",
+   "year": "vers 1225",
+   "lang": "it",
+   "note": "L'un des premiers textes de la littérature italienne, en dialecte ombrien. La reconnaissance vocale est indulgente avec son orthographe ancienne.",
+   "stanzas": [
+    [
+     "Altissimu, onnipotente, bon Signore,",
+     "tue so' le laude, la gloria e l'honore et onne benedictione."
+    ],
+    [
+     "Ad te solo, Altissimo, se konfàno,",
+     "et nullu homo ène dignu te mentovare."
+    ],
+    [
+     "Laudato sie, mi' Signore, cum tucte le tue creature,",
+     "spetialmente messor lo frate Sole,",
+     "lo qual è iorno, et allumini noi per lui."
+    ],
+    [
+     "Et ellu è bellu e radiante cum grande splendore:",
+     "de te, Altissimo, porta significatione."
+    ],
+    [
+     "Laudato si', mi' Signore, per sora Luna e le stelle:",
+     "in celu l'ài formate clarite et pretiose et belle."
+    ],
+    [
+     "Laudato si', mi' Signore, per frate Vento",
+     "et per aere et nubilo et sereno et onne tempo,",
+     "per lo quale a le tue creature dài sustentamento."
+    ],
+    [
+     "Laudato si', mi' Signore, per sor'Acqua,",
+     "la quale è multo utile et humile et pretiosa et casta."
+    ],
+    [
+     "Laudato si', mi' Signore, per frate Focu,",
+     "per lo quale ennallumini la nocte:",
+     "ed ello è bello et iocundo et robustoso et forte."
+    ],
+    [
+     "Laudato si', mi' Signore, per sora nostra matre Terra,",
+     "la quale ne sustenta et governa,",
+     "et produce diversi fructi con coloriti flori et herba."
+    ],
+    [
+     "Laudato si', mi' Signore, per quelli ke perdonano per lo tuo amore",
+     "et sostengono infirmitate et tribulatione."
+    ],
+    [
+     "Beati quelli ke 'l sosterranno in pace,",
+     "ka da te, Altissimo, sirano incoronati."
+    ],
+    [
+     "Laudato si', mi' Signore, per sora nostra Morte corporale,",
+     "da la quale nullu homo vivente pò skappare:",
+     "guai a quelli ke morrano ne le peccata mortali;",
+     "beati quelli ke trovarà ne le tue sanctissime voluntati,",
+     "ka la morte secunda no 'l farrà male."
+    ],
+    [
+     "Laudate et benedicete mi' Signore et rengratiate",
+     "e serviateli cum grande humilitate."
+    ]
+   ],
+   "group": "saints",
+   "about": "Le Cantique des créatures (ou Cantique de frère Soleil), composé par saint François vers 1225, peu avant sa mort, alors qu'il était malade et presque aveugle. C'est l'un des plus anciens poèmes de la littérature italienne, écrit en dialecte ombrien et non en latin. François y loue Dieu à travers le soleil, la lune, le vent, l'eau, le feu, la terre et même « sœur la mort ». Le pape François en a tiré le titre de son encyclique Laudato si' (2015).",
+   "poet": "François d'Assise (1181/1182-1226), fils d'un riche marchand d'Assise, renonce à tous ses biens pour vivre dans la pauvreté et fonde l'ordre des Frères mineurs (franciscains). Patron de l'Italie, il est connu pour son amour de la création et des pauvres. Son Cantique des créatures, composé vers 1225, est l'un des tout premiers textes poétiques en langue italienne (en dialecte ombrien).",
+   "translation": [
+    [
+     "Très-Haut, tout-puissant, bon Seigneur,",
+     "à toi sont les louanges, la gloire, l'honneur et toute bénédiction."
+    ],
+    [
+     "À toi seul, Très-Haut, elles conviennent,",
+     "et nul homme n'est digne de te nommer."
+    ],
+    [
+     "Loué sois-tu, mon Seigneur, avec toutes tes créatures,",
+     "spécialement messire frère Soleil,",
+     "qui est le jour, et par lui tu nous illumines."
+    ],
+    [
+     "Et il est beau et rayonnant avec une grande splendeur :",
+     "de toi, Très-Haut, il porte la signification."
+    ],
+    [
+     "Loué sois-tu, mon Seigneur, pour sœur Lune et les étoiles :",
+     "dans le ciel tu les as formées, claires, précieuses et belles."
+    ],
+    [
+     "Loué sois-tu, mon Seigneur, pour frère Vent",
+     "et pour l'air et le nuage et le ciel serein et tous les temps,",
+     "par lesquels tu donnes à tes créatures leur subsistance."
+    ],
+    [
+     "Loué sois-tu, mon Seigneur, pour sœur Eau,",
+     "qui est très utile et humble et précieuse et chaste."
+    ],
+    [
+     "Loué sois-tu, mon Seigneur, pour frère Feu,",
+     "par qui tu éclaires la nuit :",
+     "et il est beau et joyeux et vigoureux et fort."
+    ],
+    [
+     "Loué sois-tu, mon Seigneur, pour sœur notre mère la Terre,",
+     "qui nous porte et nous gouverne,",
+     "et produit divers fruits avec les fleurs colorées et l'herbe."
+    ],
+    [
+     "Loué sois-tu, mon Seigneur, pour ceux qui pardonnent par amour pour toi",
+     "et supportent maladies et épreuves."
+    ],
+    [
+     "Heureux ceux qui les supporteront en paix,",
+     "car par toi, Très-Haut, ils seront couronnés."
+    ],
+    [
+     "Loué sois-tu, mon Seigneur, pour sœur notre mort corporelle,",
+     "à qui nul homme vivant ne peut échapper :",
+     "malheur à ceux qui mourront en état de péché mortel ;",
+     "heureux ceux qu'elle trouvera dans tes très saintes volontés,",
+     "car la seconde mort ne leur fera point de mal."
+    ],
+    [
+     "Louez et bénissez mon Seigneur, et rendez-lui grâce,",
+     "et servez-le avec grande humilité."
+    ]
+   ]
+  },
+  {
+   "id": "solo_pensoso",
+   "title": "Solo et pensoso",
+   "author": "Francesco Petrarca",
+   "year": "XIVe s.",
+   "lang": "it",
+   "note": "Un sonnet du Canzoniere : le poète fuit les hommes, mais l'Amour le suit partout.",
+   "stanzas": [
+    [
+     "Solo et pensoso i più deserti campi",
+     "vo mesurando a passi tardi et lenti,",
+     "et gli occhi porto per fuggire intenti",
+     "ove vestigio human l'arena stampi."
+    ],
+    [
+     "Altro schermo non trovo che mi scampi",
+     "dal manifesto accorger de le genti,",
+     "perché negli atti d'alegrezza spenti",
+     "di fuor si legge com'io dentro avampi:"
+    ],
+    [
+     "sì ch'io mi credo omai che monti et piagge",
+     "et fiumi et selve sappian di che tempre",
+     "sia la mia vita, ch'è celata altrui."
+    ],
+    [
+     "Ma pur sì aspre vie né sì selvagge",
+     "cercar non so, ch'Amor non venga sempre",
+     "ragionando con meco, et io con lui."
+    ]
+   ],
+   "about": "Sonnet 35 du Canzoniere de Pétrarque. Le poète, tourmenté par son amour pour Laure, fuit la compagnie des hommes et marche seul dans des campagnes désertes, pour que personne ne lise sur son visage le feu qui le brûle. Mais il a beau chercher les chemins les plus sauvages, l'Amour le suit toujours et converse avec lui. C'est un modèle du sonnet italien : deux quatrains et deux tercets d'hendécasyllabes.",
+   "poet": "Pétrarque (1304-1374), né à Arezzo, a vécu une grande partie de sa vie en Provence, près d'Avignon. Humaniste passionné par l'Antiquité latine, il est surtout célèbre pour son Canzoniere, 366 poèmes inspirés par son amour pour Laure. Il a fixé la forme du sonnet et imposé un modèle de poésie amoureuse (le « pétrarquisme ») imité dans toute l'Europe pendant trois siècles.",
+   "translation": [
+    [
+     "Seul et pensif, les champs les plus déserts",
+     "je vais arpentant à pas tardifs et lents,",
+     "et je garde les yeux attentifs à fuir",
+     "les lieux où une trace humaine marque le sable."
+    ],
+    [
+     "Je ne trouve d'autre abri qui me sauve",
+     "du regard évident des gens,",
+     "car dans mes gestes éteints de toute allégresse",
+     "on lit au dehors comme je brûle au dedans :"
+    ],
+    [
+     "si bien que je crois désormais que monts et rivages",
+     "et fleuves et forêts savent de quelle trempe",
+     "est ma vie, qui est cachée aux autres."
+    ],
+    [
+     "Et pourtant de chemins si âpres ni si sauvages",
+     "je ne sais trouver, que l'Amour ne vienne toujours",
+     "discourir avec moi, et moi avec lui."
+    ]
+   ],
+   "group": ""
+  },
+  {
+   "id": "giovinezza",
+   "title": "Canzona di Bacco (extrait)",
+   "author": "Lorenzo de' Medici",
+   "year": "1490",
+   "lang": "it",
+   "note": "Le refrain de Laurent le Magnifique pour le carnaval de Florence : profite de la jeunesse !",
+   "stanzas": [
+    [
+     "Quant'è bella giovinezza,",
+     "che si fugge tuttavia!",
+     "chi vuol esser lieto, sia:",
+     "di doman non c'è certezza."
+    ],
+    [
+     "Quest'è Bacco e Arianna,",
+     "belli, e l'un dell'altro ardenti:",
+     "perché 'l tempo fugge e inganna,",
+     "sempre insieme stan contenti."
+    ]
+   ],
+   "about": "Le Trionfo di Bacco e Arianna (vers 1490) est un « chant de carnaval » que Laurent le Magnifique écrivit pour les défilés de chars des fêtes florentines. Bacchus, dieu du vin, et Ariane, qu'il a consolée après son abandon par Thésée, ouvrent un cortège joyeux. Le refrain est une invitation à profiter de la jeunesse, car de demain rien n'est sûr : c'est le carpe diem de la Renaissance florentine.",
+   "poet": "Laurent de Médicis, dit le Magnifique (1449-1492), gouverne de fait Florence à la fin du XVe siècle. Banquier, diplomate et mécène de Botticelli, Michel-Ange et Ghirlandaio, il est aussi un vrai poète. Ses « chants de carnaval » étaient chantés dans les défilés des fêtes florentines.",
+   "translation": [
+    [
+     "Qu'elle est belle, la jeunesse,",
+     "qui pourtant s'enfuit sans cesse !",
+     "Qui veut être joyeux, qu'il le soit :",
+     "de demain il n'y a nulle certitude."
+    ],
+    [
+     "Voici Bacchus et Ariane,",
+     "beaux, et brûlant l'un pour l'autre :",
+     "parce que le temps fuit et trompe,",
+     "ils restent toujours ensemble, heureux."
+    ]
+   ],
+   "group": ""
+  },
+  {
+   "id": "alla_sera",
+   "title": "Alla sera",
+   "author": "Ugo Foscolo",
+   "year": "1803",
+   "lang": "it",
+   "note": "Le soir apaise le poète : une image de la paix éternelle.",
+   "stanzas": [
+    [
+     "Forse perché della fatal quiete",
+     "tu sei l'immago a me sì cara vieni",
+     "o Sera! E quando ti corteggian liete",
+     "le nubi estive e i zeffiri sereni,"
+    ],
+    [
+     "e quando dal nevoso aere inquiete",
+     "tenebre e lunghe all'universo meni",
+     "sempre scendi invocata, e le secrete",
+     "vie del mio cor soavemente tieni."
+    ],
+    [
+     "Vagar mi fai co' miei pensier su l'orme",
+     "che vanno al nulla eterno; e intanto fugge",
+     "questo reo tempo, e van con lui le torme"
+    ],
+    [
+     "delle cure onde meco egli si strugge;",
+     "e mentre io guardo la tua pace, dorme",
+     "quello spirto guerrier ch'entro mi rugge."
+    ]
+   ],
+   "about": "Sonnet publié en 1803, placé par Foscolo en tête de ses sonnets. Le soir lui est cher parce qu'il est l'image de la « paix fatale », c'est-à-dire de la mort. Qu'il vienne doux en été ou sombre en hiver, il apaise le poète : en le contemplant, il oublie les malheurs de son époque et sent s'endormir l'« esprit guerrier » qui rugit en lui.",
+   "poet": "Ugo Foscolo (1778-1827), né sur l'île grecque de Zante (Zacinto) d'un père vénitien et d'une mère grecque, est une figure du néoclassicisme et du premier romantisme italiens. Patriote déçu par Napoléon, il refuse de prêter serment aux Autrichiens et meurt en exil à Londres. On lui doit les Sonnets, le poème Dei Sepolcri et le roman Les Dernières Lettres de Jacopo Ortis.",
+   "translation": [
+    [
+     "Peut-être parce que de la paix fatale",
+     "tu es l'image, tu viens à moi si chère,",
+     "ô Soir ! Et quand te font joyeusement cortège",
+     "les nuages d'été et les zéphyrs sereins,"
+    ],
+    [
+     "et quand de l'air neigeux, inquiètes",
+     "et longues, tu mènes les ténèbres sur l'univers,",
+     "tu descends toujours désiré, et les secrètes",
+     "voies de mon cœur tu tiens doucement."
+    ],
+    [
+     "Tu me fais errer avec mes pensées sur les traces",
+     "qui vont au néant éternel ; et cependant fuit",
+     "ce temps mauvais, et avec lui s'en vont les foules"
+    ],
+    [
+     "des soucis dont il se consume avec moi ;",
+     "et tandis que je contemple ta paix, dort",
+     "cet esprit guerrier qui rugit en moi."
+    ]
+   ],
+   "group": ""
+  },
+  {
+   "id": "zacinto",
+   "title": "A Zacinto",
+   "author": "Ugo Foscolo",
+   "year": "1803",
+   "lang": "it",
+   "note": "Foscolo, exilé, salue son île natale de Zante, comme Ulysse retrouvant Ithaque.",
+   "stanzas": [
+    [
+     "Né più mai toccherò le sacre sponde",
+     "ove il mio corpo fanciulletto giacque,",
+     "Zacinto mia, che te specchi nell'onde",
+     "del greco mar da cui vergine nacque"
+    ],
+    [
+     "Venere, e fea quelle isole feconde",
+     "col suo primo sorriso, onde non tacque",
+     "le tue limpide nubi e le tue fronde",
+     "l'inclito verso di colui che l'acque"
+    ],
+    [
+     "cantò fatali, ed il diverso esiglio",
+     "per cui bello di fama e di sventura",
+     "baciò la sua petrosa Itaca Ulisse."
+    ],
+    [
+     "Tu non altro che il canto avrai del figlio,",
+     "o materna mia terra; a noi prescrisse",
+     "il fato illacrimata sepoltura."
+    ]
+   ],
+   "about": "Sonnet écrit vers 1802-1803. Foscolo, en exil, sait qu'il ne reverra jamais Zante (Zacinto), l'île grecque où il est né. Il la rattache à la mythologie : Vénus est née de la mer voisine, et Homère a chanté les îles ioniennes. Il se compare à Ulysse, qui put finalement embrasser Ithaque, alors que lui n'aura qu'une « sépulture sans larmes » en terre étrangère. Le poème entier ne forme qu'une seule longue phrase sur les deux quatrains et le premier tercet.",
+   "poet": "Ugo Foscolo (1778-1827), né sur l'île grecque de Zante (Zacinto) d'un père vénitien et d'une mère grecque, est une figure du néoclassicisme et du premier romantisme italiens. Patriote déçu par Napoléon, il refuse de prêter serment aux Autrichiens et meurt en exil à Londres. On lui doit les Sonnets, le poème Dei Sepolcri et le roman Les Dernières Lettres de Jacopo Ortis.",
+   "translation": [
+    [
+     "Jamais plus je ne toucherai les rives sacrées",
+     "où mon corps d'enfant reposa,",
+     "ma Zante, toi qui te mires dans les flots",
+     "de la mer grecque d'où naquit vierge"
+    ],
+    [
+     "Vénus, qui rendit ces îles fécondes",
+     "de son premier sourire, si bien que ne tut pas",
+     "tes nuages limpides et tes frondaisons",
+     "le vers illustre de celui qui chanta"
+    ],
+    [
+     "les eaux fatales, et le long exil",
+     "par lequel, beau de gloire et de malheur,",
+     "Ulysse baisa son Ithaque rocheuse."
+    ],
+    [
+     "Toi, tu n'auras rien d'autre que le chant de ton fils,",
+     "ô ma terre maternelle ; à nous a prescrit",
+     "le destin une sépulture sans larmes."
+    ]
+   ],
+   "group": ""
+  },
+  {
+   "id": "cinque_maggio",
+   "title": "Il cinque maggio (strofe 1-2)",
+   "author": "Alessandro Manzoni",
+   "year": "1821",
+   "lang": "it",
+   "note": "L'ode de Manzoni à la mort de Napoléon, le 5 mai 1821.",
+   "stanzas": [
+    [
+     "Ei fu. Siccome immobile,",
+     "dato il mortal sospiro,",
+     "stette la spoglia immemore",
+     "orba di tanto spiro,",
+     "così percossa, attonita",
+     "la terra al nunzio sta,"
+    ],
+    [
+     "muta pensando all'ultima",
+     "ora dell'uom fatale;",
+     "né sa quando una simile",
+     "orma di piè mortale",
+     "la sua cruenta polvere",
+     "a calpestar verrà."
+    ]
+   ],
+   "about": "Ode écrite en quelques jours en juillet 1821, quand Manzoni apprend la mort de Napoléon à Sainte-Hélène, le 5 mai 1821. Le poème s'ouvre sur deux mots secs, « Ei fu » (« Il fut »), puis montre la terre entière frappée de stupeur. Manzoni retrace ensuite la gloire et la chute de l'empereur, et termine sur sa conversion et la miséricorde de Dieu. L'ode, censurée en Autriche, circula en manuscrit et fut traduite en allemand par Goethe.",
+   "poet": "Alessandro Manzoni (1785-1873), Milanais, petit-fils du juriste Beccaria, est l'auteur des Fiancés (I promessi sposi), le grand roman italien du XIXe siècle. Catholique fervent après sa conversion, il écrit aussi des hymnes sacrés, des tragédies et des odes. Il a beaucoup contribué à faire du florentin parlé la langue commune des Italiens.",
+   "translation": [
+    [
+     "Il fut. De même qu'immobile,",
+     "après le dernier soupir,",
+     "la dépouille resta sans mémoire,",
+     "privée d'un si grand souffle,",
+     "ainsi frappée, stupéfaite,",
+     "la terre se tient à la nouvelle,"
+    ],
+    [
+     "muette, pensant à l'ultime",
+     "heure de l'homme du destin ;",
+     "et elle ne sait quand une semblable",
+     "empreinte de pied mortel",
+     "sa poussière sanglante",
+     "viendra fouler."
+    ]
+   ],
+   "group": ""
+  },
+  {
+   "id": "silvia",
+   "title": "A Silvia (strofa 1)",
+   "author": "Giacomo Leopardi",
+   "year": "1828",
+   "lang": "it",
+   "note": "Leopardi se souvient de Silvia, la jeune fille morte avant d'avoir vécu sa jeunesse.",
+   "stanzas": [
+    [
+     "Silvia, rimembri ancora",
+     "quel tempo della tua vita mortale,",
+     "quando beltà splendea",
+     "negli occhi tuoi ridenti e fuggitivi,",
+     "e tu, lieta e pensosa, il limitare",
+     "di gioventù salivi?"
+    ]
+   ],
+   "about": "A Silvia, écrit à Pise en 1828, s'adresse à une jeune fille de Recanati morte jeune, probablement Teresa Fattorini, la fille du cocher de la famille Leopardi, emportée par la tuberculose. Le poète se souvient de son chant qu'il entendait depuis sa chambre d'étude. Silvia devient le symbole des espérances de la jeunesse, trahies par la nature. Ces six premiers vers évoquent le moment où elle franchissait le seuil de la jeunesse.",
+   "poet": "Giacomo Leopardi (1798-1837), né à Recanati dans les Marches, est le plus grand poète italien du XIXe siècle. Enfant prodige, il passe sa jeunesse enfermé dans l'immense bibliothèque de son père, où il apprend seul le grec, le latin et l'hébreu, au prix d'une santé ruinée. Ses Canti mêlent une musique très pure à un pessimisme lucide : la nature est indifférente au bonheur des hommes, mais l'imagination, le souvenir et l'amitié restent des refuges. Il meurt à Naples à 38 ans.",
+   "translation": [
+    [
+     "Silvia, te souviens-tu encore",
+     "de ce temps de ta vie mortelle,",
+     "quand la beauté resplendissait",
+     "dans tes yeux rieurs et fuyants,",
+     "et que toi, joyeuse et pensive, le seuil",
+     "de la jeunesse tu gravissais ?"
+    ]
+   ],
+   "group": ""
+  },
+  {
+   "id": "pianto_antico",
+   "title": "Pianto antico",
+   "author": "Giosuè Carducci",
+   "year": "1871",
+   "lang": "it",
+   "note": "Carducci pleure son petit garçon : le grenadier refleurit, l'enfant ne reviendra pas.",
+   "stanzas": [
+    [
+     "L'albero a cui tendevi",
+     "la pargoletta mano,",
+     "il verde melograno",
+     "da' bei vermigli fior,"
+    ],
+    [
+     "nel muto orto solingo",
+     "rinverdì tutto or ora",
+     "e giugno lo ristora",
+     "di luce e di calor."
+    ],
+    [
+     "Tu fior de la mia pianta",
+     "percossa e inaridita,",
+     "tu de l'inutil vita",
+     "estremo unico fior,"
+    ],
+    [
+     "sei ne la terra fredda,",
+     "sei ne la terra negra;",
+     "né il sol più ti rallegra",
+     "né ti risveglia amor."
+    ]
+   ],
+   "about": "Écrit en 1871 après la mort de Dante, le fils de Carducci, à l'âge de trois ans. Le poète oppose le grenadier du jardin, vers lequel l'enfant tendait la main et qui reverdit au printemps, à son fils, « unique fleur » de sa vie, désormais dans la terre froide. Le titre, « Pleur antique », rappelle que la douleur d'un père devant la mort d'un enfant est aussi vieille que l'humanité. Les strophes sont de petits vers de sept syllabes.",
+   "poet": "Giosuè Carducci (1835-1907), Toscan, professeur à l'université de Bologne, est le poète officiel de l'Italie unifiée. Admirateur de l'Antiquité, il cherche à retrouver dans ses Odes barbares le rythme de la poésie latine. Il est le premier Italien à recevoir le prix Nobel de littérature, en 1906.",
+   "translation": [
+    [
+     "L'arbre vers lequel tu tendais",
+     "ta toute petite main,",
+     "le vert grenadier",
+     "aux belles fleurs vermeilles,"
+    ],
+    [
+     "dans le jardin muet et solitaire",
+     "vient de reverdir tout entier",
+     "et juin le réconforte",
+     "de lumière et de chaleur."
+    ],
+    [
+     "Toi, fleur de ma plante",
+     "frappée et desséchée,",
+     "toi, de ma vie inutile",
+     "l'ultime et unique fleur,"
+    ],
+    [
+     "tu es dans la terre froide,",
+     "tu es dans la terre noire ;",
+     "le soleil ne te réjouit plus",
+     "ni l'amour ne te réveille."
+    ]
+   ],
+   "group": ""
+  },
+  {
+   "id": "san_martino",
+   "title": "San Martino",
+   "author": "Giosuè Carducci",
+   "year": "1883",
+   "lang": "it",
+   "note": "Un village de Maremme à la Saint-Martin : brouillard, vin nouveau et oiseaux migrateurs.",
+   "stanzas": [
+    [
+     "La nebbia a gl'irti colli",
+     "piovigginando sale,",
+     "e sotto il maestrale",
+     "urla e biancheggia il mar;"
+    ],
+    [
+     "ma per le vie del borgo",
+     "dal ribollir de' tini",
+     "va l'aspro odor de i vini",
+     "l'anime a rallegrar."
+    ],
+    [
+     "Gira su' ceppi accesi",
+     "lo spiedo scoppiettando:",
+     "sta il cacciator fischiando",
+     "su l'uscio a rimirar"
+    ],
+    [
+     "tra le rossastre nubi",
+     "stormi d'uccelli neri,",
+     "com'esuli pensieri,",
+     "nel vespero migrar."
+    ]
+   ],
+   "about": "Poème des Rime nuove (1887). La Saint-Martin, le 11 novembre, est en Italie le moment où l'on goûte le vin nouveau. Carducci peint un paysage d'automne dans la Maremme toscane : brouillard sur les collines, mer agitée par le mistral, puis l'odeur des cuves dans le village et la broche qui tourne au feu. La dernière image, des oiseaux noirs qui migrent « comme des pensées exilées », glisse vers la mélancolie.",
+   "poet": "Giosuè Carducci (1835-1907), Toscan, professeur à l'université de Bologne, est le poète officiel de l'Italie unifiée. Admirateur de l'Antiquité, il cherche à retrouver dans ses Odes barbares le rythme de la poésie latine. Il est le premier Italien à recevoir le prix Nobel de littérature, en 1906.",
+   "translation": [
+    [
+     "Le brouillard vers les collines hérissées",
+     "monte en bruinant,",
+     "et sous le mistral",
+     "hurle et blanchit la mer ;"
+    ],
+    [
+     "mais par les rues du bourg,",
+     "du bouillonnement des cuves,",
+     "va l'âpre odeur des vins",
+     "réjouir les âmes."
+    ],
+    [
+     "Sur les bûches allumées tourne",
+     "la broche en crépitant :",
+     "le chasseur se tient, sifflant,",
+     "sur le seuil, à regarder,"
+    ],
+    [
+     "parmi les nuages rougeâtres,",
+     "des nuées d'oiseaux noirs,",
+     "comme des pensées exilées,",
+     "migrer dans le soir."
+    ]
+   ],
+   "group": ""
+  },
+  {
+   "id": "x_agosto",
+   "title": "X Agosto",
+   "author": "Giovanni Pascoli",
+   "year": "1896",
+   "lang": "it",
+   "note": "Pascoli pense à son père, tué un 10 août, nuit des étoiles filantes de la Saint-Laurent.",
+   "stanzas": [
+    [
+     "San Lorenzo, io lo so perché tanto",
+     "di stelle per l'aria tranquilla",
+     "arde e cade, perché sì gran pianto",
+     "nel concavo cielo sfavilla."
+    ],
+    [
+     "Ritornava una rondine al tetto:",
+     "l'uccisero: cadde tra spini:",
+     "ella aveva nel becco un insetto:",
+     "la cena de' suoi rondinini."
+    ],
+    [
+     "Ora è là, come in croce, che tende",
+     "quel verme a quel cielo lontano;",
+     "e il suo nido è nell'ombra, che attende,",
+     "che pigola sempre più piano."
+    ],
+    [
+     "Anche un uomo tornava al suo nido:",
+     "l'uccisero: disse: Perdono;",
+     "e restò negli aperti occhi un grido:",
+     "portava due bambole in dono..."
+    ],
+    [
+     "Ora là, nella casa romita,",
+     "lo aspettano, aspettano in vano:",
+     "egli immobile, attonito, addita",
+     "le bambole al cielo lontano."
+    ],
+    [
+     "E tu, Cielo, dall'alto dei mondi",
+     "sereni, infinito, immortale,",
+     "oh! d'un pianto di stelle lo inondi",
+     "quest'atomo opaco del Male!"
+    ]
+   ],
+   "about": "Le 10 août, fête de saint Laurent, est la nuit des étoiles filantes, appelées en Italie les « larmes de saint Laurent ». C'est aussi le jour où le père de Pascoli fut assassiné en 1867, en rentrant chez lui en carriole. Le poème met en parallèle une hirondelle tuée en rapportant la nourriture à ses petits et un homme tué en rapportant deux poupées à ses enfants. Le ciel répond au mal de la Terre, « cet atome obscur », par une pluie d'étoiles.",
+   "poet": "Giovanni Pascoli (1855-1912), né en Romagne, voit son enfance brisée par l'assassinat de son père en 1867, jamais élucidé, puis par la mort de sa mère et de plusieurs frères et sœurs. Ses recueils (Myricae, Canti di Castelvecchio) parlent de la campagne, des oiseaux, des choses humbles et des morts, avec une langue très musicale, pleine d'onomatopées. Il succède à Carducci à l'université de Bologne.",
+   "translation": [
+    [
+     "Saint Laurent, je sais pourquoi tant",
+     "d'étoiles dans l'air tranquille",
+     "brûlent et tombent, pourquoi un si grand pleur",
+     "étincelle dans la voûte du ciel."
+    ],
+    [
+     "Une hirondelle revenait au toit :",
+     "on la tua : elle tomba parmi les épines :",
+     "elle avait dans le bec un insecte :",
+     "le dîner de ses petits."
+    ],
+    [
+     "Maintenant elle est là, comme en croix, et tend",
+     "ce ver vers ce ciel lointain ;",
+     "et son nid est dans l'ombre, qui attend,",
+     "qui piaille de plus en plus bas."
+    ],
+    [
+     "Un homme aussi revenait à son nid :",
+     "on le tua : il dit : Pardon ;",
+     "et dans ses yeux ouverts resta un cri :",
+     "il apportait deux poupées en cadeau…"
+    ],
+    [
+     "Maintenant là-bas, dans la maison isolée,",
+     "on l'attend, on l'attend en vain :",
+     "lui, immobile, stupéfait, montre",
+     "les poupées au ciel lointain."
+    ],
+    [
+     "Et toi, Ciel, du haut des mondes",
+     "sereins, infini, immortel,",
+     "oh ! d'un pleur d'étoiles tu inondes",
+     "cet atome obscur du Mal !"
+    ]
+   ],
+   "group": ""
+  },
+  {
+   "id": "novembre",
+   "title": "Novembre",
+   "author": "Giovanni Pascoli",
+   "year": "1891",
+   "lang": "it",
+   "note": "Une belle journée d'automne qui ressemble au printemps… mais c'est « l'été froid des morts ».",
+   "stanzas": [
+    [
+     "Gemmea l'aria, il sole così chiaro",
+     "che tu ricerchi gli albicocchi in fiore,",
+     "e del prunalbo l'odorino amaro",
+     "senti nel cuore..."
+    ],
+    [
+     "Ma secco è il pruno, e le stecchite piante",
+     "di nere trame segnano il sereno,",
+     "e vuoto il cielo, e cavo al piè sonante",
+     "sembra il terreno."
+    ],
+    [
+     "Silenzio, intorno: solo, alle ventate,",
+     "odi lontano, da giardini ed orti,",
+     "di foglie un cader fragile. È l'estate,",
+     "fredda, dei morti."
+    ]
+   ],
+   "about": "Poème de Myricae (1891), recueil dont le titre latin désigne les humbles tamaris de Virgile. C'est l'« été de la Saint-Martin » : l'air limpide et le soleil donnent l'illusion du printemps, au point de chercher les abricotiers en fleur. Mais les arbres sont secs, le ciel vide et la terre sonne creux sous les pas. Le dernier vers retourne l'illusion : c'est l'été « froid, des morts », en novembre, mois de la commémoration des défunts.",
+   "poet": "Giovanni Pascoli (1855-1912), né en Romagne, voit son enfance brisée par l'assassinat de son père en 1867, jamais élucidé, puis par la mort de sa mère et de plusieurs frères et sœurs. Ses recueils (Myricae, Canti di Castelvecchio) parlent de la campagne, des oiseaux, des choses humbles et des morts, avec une langue très musicale, pleine d'onomatopées. Il succède à Carducci à l'université de Bologne.",
+   "translation": [
+    [
+     "L'air comme une gemme, le soleil si clair",
+     "que tu cherches les abricotiers en fleur,",
+     "et de l'aubépine la légère odeur amère",
+     "tu sens dans ton cœur…"
+    ],
+    [
+     "Mais l'aubépine est sèche, et les plantes décharnées",
+     "de leurs trames noires zèbrent le ciel serein,",
+     "et vide est le ciel, et creux sous le pied qui résonne",
+     "semble le sol."
+    ],
+    [
+     "Silence, alentour : seulement, aux coups de vent,",
+     "tu entends au loin, des jardins et des potagers,",
+     "une fragile chute de feuilles. C'est l'été,",
+     "froid, des morts."
+    ]
+   ],
+   "group": ""
+  },
+  {
+   "id": "lavandare",
+   "title": "Lavandare",
+   "author": "Giovanni Pascoli",
+   "year": "1891",
+   "lang": "it",
+   "note": "Des lavandières chantent une complainte d'amour au bord d'un ruisseau, près d'une charrue abandonnée.",
+   "stanzas": [
+    [
+     "Nel campo mezzo grigio e mezzo nero",
+     "resta un aratro senza buoi che pare",
+     "dimenticato, tra il vapor leggero."
+    ],
+    [
+     "E cadenzato dalla gora viene",
+     "lo sciabordare delle lavandare",
+     "con tonfi spessi e lunghe cantilene:"
+    ],
+    [
+     "Il vento soffia e nevica la frasca,",
+     "e tu non torni ancora al tuo paese!",
+     "quando partisti, come son rimasta!",
+     "come l'aratro in mezzo alla maggese."
+    ]
+   ],
+   "about": "Madrigal de Myricae (1891). Un champ à moitié labouré sous la brume d'automne, une charrue abandonnée sans ses bœufs, et au loin le bruit des lavandières qui battent le linge au bord du canal en chantant. Les trois derniers vers reprennent un chant populaire des Marches : une femme se plaint que son homme, parti au loin, ne revienne pas, et se compare à la charrue oubliée au milieu de la jachère.",
+   "poet": "Giovanni Pascoli (1855-1912), né en Romagne, voit son enfance brisée par l'assassinat de son père en 1867, jamais élucidé, puis par la mort de sa mère et de plusieurs frères et sœurs. Ses recueils (Myricae, Canti di Castelvecchio) parlent de la campagne, des oiseaux, des choses humbles et des morts, avec une langue très musicale, pleine d'onomatopées. Il succède à Carducci à l'université de Bologne.",
+   "translation": [
+    [
+     "Dans le champ mi-gris et mi-noir",
+     "reste une charrue sans bœufs qui semble",
+     "oubliée, dans la vapeur légère."
+    ],
+    [
+     "Et rythmé, depuis le canal, vient",
+     "le clapotis des lavandières",
+     "avec des coups sourds répétés et de longues cantilènes :"
+    ],
+    [
+     "Le vent souffle et la ramée neige,",
+     "et toi tu ne reviens toujours pas au pays !",
+     "quand tu es parti, comme je suis restée !",
+     "comme la charrue au milieu de la jachère."
+    ]
+   ],
+   "group": ""
+  },
+  {
+   "id": "tu_scendi",
+   "title": "Tu scendi dalle stelle",
+   "author": "Sant'Alfonso Maria de' Liguori",
+   "year": "1754",
+   "lang": "it",
+   "note": "Le chant de Noël le plus connu d'Italie, chanté dans toutes les églises et par les zampognari.",
+   "stanzas": [
+    [
+     "Tu scendi dalle stelle,",
+     "o Re del Cielo,",
+     "e vieni in una grotta",
+     "al freddo e al gelo.",
+     "O Bambino mio divino,",
+     "io ti vedo qui a tremar;",
+     "o Dio beato!",
+     "Ah, quanto ti costò",
+     "l'avermi amato!"
+    ],
+    [
+     "A te, che sei del mondo",
+     "il Creatore,",
+     "mancano panni e fuoco,",
+     "o mio Signore.",
+     "Caro eletto pargoletto,",
+     "quanto questa povertà",
+     "più m'innamora,",
+     "giacché ti fece amor",
+     "povero ancora."
+    ],
+    [
+     "Tu lasci il bel gioire",
+     "del divin seno,",
+     "per giungere a penar",
+     "su questo fieno.",
+     "Dolce amore del mio core,",
+     "dove amor ti trasportò?",
+     "O Gesù mio,",
+     "perché tanto patir?",
+     "Per amor mio!"
+    ]
+   ],
+   "group": "saints",
+   "about": "Composé par saint Alphonse de Liguori en 1754 à Nola, près de Naples, d'abord en napolitain (Quanno nascette Ninno), puis réécrit en italien. C'est devenu le chant de Noël emblématique de l'Italie, joué par les zampognari (joueurs de cornemuse) dans les rues. Le chant médite sur le paradoxe de Noël : le Créateur du monde naît pauvre, dans le froid, par amour pour chacun.",
+   "poet": "Alphonse de Liguori (1696-1787), Napolitain, brillant avocat devenu prêtre, fonde en 1732 la congrégation des Rédemptoristes pour évangéliser les campagnes pauvres du royaume de Naples. Évêque, grand théologien moraliste, il est proclamé docteur de l'Église en 1871. Musicien et poète, il écrivait des cantiques simples en italien et en napolitain pour que le peuple puisse prier en chantant.",
+   "translation": [
+    [
+     "Tu descends des étoiles,",
+     "ô Roi du Ciel,",
+     "et tu viens dans une grotte",
+     "au froid et au gel.",
+     "Ô mon divin Enfant,",
+     "je te vois ici trembler ;",
+     "ô Dieu béni !",
+     "Ah, combien il t'en a coûté",
+     "de m'avoir aimé !"
+    ],
+    [
+     "À toi, qui es du monde",
+     "le Créateur,",
+     "il manque langes et feu,",
+     "ô mon Seigneur.",
+     "Cher petit enfant choisi,",
+     "combien cette pauvreté",
+     "me rend plus amoureux de toi,",
+     "puisque l'amour t'a fait",
+     "pauvre encore."
+    ],
+    [
+     "Tu quittes la belle joie",
+     "du sein divin,",
+     "pour en venir à souffrir",
+     "sur ce foin.",
+     "Doux amour de mon cœur,",
+     "où l'amour t'a-t-il emporté ?",
+     "Ô mon Jésus,",
+     "pourquoi tant souffrir ?",
+     "Par amour pour moi !"
+    ]
+   ]
+  },
+  {
+   "id": "donna_paradiso",
+   "title": "Donna de Paradiso (début)",
+   "author": "Jacopone da Todi",
+   "year": "fin du XIIIe s.",
+   "lang": "it",
+   "note": "Une « lauda » dramatique en ombrien ancien : un messager annonce à Marie l'arrestation de Jésus.",
+   "stanzas": [
+    [
+     "«Donna de Paradiso,",
+     "lo tuo figliolo è preso",
+     "Iesù Cristo beato."
+    ],
+    [
+     "Accurre, donna e vide",
+     "che la gente l'allide;",
+     "credo che lo s'occide,",
+     "tanto l'ò flagellato»."
+    ],
+    [
+     "«Como essere porria,",
+     "che non fece follia,",
+     "Cristo, la spene mia,",
+     "om l'avesse pigliato?»."
+    ]
+   ],
+   "group": "saints",
+   "about": "Le Pianto della Madonna (« la Plainte de la Vierge »), l'une des laude les plus célèbres de Jacopone da Todi, est un petit drame de la Passion à plusieurs voix : un messager, Marie, la foule et le Christ. Ces premières strophes montrent le messager qui annonce à Marie l'arrestation et la flagellation de Jésus, puis l'incrédulité de la mère. C'est un des sommets de la poésie religieuse italienne des origines.",
+   "poet": "Jacopone da Todi (vers 1230-1306), notaire de Todi en Ombrie, change de vie après la mort brutale de sa femme et devient frère franciscain, pénitent radical. Il écrit en dialecte ombrien des « laude », poèmes religieux populaires d'une grande force. Emprisonné pour s'être opposé au pape Boniface VIII, il est vénéré comme bienheureux. On lui attribue aussi le Stabat Mater.",
+   "translation": [
+    [
+     "« Dame du Paradis,",
+     "ton fils est pris,",
+     "Jésus-Christ le bienheureux."
+    ],
+    [
+     "Accours, dame, et vois",
+     "que les gens le frappent ;",
+     "je crois qu'ils vont le tuer,",
+     "tant ils l'ont flagellé. »"
+    ],
+    [
+     "« Comment pourrait-il se faire,",
+     "lui qui ne fit jamais de folie,",
+     "le Christ, mon espérance,",
+     "qu'on l'ait arrêté ? »"
+    ]
+   ]
+  },
+  {
+   "id": "adoro_te",
+   "title": "Adoro te devote (strophes 1-3)",
+   "author": "San Tommaso d'Aquino",
+   "year": "XIIIe s.",
+   "lang": "it",
+   "note": "Hymne en latin, à réciter avec la prononciation italienne de l'Église.",
+   "stanzas": [
+    [
+     "Adoro te devote, latens Deitas,",
+     "quae sub his figuris vere latitas:",
+     "tibi se cor meum totum subicit,",
+     "quia te contemplans totum deficit."
+    ],
+    [
+     "Visus, tactus, gustus in te fallitur,",
+     "sed auditu solo tuto creditur;",
+     "credo quidquid dixit Dei Filius:",
+     "nil hoc verbo Veritatis verius."
+    ],
+    [
+     "In cruce latebat sola Deitas,",
+     "at hic latet simul et humanitas;",
+     "ambo tamen credens atque confitens,",
+     "peto quod petivit latro paenitens."
+    ]
+   ],
+   "group": "saints",
+   "about": "Hymne eucharistique attribuée à saint Thomas d'Aquin, prière d'adoration devant l'hostie consacrée. Le poète affirme que les sens (la vue, le toucher, le goût) se trompent devant le pain consacré, et que seule la foi, fondée sur la parole du Christ, reconnaît sa présence. La troisième strophe évoque le bon larron, qui a reconnu le Christ sur la croix.",
+   "poet": "Thomas d'Aquin (1225-1274), né près d'Aquino dans le Latium, dominicain, est le plus grand théologien du Moyen Âge (la Somme théologique). En 1264, le pape Urbain IV lui confie l'office de la nouvelle fête du Corps du Christ (Fête-Dieu) : il compose alors des hymnes eucharistiques, dont le Pange lingua, le Tantum ergo et l'Adoro te, toujours chantés aujourd'hui. Il est docteur de l'Église.",
+   "translation": [
+    [
+     "Je t'adore avec ferveur, Déité cachée,",
+     "qui sous ces apparences te caches vraiment :",
+     "à toi mon cœur se soumet tout entier,",
+     "car à te contempler il défaille tout entier."
+    ],
+    [
+     "La vue, le toucher, le goût en toi se trompent,",
+     "mais par l'ouïe seule on croit avec sûreté ;",
+     "je crois tout ce qu'a dit le Fils de Dieu :",
+     "rien n'est plus vrai que cette parole de Vérité."
+    ],
+    [
+     "Sur la croix se cachait la divinité seule,",
+     "mais ici se cache aussi l'humanité ;",
+     "croyant pourtant et confessant l'une et l'autre,",
+     "je demande ce qu'a demandé le larron repentant."
+    ]
+   ]
+  },
+  {
+   "id": "tantum_ergo",
+   "title": "Tantum ergo",
+   "author": "San Tommaso d'Aquino",
+   "year": "1264",
+   "lang": "it",
+   "note": "Les deux dernières strophes du Pange lingua, chantées à la bénédiction du Saint-Sacrement. En latin.",
+   "stanzas": [
+    [
+     "Tantum ergo Sacramentum",
+     "veneremur cernui:",
+     "et antiquum documentum",
+     "novo cedat ritui:",
+     "praestet fides supplementum",
+     "sensuum defectui."
+    ],
+    [
+     "Genitori, Genitoque",
+     "laus et iubilatio,",
+     "salus, honor, virtus quoque",
+     "sit et benedictio:",
+     "procedenti ab utroque",
+     "compar sit laudatio.",
+     "Amen."
+    ]
+   ],
+   "group": "saints",
+   "about": "Les deux dernières strophes du Pange lingua, l'hymne composée par saint Thomas d'Aquin en 1264 pour la Fête-Dieu. On les chante pendant l'adoration, juste avant la bénédiction avec le Saint-Sacrement. La première strophe invite à adorer le sacrement, la foi suppléant à la faiblesse des sens ; la seconde est une doxologie à la Trinité.",
+   "poet": "Thomas d'Aquin (1225-1274), né près d'Aquino dans le Latium, dominicain, est le plus grand théologien du Moyen Âge (la Somme théologique). En 1264, le pape Urbain IV lui confie l'office de la nouvelle fête du Corps du Christ (Fête-Dieu) : il compose alors des hymnes eucharistiques, dont le Pange lingua, le Tantum ergo et l'Adoro te, toujours chantés aujourd'hui. Il est docteur de l'Église.",
+   "translation": [
+    [
+     "Un si grand sacrement,",
+     "vénérons-le, prosternés :",
+     "et que l'ancienne loi",
+     "cède au rite nouveau :",
+     "que la foi supplée",
+     "à la faiblesse des sens."
+    ],
+    [
+     "Au Père et au Fils",
+     "louange et jubilation,",
+     "salut, honneur, puissance aussi",
+     "et bénédiction :",
+     "à Celui qui procède de l'un et de l'autre",
+     "soit égale louange.",
+     "Amen."
+    ]
+   ]
+  }
+ ]
+}

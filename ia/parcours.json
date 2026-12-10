@@ -1,0 +1,4556 @@
+{
+ "tracks": [
+  {
+   "id": "pm",
+   "title": "Chef de projet",
+   "emoji": "🚆",
+   "subtitle": "Microsoft 365 Copilot au quotidien : Outlook, Teams, SharePoint, façades de quais.",
+   "units": [
+    {
+     "id": "a1",
+     "kind": "lesson",
+     "title": "Comment Copilot « pense »",
+     "emoji": "🧠",
+     "section": "Section 1 · Les bases solides",
+     "pages": [
+      {
+       "t": "Un modèle + vos données",
+       "b": "Microsoft 365 Copilot associe un grand modèle de langage à **vos données de travail** (mails, fichiers, réunions, sites SharePoint) via Microsoft Graph. Ce mécanisme s'appelle le **grounding** : la réponse est ancrée dans vos contenus, pas seulement dans ce que le modèle a appris.\n\nCopilot ne voit que ce que **vous** avez déjà le droit de voir. Il n'ouvre aucune porte : il révèle simplement, très vite, ce qui est accessible."
+      },
+      {
+       "t": "Copilot Chat ou Microsoft 365 Copilot ?",
+       "b": "• **Copilot Chat** : accès web avec protection des données de l'entreprise, sans accès à vos contenus de travail (selon la licence).\n• **Microsoft 365 Copilot** (licence payante) : en plus, le grounding sur vos mails, fichiers, réunions et sites, et l'intégration dans Outlook, Word, Excel, PowerPoint, Teams.\n\nLes fonctions évoluent chaque mois : vérifie toujours dans ton propre tenant ce qui est activé."
+      },
+      {
+       "t": "Les limites à garder en tête",
+       "b": "• Il **peut se tromper** avec aplomb (hallucination), surtout sur des chiffres, des références normatives ou des contrats.\n• Il résume ce qu'il retrouve : si le document source est périmé ou contradictoire, la réponse l'est aussi.\n• Il n'a pas de mémoire magique de votre projet : plus le contexte donné est précis, meilleure est la réponse.\n\nRègle d'or : **Copilot propose, vous décidez et vous signez.**"
+      }
+     ],
+     "questions": [
+      {
+       "q": "Pourquoi Copilot peut-il révéler un document confidentiel à un collaborateur ?",
+       "o": [
+        "Parce que ce collaborateur avait déjà accès au document, à cause de permissions trop larges",
+        "Parce que Copilot contourne les permissions de SharePoint",
+        "Parce que Copilot copie tous les fichiers dans le modèle",
+        "Parce que la licence Copilot donne des droits d'administrateur"
+       ],
+       "a": 0,
+       "why": "Copilot respecte les permissions existantes. S'il montre un document, c'est que l'utilisateur pouvait déjà y accéder : l'IA expose les défauts de gouvernance."
+      },
+      {
+       "q": "Qu'est-ce que le grounding ?",
+       "o": [
+        "Ancrer la réponse du modèle dans les données de l'organisation",
+        "Entraîner un nouveau modèle sur vos fichiers",
+        "Traduire automatiquement les réponses",
+        "Chiffrer les échanges avec le modèle"
+       ],
+       "a": 0,
+       "why": "Le grounding fournit au modèle des extraits pertinents de vos contenus au moment de la question, sans réentraîner le modèle."
+      },
+      {
+       "q": "Quelle est la bonne posture face à une réponse chiffrée de Copilot ?",
+       "o": [
+        "Vérifier le chiffre dans la source avant de le diffuser",
+        "Le diffuser tel quel : il est sourcé par définition",
+        "Demander à Copilot de confirmer sa propre réponse",
+        "L'ignorer systématiquement"
+       ],
+       "a": 0,
+       "why": "Les modèles peuvent se tromper avec aplomb. Les citations aident à vérifier, mais la validation reste humaine."
+      },
+      {
+       "q": "Qu'est-ce qui distingue surtout Copilot Chat d'une licence Microsoft 365 Copilot ?",
+       "o": [
+        "Le grounding sur vos contenus de travail et l'intégration dans les applications",
+        "Le langage dans lequel il répond",
+        "Le fait qu'il n'ait aucune protection des données",
+        "Le nombre de pages qu'il sait lire"
+       ],
+       "a": 0,
+       "why": "La licence payante ajoute l'accès à vos données de travail (Graph) et l'intégration dans Outlook, Word, Excel, Teams…"
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "kind": "lesson",
+     "title": "Prompts qui marchent",
+     "emoji": "✍️",
+     "pages": [
+      {
+       "t": "La structure en 5 blocs",
+       "b": "Un bon prompt de travail contient :\n1. **Rôle** : « Tu es assistant d'un chef de projet… »\n2. **Contexte** : projet, interlocuteur, enjeu, état d'avancement\n3. **Tâche** : un verbe précis (synthétise, compare, rédige, liste)\n4. **Format** : tableau, 5 puces, mail de 120 mots\n5. **Contraintes** : ton, sources à utiliser, ce qu'il ne faut pas inventer"
+      },
+      {
+       "t": "Citer ses sources",
+       "b": "Dans Copilot, tu peux pointer des éléments précis (un fichier, un mail, une réunion) plutôt que laisser Copilot chercher partout. Plus la source est ciblée, plus la réponse est fiable et vérifiable.\n\nAjoute : **« Si une information manque, dis-le au lieu de la supposer. »** Cette phrase réduit nettement les inventions."
+      },
+      {
+       "t": "Itérer, pas recommencer",
+       "b": "La première réponse est un brouillon. Corrige par touches : « plus court », « ajoute les risques », « ton plus ferme mais courtois », « mets sous forme de tableau avec une colonne responsable ». Chaque itération coûte dix secondes ; réécrire un prompt géant, plus."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Quel prompt est le plus efficace ?",
+       "o": [
+        "« Synthétise le compte rendu de la réunion du 12 en 5 puces : décisions, actions (avec responsable), risques. Ne suppose rien. »",
+        "« Fais-moi un résumé »",
+        "« Résume tout ce qui concerne le projet »",
+        "« Écris quelque chose de professionnel sur la réunion »"
+       ],
+       "a": 0,
+       "why": "Il donne une source, un format, des catégories et une consigne anti-invention."
+      },
+      {
+       "q": "Que gagne-t-on à écrire « si une information manque, dis-le » ?",
+       "o": [
+        "Moins d'inventions : le modèle signale les trous au lieu de les combler",
+        "Des réponses plus longues",
+        "Un accès à plus de fichiers",
+        "Une réponse plus rapide"
+       ],
+       "a": 0,
+       "why": "Sans cette consigne, le modèle tend à compléter plausiblement."
+      },
+      {
+       "q": "La réponse est bonne mais trop longue. Que faire ?",
+       "o": [
+        "Demander une version plus courte dans la même conversation",
+        "Repartir d'une nouvelle conversation et tout réécrire",
+        "Couper à la main sans rien demander",
+        "Changer d'application"
+       ],
+       "a": 0,
+       "why": "L'itération dans la conversation conserve le contexte et coûte presque rien."
+      }
+     ]
+    },
+    {
+     "id": "a3",
+     "kind": "scenario",
+     "title": "Compte rendu de chantier bancal",
+     "emoji": "🏗️",
+     "questions": [
+      {
+       "q": "Tu animes la réunion hebdo du chantier d'une gare. La transcription Teams est disponible. Copilot propose un compte rendu où il écrit « le client a validé le planning de pose du quai 2 », mais tu n'as pas le souvenir d'une validation. Que fais-tu ?",
+       "o": [
+        "Je retrouve le passage dans la transcription et je vérifie qui a dit quoi avant de garder la phrase",
+        "Je garde la phrase : Copilot a écouté toute la réunion",
+        "Je supprime tout le compte rendu et je le réécris à la main",
+        "J'envoie tel quel en précisant « généré par IA »"
+       ],
+       "a": 0,
+       "why": "Une « validation client » a des conséquences contractuelles. Les décisions et engagements se vérifient toujours dans la source avant envoi.",
+       "fb": [
+        "Bon réflexe : la citation est vérifiable dans la transcription. Tu ne diffuses que ce qui est confirmé.",
+        "L'IA peut confondre une intention, une hypothèse ou une question avec une décision.",
+        "Excessif : le reste est probablement utile. Vérifier coûte moins cher que réécrire.",
+        "Une mention ne protège pas d'une fausse décision contractuelle."
+       ]
+      },
+      {
+       "q": "Pour le prochain compte rendu, comment limiter ce risque dès le prompt ?",
+       "o": [
+        "Demander de séparer décisions confirmées, points à valider et questions, avec l'horodatage de chaque extrait",
+        "Demander « un compte rendu plus fiable »",
+        "Réduire la réunion à 10 minutes"
+       ],
+       "a": 0,
+       "why": "Structurer la sortie (confirmé / à valider) et exiger les références rend la relecture rapide.",
+       "fb": [
+        "Tu obtiens un document auditable : chaque affirmation renvoie à un moment précis.",
+        "Le modèle ne sait pas se rendre « plus fiable » sans consigne concrète.",
+        "Sans rapport avec la fiabilité du résumé."
+       ]
+      },
+      {
+       "q": "Un sous-traitant réclame le compte rendu avant ta relecture. Que réponds-tu ?",
+       "o": [
+        "Je lui envoie après relecture, en fin de journée, comme d'habitude",
+        "Je lui envoie le brouillon de Copilot pour gagner du temps",
+        "Je lui dis que l'IA l'a rédigé donc qu'il n'est pas engageant"
+       ],
+       "a": 0,
+       "why": "Tu restes responsable de ce qui sort sous ton nom.",
+       "fb": [
+        "Le délai est normal : la rapidité ne justifie pas de diffuser un document non vérifié.",
+        "Tu engagerais ton entreprise sur un texte que personne n'a validé.",
+        "Un document diffusé sous ton nom t'engage, quelle que soit sa méthode de rédaction."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a4",
+     "kind": "lesson",
+     "title": "Outlook : maîtriser sa boîte mail",
+     "emoji": "📧",
+     "pages": [
+      {
+       "t": "Ce que Copilot fait bien dans Outlook",
+       "b": "• **Synthétiser un long fil** : décisions, points ouverts, qui doit répondre.\n• **Rédiger** une réponse à partir de quelques idées, puis ajuster le ton.\n• **Coaching** : relire un mail sensible pour la clarté et le ton.\n• **Préparer une réunion** et retrouver les échanges liés.\n\nLa fonction exacte dépend de ta version et de ta licence : essaie, puis garde ce qui te fait vraiment gagner du temps."
+      },
+      {
+       "t": "Le piège du ton",
+       "b": "Un mail rédigé par IA est souvent poli mais **générique**. Face à un client ou un sous-traitant en tension, donne toi-même les faits : dates, références du contrat, ce que tu veux obtenir. Demande ensuite à Copilot de structurer, pas d'inventer la position.\n\nRelis toujours : noms, dates, montants, pièces jointes citées."
+      },
+      {
+       "t": "Mails sensibles",
+       "b": "Pour un litige, une réserve contractuelle ou une mise en demeure, l'IA aide à structurer, mais la **validation par le juridique ou ta hiérarchie** ne se remplace pas. Garde les échanges décisifs dans un fil tracé, pas dans une conversation Copilot éphémère."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Quel usage d'Outlook Copilot apporte le plus de gain avec le moins de risque ?",
+       "o": [
+        "Synthétiser un long fil pour retrouver décisions et points ouverts",
+        "Envoyer des réponses automatiques sans relecture",
+        "Rédiger seul une mise en demeure",
+        "Répondre à la place du client"
+       ],
+       "a": 0,
+       "why": "La synthèse est facile à vérifier dans le fil source et ne sort pas de ta boîte sans validation."
+      },
+      {
+       "q": "Que doit contenir ton prompt pour un mail délicat à un client ?",
+       "o": [
+        "Les faits (dates, références contractuelles) et l'objectif de la réponse",
+        "Uniquement « fais un mail professionnel »",
+        "Rien : Copilot connaît le contrat",
+        "Le nom de l'IA utilisée"
+       ],
+       "a": 0,
+       "why": "Sans faits, l'IA remplit avec du générique voire de l'inexact."
+      },
+      {
+       "q": "Avant d'envoyer un mail rédigé avec Copilot, que relis-tu en priorité ?",
+       "o": [
+        "Noms, dates, montants et pièces jointes mentionnées",
+        "Uniquement la formule de politesse",
+        "La longueur",
+        "Rien si le mail semble bien écrit"
+       ],
+       "a": 0,
+       "why": "Ce sont les éléments sur lesquels l'IA se trompe le plus et qui ont un impact."
+      }
+     ]
+    },
+    {
+     "id": "a5",
+     "kind": "case",
+     "title": "Le chiffre venu de nulle part",
+     "emoji": "📉",
+     "pages": [
+      {
+       "t": "Le contexte",
+       "b": "Camille, cheffe de projet dans l'industrie ferroviaire, prépare le comité de pilotage d'un chantier de 14 quais. Pressée, elle demande à Copilot : « Résume l'état d'avancement financier du projet. » Copilot répond avec un tableau très propre, dont une ligne « reste à facturer : 412 k€ »."
+      },
+      {
+       "t": "Ce qui s'est passé",
+       "b": "Le chiffre venait d'un tableau Excel ancien, copié dans un dossier partagé, qui n'incluait pas un avenant signé le mois précédent. Camille a repris la ligne dans sa présentation. En comité, le directeur financier a relevé l'écart de 60 k€. L'effet sur la crédibilité de Camille a duré plus longtemps que l'erreur."
+      },
+      {
+       "t": "Ce qu'elle a changé",
+       "b": "Elle a désigné un **fichier de référence unique** dans SharePoint (avec date de mise à jour), pointé explicitement dans ses prompts, et ajouté une règle : tout chiffre financier est rapproché de la source avant diffusion. Copilot reste son assistant de préparation, plus sa source de vérité."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Quelle est la cause racine de l'erreur ?",
+       "o": [
+        "Une source obsolète parmi plusieurs versions accessibles, non vérifiée",
+        "Un bug aléatoire de Copilot",
+        "Un mauvais mot dans le prompt de Camille",
+        "Le fait que le tableau soit en Excel"
+       ],
+       "a": 0,
+       "why": "Copilot a lu ce qui existait. La gouvernance des sources et la vérification manquaient."
+      },
+      {
+       "q": "Quelle mesure traite le mieux le problème à la source ?",
+       "o": [
+        "Un fichier de référence unique, daté, pointé dans les prompts",
+        "Interdire Copilot pour les chiffres",
+        "Ajouter « sois précis » au prompt",
+        "Demander à Copilot de recalculer"
+       ],
+       "a": 0,
+       "why": "Réduire les versions concurrentes et cibler la source améliore fiabilité et traçabilité."
+      },
+      {
+       "q": "Qui est responsable du chiffre présenté en comité ?",
+       "o": [
+        "Camille, qui présente le document",
+        "Copilot",
+        "Microsoft",
+        "Le service informatique"
+       ],
+       "a": 0,
+       "why": "La responsabilité ne se délègue pas à l'outil."
+      },
+      {
+       "q": "Quelle règle simple appliquerais-tu à tout chiffre issu d'un résumé IA ?",
+       "o": [
+        "Le rapprocher de la source avant de le diffuser",
+        "Le diffuser si la formulation est claire",
+        "Le diffuser avec « à confirmer » en petit",
+        "Le faire valider par un collègue qui utilise aussi Copilot"
+       ],
+       "a": 0,
+       "why": "Un autre résumé IA ne vaut pas une vérification dans la source."
+      }
+     ]
+    },
+    {
+     "id": "a6",
+     "kind": "checkpoint",
+     "title": "Bilan · Les bases",
+     "emoji": "🏁",
+     "from": [
+      "a1",
+      "a2",
+      "a3",
+      "a4",
+      "a5"
+     ]
+    },
+    {
+     "id": "b1",
+     "kind": "lesson",
+     "title": "Planning & risques de chantier",
+     "emoji": "📅",
+     "section": "Section 2 · Piloter un projet de façades de quais",
+     "pages": [
+      {
+       "t": "Un assistant pour structurer, pas pour planifier à ta place",
+       "b": "Pour un projet de façades de quais (portes palières, structures, interfaces génie civil, essais, mises en service), les contraintes sont physiques : **créneaux de travaux de nuit, disponibilité des quais, livraisons de pièces, validations de l'exploitant**. Copilot ne connaît pas ces contraintes : tu les fournis.\n\nIl aide à transformer des notes en **liste de tâches, jalons et dépendances** que tu valides ensuite dans ton outil de planification."
+      },
+      {
+       "t": "Registre de risques",
+       "b": "Fournis les comptes rendus récents et demande : « Propose un registre de risques en tableau : risque, cause, impact (planning/coût/sécurité), probabilité 1-5, gravité 1-5, action, responsable. N'invente aucune donnée absente des sources. »\n\nPuis **challenge** : « Quels risques manquent typiquement sur une pose de façades de quais en site exploité ? » Utilise la réponse comme liste de contrôle, pas comme vérité."
+      },
+      {
+       "t": "Excel et Analyst",
+       "b": "Dans Excel, Copilot sait expliquer une formule, proposer des colonnes calculées, résumer un tableau. Pour de l'analyse plus poussée, l'agent **Analyst** peut croiser plusieurs données et produire visualisations et prévisions. Vérifie toujours les hypothèses : une prévision propre sur de mauvaises hypothèses reste fausse."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Que dois-tu fournir à Copilot pour un planning de pose de façades de quais ?",
+       "o": [
+        "Les contraintes réelles : créneaux de nuit, disponibilité des quais, livraisons, validations exploitant",
+        "Rien, il connaît le métier",
+        "Uniquement le nom du projet",
+        "Seulement la date de fin"
+       ],
+       "a": 0,
+       "why": "Le modèle ne connaît pas les contraintes spécifiques de ton site."
+      },
+      {
+       "q": "Comment utiliser au mieux une liste de risques « typiques » proposée par l'IA ?",
+       "o": [
+        "Comme liste de contrôle pour détecter des oublis",
+        "Comme registre officiel sans relecture",
+        "Comme preuve auprès du client",
+        "On ne l'utilise pas"
+       ],
+       "a": 0,
+       "why": "L'IA est un bon stimulant d'idées ; la qualification d'un risque réel appartient à l'équipe projet."
+      },
+      {
+       "q": "Quelle consigne limite l'invention dans un registre de risques ?",
+       "o": [
+        "« N'invente aucune donnée absente des sources »",
+        "« Sois créatif »",
+        "« Complète au mieux »",
+        "« Réponds vite »"
+       ],
+       "a": 0,
+       "why": "Elle force le modèle à signaler les inconnues."
+      },
+      {
+       "q": "Une prévision d'Analyst paraît très propre. Que vérifies-tu ?",
+       "o": [
+        "Les hypothèses et les données d'entrée",
+        "Le design du graphique",
+        "Le nombre de lignes du tableau",
+        "Rien : l'analyse est automatique"
+       ],
+       "a": 0,
+       "why": "Une forme soignée ne garantit pas des hypothèses justes."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "kind": "lesson",
+     "title": "Réunions, actions, suivi",
+     "emoji": "📝",
+     "pages": [
+      {
+       "t": "Avant, pendant, après",
+       "b": "• **Avant** : demande à Copilot de préparer l'ordre du jour à partir du dernier compte rendu et des actions en retard.\n• **Pendant** : dans Teams, la transcription et le récapitulatif aident à capter décisions et actions.\n• **Après** : génère la liste d'actions avec responsable et échéance, puis envoie-la dans l'outil de suivi (Planner, liste SharePoint)."
+      },
+      {
+       "t": "La règle des trois états",
+       "b": "Demande de classer chaque point : **décidé**, **à valider**, **ouvert**. Cette séparation évite qu'une idée évoquée devienne une décision dans le compte rendu.\n\nPense aussi aux **réunions avec des tiers** : avertis les participants de l'enregistrement et de la transcription, conformément aux règles de ton entreprise."
+      },
+      {
+       "t": "Suivre les actions",
+       "b": "Une action sans responsable ni date n'existe pas. Demande à Copilot de signaler les actions **sans responsable** ou **sans échéance** et de proposer des relances courtes, que tu valides avant envoi."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Pourquoi classer les points en « décidé / à valider / ouvert » ?",
+       "o": [
+        "Pour éviter qu'une hypothèse devienne une décision écrite",
+        "Pour raccourcir la réunion",
+        "Pour que Copilot réponde plus vite",
+        "Parce que Teams l'impose"
+       ],
+       "a": 0,
+       "why": "La confusion entre intention et décision est une erreur fréquente des résumés."
+      },
+      {
+       "q": "Qu'est-ce qu'une action exploitable ?",
+       "o": [
+        "Un verbe, un responsable et une échéance",
+        "Une idée générale notée dans le compte rendu",
+        "Un sujet à discuter",
+        "Un risque identifié"
+       ],
+       "a": 0,
+       "why": "Sans responsable et échéance, rien ne se suit."
+      },
+      {
+       "q": "Que fais-tu des relances proposées par Copilot ?",
+       "o": [
+        "Je les relis et les adapte avant envoi",
+        "Je les envoie automatiquement à tous",
+        "Je les supprime : les relances sont inutiles",
+        "Je les envoie au client directement"
+       ],
+       "a": 0,
+       "why": "Ton, relations et contexte relèvent de ton jugement."
+      }
+     ]
+    },
+    {
+     "id": "b3",
+     "kind": "scenario",
+     "title": "Avenant demandé par le client",
+     "emoji": "📑",
+     "questions": [
+      {
+       "q": "L'exploitant te demande d'ajouter un lot de portes sur un quai supplémentaire, avec le même délai. Tu veux préparer une réponse avec Copilot. Quelle est ta meilleure première étape ?",
+       "o": [
+        "Rassembler les pièces (contrat, planning, devis) et demander un plan de réponse listant impacts délai, coût et risques",
+        "Demander à Copilot de rédiger directement une réponse acceptant la demande",
+        "Demander à Copilot de rédiger un refus poli",
+        "Laisser Copilot décider s'il faut accepter"
+       ],
+       "a": 0,
+       "why": "L'IA est utile pour structurer l'analyse. Les engagements restent humains.",
+       "fb": [
+        "Tu donnes au modèle les vrais éléments et tu lui demandes de structurer l'analyse, pas de conclure.",
+        "L'IA ne connaît pas ta capacité réelle ni les clauses : elle risquerait de t'engager.",
+        "Tu décides sans analyse, et sur la base d'un texte générique.",
+        "Une décision contractuelle n'est pas déléguable à un modèle."
+       ]
+      },
+      {
+       "q": "Copilot propose : « Nous pouvons tenir le délai initial. » Tu n'as pas validé cela avec la production. Que fais-tu ?",
+       "o": [
+        "Je retire la phrase et je la conditionne à la validation de la production et des approvisionnements",
+        "Je garde la phrase : elle est rassurante pour le client",
+        "Je la garde mais en plus petit dans le texte"
+       ],
+       "a": 0,
+       "why": "Les délais et prix sont des engagements : jamais de phrase non validée.",
+       "fb": [
+        "Tu ne t'engages que sur ce qui est confirmé, et tu gardes la porte ouverte.",
+        "Tu t'exposerais à pénalités si le délai n'est pas tenable.",
+        "La mise en forme ne change pas l'engagement."
+       ]
+      },
+      {
+       "q": "Qui doit relire la réponse avant envoi ?",
+       "o": [
+        "Moi, plus la direction ou le juridique selon les clauses concernées",
+        "Personne : Copilot est fiable pour les courriers",
+        "Uniquement le service qualité"
+       ],
+       "a": 0,
+       "why": "La chaîne de validation de l'entreprise ne disparaît pas avec l'IA.",
+       "fb": [
+        "Une réponse qui touche au périmètre ou au prix passe par la chaîne de validation habituelle.",
+        "Aucun outil n'est fiable sur les clauses à ta place.",
+        "Le service qualité n'est pas responsable des engagements contractuels."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b4",
+     "kind": "lesson",
+     "title": "Rédiger : CCTP, réponses, non-conformités",
+     "emoji": "📄",
+     "pages": [
+      {
+       "t": "Des brouillons, jamais du définitif",
+       "b": "Copilot dans Word est très utile pour **un premier jet** : plan d'un mémoire technique, reformulation d'un paragraphe confus, tableau comparatif de deux variantes, traduction d'un document, synthèse d'un cahier des charges de cinquante pages."
+      },
+      {
+       "t": "Ce qu'il ne faut pas lui laisser inventer",
+       "b": "• Références **normatives** (numéros de normes, articles de loi)\n• **Valeurs techniques** (charges, dimensions, tolérances)\n• Engagements contractuels\n• Noms de personnes et de clients\n\nDemande-lui plutôt de repérer les **ambiguïtés**, **contradictions** et **points manquants** dans un document existant : c'est son meilleur usage, et le moins risqué."
+      },
+      {
+       "t": "Non-conformités et levées de réserves",
+       "b": "Pour une fiche de non-conformité : donne les faits (constat, localisation, photo décrite, exigence non respectée) et demande une description claire et factuelle, sans jugement ni cause supposée. Vérifie ensuite que **aucune cause n'a été inventée**."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Quel usage de Copilot Word est à la fois utile et peu risqué ?",
+       "o": [
+        "Repérer ambiguïtés et contradictions dans un cahier des charges",
+        "Inventer les valeurs techniques manquantes",
+        "Citer les normes applicables de mémoire",
+        "Rédiger seul l'avenant au contrat"
+       ],
+       "a": 0,
+       "why": "Il analyse un texte réel, que tu peux ensuite vérifier."
+      },
+      {
+       "q": "Que dois-tu toujours vérifier dans un texte technique généré ?",
+       "o": [
+        "Références normatives et valeurs techniques",
+        "Le nombre de paragraphes",
+        "La couleur des titres",
+        "Rien si le texte est fluide"
+       ],
+       "a": 0,
+       "why": "Ce sont les éléments les plus sujets aux inventions."
+      },
+      {
+       "q": "Pour une non-conformité, que doit contenir ton prompt ?",
+       "o": [
+        "Les faits constatés et l'exigence non respectée, sans demander de cause supposée",
+        "Une demande de deviner la cause",
+        "Seulement « rédige une NC »",
+        "Le nom supposé du responsable"
+       ],
+       "a": 0,
+       "why": "La description doit rester factuelle."
+      }
+     ]
+    },
+    {
+     "id": "b5",
+     "kind": "scenario",
+     "title": "Document confidentiel du client",
+     "emoji": "🔐",
+     "questions": [
+      {
+       "q": "Le client t'envoie un plan de site classé confidentiel (accès, zones de sécurité). Tu veux en tirer un résumé pour ton équipe. Quel outil utilises-tu ?",
+       "o": [
+        "L'outil d'IA validé par mon entreprise, avec protection des données, après avoir vérifié la classification du document",
+        "Un chatbot grand public gratuit : c'est plus rapide",
+        "Je colle le plan dans un traducteur en ligne",
+        "Je le photographie avec mon téléphone personnel et j'interroge une appli IA"
+       ],
+       "a": 0,
+       "why": "Les contrats de confidentialité s'appliquent aussi aux outils d'IA.",
+       "fb": [
+        "Tu respectes la politique d'usage et les engagements de confidentialité envers le client.",
+        "Les données pourraient quitter le cadre contractuel de l'entreprise.",
+        "Même risque : tu perds le contrôle de la donnée.",
+        "Le plus risqué : appareil personnel et outil non maîtrisé."
+       ]
+      },
+      {
+       "q": "Tu n'es pas sûr que le document puisse être traité par IA. Que fais-tu ?",
+       "o": [
+        "Je consulte la politique d'usage ou je demande au référent sécurité avant de l'utiliser",
+        "Je l'utilise et je préviens si on me pose la question",
+        "Je l'utilise sans anonymiser puisque personne ne contrôle"
+       ],
+       "a": 0,
+       "why": "Dans le doute, on demande.",
+       "fb": [
+        "Demander avant coûte une minute ; une fuite coûte un contrat.",
+        "Trop tard si une fuite a eu lieu.",
+        "Les contrôles existent, et le risque est réel quoi qu'il en soit."
+       ]
+      },
+      {
+       "q": "Comment gagner du temps tout en restant prudent ?",
+       "o": [
+        "Anonymiser ou extraire les parties non sensibles avant de les soumettre, si la politique l'autorise",
+        "Tout soumettre et supprimer l'historique ensuite",
+        "Renoncer à l'IA pour tout document client"
+       ],
+       "a": 0,
+       "why": "Minimiser la donnée et suivre la politique d'usage.",
+       "fb": [
+        "Réduire la donnée soumise est un bon réflexe, dans le cadre des règles.",
+        "Supprimer l'historique ne défait pas une fuite de données.",
+        "Trop radical : la politique d'usage définit ce qui est permis."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b6",
+     "kind": "case",
+     "title": "Les portes qui n'arrivent pas",
+     "emoji": "🚪",
+     "pages": [
+      {
+       "t": "Le contexte",
+       "b": "Un chantier de portes palières accumule trois semaines de retard : un composant critique d'un fournisseur est bloqué. Léo, chef de projet, doit présenter un plan de rattrapage au client en 48 heures. Il dispose d'un dossier de plusieurs centaines de mails, du planning et de comptes rendus."
+      },
+      {
+       "t": "La méthode",
+       "b": "Léo crée un **espace de travail Copilot** (un notebook) avec uniquement les sources utiles : planning, mails du fournisseur, comptes rendus, contrat. Il demande : chronologie des causes avec références, options de rattrapage (travail de nuit supplémentaire, livraison partielle, composant alternatif), impact de chacune sur coûts et risques."
+      },
+      {
+       "t": "Le résultat",
+       "b": "Copilot produit une chronologie sourcée. Léo repère une erreur : un mail de relance est daté d'un mois trop tôt. Il corrige. La présentation au client s'appuie sur trois options chiffrées par lui-même, discutées avec la production. Le client retient une livraison partielle."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Pourquoi Léo a-t-il restreint Copilot à des sources choisies ?",
+       "o": [
+        "Pour que les réponses s'appuient sur des documents pertinents et vérifiables",
+        "Pour économiser de la licence",
+        "Parce que Copilot ne peut pas lire plus de dix fichiers",
+        "Pour que le résultat soit plus long"
+       ],
+       "a": 0,
+       "why": "Limiter le périmètre améliore la précision et la traçabilité."
+      },
+      {
+       "q": "Que montre l'erreur de date repérée par Léo ?",
+       "o": [
+        "Qu'une chronologie générée doit être relue avec les sources",
+        "Que Copilot est inutilisable",
+        "Que le fournisseur a menti",
+        "Que les mails n'ont pas de dates"
+       ],
+       "a": 0,
+       "why": "Même une chronologie sourcée comporte des erreurs ; les citations rendent la correction rapide."
+      },
+      {
+       "q": "Qui a chiffré les options présentées au client ?",
+       "o": [
+        "Léo, avec la production",
+        "Copilot seul",
+        "Le fournisseur",
+        "Le client"
+       ],
+       "a": 0,
+       "why": "Les chiffres engageants restent humains."
+      },
+      {
+       "q": "Quel bénéfice principal Copilot a-t-il apporté ici ?",
+       "o": [
+        "Un gain de temps pour analyser un gros dossier",
+        "Une décision automatique",
+        "Un accord avec le client",
+        "Une réduction du retard"
+       ],
+       "a": 0,
+       "why": "Il accélère l'analyse ; il ne décide ni ne livre."
+      }
+     ]
+    },
+    {
+     "id": "b7",
+     "kind": "checkpoint",
+     "title": "Bilan · Piloter un projet",
+     "emoji": "🏁",
+     "from": [
+      "b1",
+      "b2",
+      "b3",
+      "b4",
+      "b5",
+      "b6"
+     ]
+    },
+    {
+     "id": "c1",
+     "kind": "lesson",
+     "title": "SharePoint : le socle de tout",
+     "emoji": "🗂️",
+     "section": "Section 3 · SharePoint, agents et espaces de travail",
+     "pages": [
+      {
+       "t": "Garbage in, garbage out",
+       "b": "La qualité des réponses de Copilot dépend de la qualité de ton SharePoint : **documents à jour, nommage cohérent, métadonnées, une seule version de référence**. Un dossier fourre-tout produit des réponses fourre-tout."
+      },
+      {
+       "t": "Structurer pour l'IA",
+       "b": "• Un site par projet ou programme, avec bibliothèques claires\n• **Métadonnées** (statut, version, date, lot) plutôt que des noms de fichiers à rallonge\n• Archiver ou supprimer l'obsolète\n• Un document de référence pour chaque sujet critique (planning, budget, planning de livraison)"
+      },
+      {
+       "t": "Permissions et étiquettes",
+       "b": "Copilot expose ce que les permissions autorisent. Vérifie : groupes plutôt que droits individuels, partages « tout le monde » à supprimer, **étiquettes de sensibilité** pour les documents confidentiels. Ton administrateur dispose d'outils de rapport sur le partage excessif : pose la question."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Quel changement améliore le plus la qualité des réponses Copilot ?",
+       "o": [
+        "Une version de référence unique et à jour des documents critiques",
+        "Des noms de fichiers plus longs",
+        "Plus de dossiers imbriqués",
+        "Supprimer toutes les métadonnées"
+       ],
+       "a": 0,
+       "why": "Moins de versions concurrentes, moins de réponses contradictoires."
+      },
+      {
+       "q": "Pourquoi préférer les métadonnées aux noms de fichiers à rallonge ?",
+       "o": [
+        "Elles structurent l'information de façon exploitable par la recherche et l'IA",
+        "Elles sont plus jolies",
+        "Elles réduisent la taille des fichiers",
+        "Elles sont obligatoires pour Copilot"
+       ],
+       "a": 0,
+       "why": "Statut, version et date filtrables facilitent aussi la recherche humaine."
+      },
+      {
+       "q": "Que fais-tu d'un dossier partagé avec « tous les employés » contenant des offres de prix ?",
+       "o": [
+        "Je restreins l'accès avec un groupe adapté, et je l'étiquette",
+        "Je le laisse : personne ne le trouvera",
+        "J'interdis Copilot à tout le monde",
+        "Je le déplace dans OneDrive"
+       ],
+       "a": 0,
+       "why": "Les partages trop larges deviennent visibles via Copilot."
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "kind": "scenario",
+     "title": "Copilot a montré un document de trop",
+     "emoji": "🕵️",
+     "questions": [
+      {
+       "q": "Un collègue te dit que Copilot lui a résumé un tableau de rémunérations qu'il n'aurait pas dû voir. Quelle est la cause la plus probable ?",
+       "o": [
+        "Le fichier est dans un site avec des permissions trop larges : Copilot a respecté l'accès existant",
+        "Copilot a piraté le serveur RH",
+        "Le collègue a un compte administrateur secret",
+        "Le fichier a été copié dans le modèle d'IA"
+       ],
+       "a": 0,
+       "why": "Copilot agit avec les droits de l'utilisateur.",
+       "fb": [
+        "Copilot n'a rien contourné : il a révélé un partage excessif préexistant.",
+        "Il n'a pas de pouvoir de contournement des droits.",
+        "Hypothèse gratuite : vérifier les permissions d'abord.",
+        "Le contenu n'est pas copié dans le modèle : il est lu à la demande selon les droits."
+       ]
+      },
+      {
+       "q": "Quelle action corrective est la plus importante ?",
+       "o": [
+        "Restreindre les permissions du fichier et du site, puis auditer les sites similaires",
+        "Retirer les licences Copilot à toute l'entreprise",
+        "Supprimer le fichier et ne rien dire"
+       ],
+       "a": 0,
+       "why": "Le problème est la gouvernance des accès, pas l'IA.",
+       "fb": [
+        "Corriger la cause, et chercher d'autres cas semblables.",
+        "Disproportionné, et le problème de permissions reste.",
+        "Cela ne traite ni les autres fichiers ni la cause."
+       ]
+      },
+      {
+       "q": "Que fais-tu avec le collègue ?",
+       "o": [
+        "Je lui demande de ne pas diffuser l'information et je signale l'incident au référent sécurité ou RH",
+        "Je lui dis de l'ignorer, l'incident est clos",
+        "Je diffuse la liste pour montrer le problème"
+       ],
+       "a": 0,
+       "why": "Traiter l'incident dans les règles.",
+       "fb": [
+        "Tu suis le processus d'incident, sans accuser.",
+        "Un incident de confidentialité doit être tracé.",
+        "Cela aggrave la fuite."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c3",
+     "kind": "lesson",
+     "title": "Agents : quand en créer un",
+     "emoji": "🤖",
+     "pages": [
+      {
+       "t": "Qu'est-ce qu'un agent ?",
+       "b": "Un **agent** est un assistant spécialisé : des instructions, des sources de connaissance (un site SharePoint, une liste SharePoint, des fichiers) et parfois des actions. Dans Microsoft 365 Copilot, **Agent Builder** permet d'en créer un en langage naturel ; **Copilot Studio** va plus loin (flux, connecteurs, gouvernance)."
+      },
+      {
+       "t": "Bons candidats",
+       "b": "• Questions **répétitives** sur un corpus stable (procédures qualité, retours d'expérience, FAQ interne)\n• Tâches de **préparation** (brouillon de CR, tri de demandes)\n\nMauvais candidats : décisions engageantes, données qui changent chaque heure sans source maîtrisée, usage où personne ne vérifiera."
+      },
+      {
+       "t": "Cycle de vie",
+       "b": "Un agent est un **produit** : un propriétaire, des sources maintenues, des tests sur 20 questions types, un retour utilisateur, une revue périodique. Un agent abandonné répond avec des informations périmées, avec l'autorité d'un outil officiel."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Quel cas d'usage est un bon candidat pour un agent ?",
+       "o": [
+        "Répondre aux questions courantes sur les procédures qualité du site",
+        "Valider les avenants au contrat",
+        "Décider des priorités de chantier",
+        "Négocier avec le client"
+       ],
+       "a": 0,
+       "why": "Corpus stable, questions répétitives, vérification facile."
+      },
+      {
+       "q": "Que faut-il prévoir pour qu'un agent reste fiable ?",
+       "o": [
+        "Un propriétaire, des sources maintenues et des tests réguliers",
+        "Rien, il apprend seul",
+        "Une licence supplémentaire par utilisateur",
+        "Un nom original"
+       ],
+       "a": 0,
+       "why": "Sans maintenance, il répond avec des informations périmées."
+      },
+      {
+       "q": "Quelle source de connaissance peut-on donner à un agent créé avec Agent Builder ?",
+       "o": [
+        "Un site, une liste ou des fichiers SharePoint",
+        "Uniquement le web public",
+        "Uniquement les mails de la direction",
+        "Aucune source : il improvise"
+       ],
+       "a": 0,
+       "why": "SharePoint est une source de connaissance typique d'un agent."
+      }
+     ]
+    },
+    {
+     "id": "c4",
+     "kind": "lesson",
+     "title": "Researcher, Analyst, Notebooks, Pages",
+     "emoji": "📚",
+     "pages": [
+      {
+       "t": "Researcher et Analyst",
+       "b": "**Researcher** conduit une recherche en plusieurs étapes, sur le web et sur tes contenus de travail, et produit un rapport sourcé. **Analyst** croise des données (fichiers, tableaux) pour produire des analyses, prévisions ou visualisations. Ce sont des agents de raisonnement : plus lents, plus approfondis, à réserver aux sujets qui le méritent."
+      },
+      {
+       "t": "Notebooks : un dossier de projet intelligent",
+       "b": "Un **Copilot Notebook** regroupe fichiers, pages, mails, réunions, sites SharePoint : Copilot se fonde sur ce contenu. Tu peux ensuite générer une synthèse, un document, une présentation ou un audio de révision à partir du carnet. Idéal pour un **dossier de passation**, un **bilan de chantier** ou la **préparation d'un comité**."
+      },
+      {
+       "t": "Pages : réfléchir à plusieurs",
+       "b": "**Copilot Pages** est un espace de travail partagé où les résultats de Copilot deviennent des contenus modifiables par l'équipe. Pratique pour construire ensemble un plan de rattrapage, en gardant la trace des versions."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Quel outil est le plus adapté pour préparer un comité à partir de mails, de fichiers et de comptes rendus choisis ?",
+       "o": [
+        "Un Copilot Notebook",
+        "Une réponse unique dans Outlook",
+        "Un tableur vide",
+        "Un chatbot web grand public"
+       ],
+       "a": 0,
+       "why": "Le carnet regroupe des sources choisies et ancre Copilot dessus."
+      },
+      {
+       "q": "Quand utiliser Researcher plutôt que le chat classique ?",
+       "o": [
+        "Pour une recherche approfondie en plusieurs étapes avec rapport sourcé",
+        "Pour une réponse en trois secondes",
+        "Pour corriger une faute",
+        "Pour envoyer un mail"
+       ],
+       "a": 0,
+       "why": "Plus lent mais plus approfondi."
+      },
+      {
+       "q": "À quoi sert Copilot Pages ?",
+       "o": [
+        "Co-construire des contenus générés par Copilot, modifiables par l'équipe",
+        "À archiver des mails",
+        "À créer des plannings Gantt",
+        "À remplacer SharePoint"
+       ],
+       "a": 0,
+       "why": "Un espace partagé itératif."
+      }
+     ]
+    },
+    {
+     "id": "c5",
+     "kind": "case",
+     "title": "L'agent « Retours d'expérience »",
+     "emoji": "🧰",
+     "pages": [
+      {
+       "t": "L'idée",
+       "b": "Dans une entreprise de façades de quais, les retours d'expérience (REX) de chantier dorment dans des comptes rendus. Sofia, responsable méthodes, crée un agent branché sur une bibliothèque SharePoint « REX » : « Quels problèmes avons-nous rencontrés sur les fixations en site exploité ? »"
+      },
+      {
+       "t": "Les débuts",
+       "b": "L'agent répond bien… jusqu'au jour où il cite une solution abandonnée il y a deux ans. Personne n'avait archivé les anciennes fiches. Les chefs de projet perdent confiance et retournent à leurs mails."
+      },
+      {
+       "t": "Le redressement",
+       "b": "Sofia nomme un propriétaire, ajoute des métadonnées (statut, date, validation), archive l'obsolète, teste l'agent sur vingt questions types, et affiche la date de dernière mise à jour dans ses réponses. L'usage remonte, avec un retour simple : un pouce bas, un commentaire."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Pourquoi l'agent a-t-il perdu la confiance des utilisateurs ?",
+       "o": [
+        "Il citait des fiches obsolètes que personne n'avait archivées",
+        "Il était trop lent",
+        "Il parlait trop",
+        "Il était trop cher"
+       ],
+       "a": 0,
+       "why": "La qualité de la source gouverne la qualité de la réponse."
+      },
+      {
+       "q": "Quelle action a le plus restauré la confiance ?",
+       "o": [
+        "Maintenance : propriétaire, métadonnées, archivage, tests",
+        "Changer le nom de l'agent",
+        "Interdire les anciens mails",
+        "Passer à un autre modèle"
+       ],
+       "a": 0,
+       "why": "Un agent est un produit à maintenir."
+      },
+      {
+       "q": "Quel indicateur de suivi est simple et utile ?",
+       "o": [
+        "Un retour utilisateur sur chaque réponse (pouce, commentaire)",
+        "Le nombre de lettres des réponses",
+        "L'heure de la dernière connexion de Sofia",
+        "Le poids des fichiers"
+       ],
+       "a": 0,
+       "why": "Il permet de repérer les mauvaises réponses et sources."
+      }
+     ]
+    },
+    {
+     "id": "c6",
+     "kind": "checkpoint",
+     "title": "Bilan · SharePoint et agents",
+     "emoji": "🏁",
+     "from": [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    },
+    {
+     "id": "h1",
+     "kind": "lesson",
+     "title": "Diagnostiquer un SharePoint en vrac",
+     "emoji": "🧹",
+     "section": "Section 4 · Remettre de l'ordre après la migration",
+     "pages": [
+      {
+       "t": "Le vrai problème : le ROT",
+       "b": "Après une migration « telle quelle », on retrouve le **ROT** : données **R**edondantes (doublons, copies), **O**bsolètes (vieux projets, anciennes versions) et **T**riviales (fichiers temporaires, brouillons). Pour Copilot, tout ça se mélange avec le récent : il peut citer un vieux document comme s'il était valide.\n\nL'ordre à respecter : **1. trier et écarter**, **2. structurer**, **3. enrichir** (métadonnées). Structurer un fatras avant de le trier fige le désordre."
+      },
+      {
+       "t": "Un inventaire avant toute action",
+       "b": "Demande à ton administrateur SharePoint un **export de l'inventaire** (nom, chemin, taille, date de création, date de modification, auteur, dernier accès si disponible). Tu peux le charger dans Excel et demander à Copilot ou à l'agent Analyst : « Regroupe par site et par année de dernière modification, repère les doublons probables (même nom et même taille), liste les dossiers sans modification depuis plus de 3 ans. »\n\nRésultat : une carte du bazar, pas encore un nettoyage."
+      },
+      {
+       "t": "Règles de décision et prudence",
+       "b": "Définis des règles simples et validées par les propriétaires : *conserver*, *archiver*, *supprimer après validation*. Exemples : plus de 5 ans sans modification et sans obligation de conservation → archive ; doublon exact → garder le plus récent.\n\n**Ne supprime jamais en masse sur une proposition d'IA.** Archive d'abord, garde une période de quarantaine, et vérifie les durées de conservation légales ou contractuelles (dossiers de garantie, d'essais, de réception)."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Dans quel ordre traiter un SharePoint migré en vrac ?",
+       "o": [
+        "Trier et écarter, puis structurer, puis enrichir avec des métadonnées",
+        "Structurer, puis trier, puis supprimer",
+        "Enrichir d'abord pour que l'IA trie à ta place",
+        "Tout supprimer et recommencer"
+       ],
+       "a": 0,
+       "why": "Structurer ou taguer du ROT revient à organiser du désordre."
+      },
+      {
+       "q": "Que signifie ROT ?",
+       "o": [
+        "Données redondantes, obsolètes et triviales",
+        "Règles, objectifs, tâches",
+        "Réseau, ordinateur, téléphone",
+        "Restreint, ouvert, transféré"
+       ],
+       "a": 0,
+       "why": "C'est la catégorie de contenus à écarter avant d'organiser."
+      },
+      {
+       "q": "Quelle première étape est la plus utile ?",
+       "o": [
+        "Obtenir un inventaire (chemin, dates, auteur, taille) et l'analyser dans Excel",
+        "Demander à Copilot de supprimer les vieux fichiers",
+        "Déplacer tous les fichiers dans un seul site",
+        "Changer le nom de tous les dossiers"
+       ],
+       "a": 0,
+       "why": "On cartographie avant d'agir."
+      },
+      {
+       "q": "Que faire d'un fichier jugé obsolète par l'IA ?",
+       "o": [
+        "L'archiver après validation par son propriétaire, avec quarantaine",
+        "Le supprimer immédiatement",
+        "Le laisser sans rien changer",
+        "Le renommer « OLD »"
+       ],
+       "a": 0,
+       "why": "Une suppression de masse sur une simple proposition est risquée, surtout si une obligation de conservation existe."
+      }
+     ]
+    },
+    {
+     "id": "h2",
+     "kind": "lesson",
+     "title": "Copilot dans SharePoint : organiser une bibliothèque",
+     "emoji": "🗃️",
+     "pages": [
+      {
+       "t": "Ce que fait l'assistant intégré",
+       "b": "SharePoint intègre un assistant (appelé **Knowledge Agent**, puis désormais regroupé sous « Copilot in SharePoint » ; les noms évoluent). Depuis une bibliothèque dont tu es propriétaire ou éditeur, la fonction **« Organiser cette bibliothèque »** analyse le contenu des fichiers et propose des **colonnes de métadonnées** : type de document, lot, statut, client, date, résumé…\n\nIl peut aussi **classer** les documents et **renseigner automatiquement** ces colonnes. Certaines de ces fonctions sont en préversion et dépendent de ta licence : vérifie dans ton environnement."
+      },
+      {
+       "t": "Méthode pas à pas",
+       "b": "1. Choisis **une bibliothèque pilote** (pas tout le site).\n2. Lance « Organiser cette bibliothèque » et **relis** les colonnes proposées : garde peu de colonnes utiles.\n3. **Teste** l'instruction de chaque colonne sur une dizaine de fichiers avant de l'appliquer.\n4. Active : les nouveaux fichiers sont ensuite traités automatiquement.\n5. Crée des **vues** (par statut, par lot, par date) pour naviguer facilement."
+      },
+      {
+       "t": "Ce que l'assistant ne remplace pas",
+       "b": "• Il **n'efface pas le ROT à ta place** : le tri se décide avec les propriétaires.\n• Les **permissions** restent à vérifier avant toute activation de Copilot sur la bibliothèque.\n• Les fichiers portant une **étiquette de sensibilité** stricte peuvent ne pas être traités tant que la politique ne l'autorise pas.\n• Les métadonnées générées peuvent se tromper : échantillonne et corrige."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Que propose la fonction « Organiser cette bibliothèque » ?",
+       "o": [
+        "Des colonnes de métadonnées issues du contenu des fichiers, avec remplissage automatique",
+        "La suppression automatique des doublons",
+        "Un transfert de la bibliothèque vers OneDrive",
+        "Une sauvegarde chiffrée"
+       ],
+       "a": 0,
+       "why": "Elle enrichit et classe : elle ne décide pas de ce qu'il faut supprimer."
+      },
+      {
+       "q": "Que faire avant d'appliquer une colonne générée par IA à toute la bibliothèque ?",
+       "o": [
+        "La tester sur une dizaine de fichiers",
+        "L'appliquer directement",
+        "La supprimer si elle est complexe",
+        "La faire valider par le fournisseur"
+       ],
+       "a": 0,
+       "why": "Un test sur un petit échantillon révèle les erreurs avant de les propager."
+      },
+      {
+       "q": "Par où commencer le chantier ?",
+       "o": [
+        "Par une bibliothèque pilote",
+        "Par l'ensemble du tenant",
+        "Par les bibliothèques les plus sensibles",
+        "Par la plus grande bibliothèque"
+       ],
+       "a": 0,
+       "why": "Un pilote réduit le risque et permet d'ajuster."
+      },
+      {
+       "q": "Que vérifier avant de brancher Copilot sur une bibliothèque nettoyée ?",
+       "o": [
+        "Les permissions et les étiquettes de sensibilité",
+        "La couleur du site",
+        "Le nombre de dossiers",
+        "Le nom du créateur du site"
+       ],
+       "a": 0,
+       "why": "Copilot expose ce que les permissions autorisent."
+      }
+     ]
+    },
+    {
+     "id": "h3",
+     "kind": "scenario",
+     "title": "Par où commencer ce bazar ?",
+     "emoji": "🧭",
+     "questions": [
+      {
+       "q": "Tu sais que ton SharePoint mélange vieux et récent dans les mêmes dossiers projets. Tu as deux semaines. Quelle est ta meilleure première action ?",
+       "o": [
+        "Obtenir l'inventaire, l'analyser pour cartographier l'ancienneté et les doublons, puis choisir un site pilote",
+        "Demander à Copilot de ranger tous les sites",
+        "Créer une nouvelle arborescence parfaite et y déplacer tout",
+        "Supprimer tout ce qui a plus de cinq ans"
+       ],
+       "a": 0,
+       "why": "Cartographier, choisir un pilote, décider avec les propriétaires.",
+       "fb": [
+        "Tu mesures le problème avant d'agir, et tu limites le périmètre.",
+        "L'assistant ne peut pas décider seul ce qui est valide ou obsolète.",
+        "Tu déplaces le ROT dans une belle structure.",
+        "Tu risques de détruire des dossiers de garantie ou de réception."
+       ]
+      },
+      {
+       "q": "Les chefs de projet disent : « Tout est important ». Comment avancer ?",
+       "o": [
+        "Proposer trois statuts (actif, à archiver, à supprimer) avec des règles d'ancienneté, et faire valider par projet",
+        "Ne rien toucher pour éviter les conflits",
+        "Décider seul pour tout le monde"
+       ],
+       "a": 0,
+       "why": "Des règles claires, validées par les propriétaires.",
+       "fb": [
+        "Des règles simples et validées désarment le « tout est important ».",
+        "Le bazar continue de polluer les réponses de Copilot.",
+        "Tu assumes seul les erreurs et perds l'adhésion."
+       ]
+      },
+      {
+       "q": "Que fais-tu des fichiers à archiver ?",
+       "o": [
+        "Je les déplace dans une bibliothèque d'archive à accès restreint, hors de portée du quotidien",
+        "Je les laisse en place avec « ancien » dans le nom",
+        "Je les envoie par mail aux propriétaires"
+       ],
+       "a": 0,
+       "why": "Archiver sort le contenu du quotidien sans le détruire.",
+       "fb": [
+        "Ils ne polluent plus la recherche, mais restent récupérables.",
+        "Ils restent visibles pour Copilot et la recherche.",
+        "Inefficace et créera des copies de plus."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "h4",
+     "kind": "case",
+     "title": "40 000 fichiers en vrac",
+     "emoji": "🗄️",
+     "pages": [
+      {
+       "t": "Le point de départ",
+       "b": "Après la migration d'un lecteur réseau vers SharePoint, l'équipe d'un bureau d'études se retrouve avec environ 40 000 fichiers répartis sur 12 sites. Les mêmes plans existent en trois versions, certains dossiers datent de 2012. La recherche remonte n'importe quoi, et Copilot cite parfois d'anciennes spécifications."
+      },
+      {
+       "t": "La démarche",
+       "b": "Ines, cheffe de projet, pilote un sprint de six semaines. Semaine 1 : inventaire exporté, analysé dans Excel avec l'aide de Copilot (doublons, dates, dossiers dormants). Semaine 2 : règles de tri validées par les responsables de projet. Semaines 3 et 4 : archivage des dossiers dormants et fusion des doublons exacts sur trois sites pilotes. Semaines 5 et 6 : « Organiser cette bibliothèque » sur deux bibliothèques, avec colonnes statut, lot et phase, et vues par défaut."
+      },
+      {
+       "t": "Le résultat",
+       "b": "Sur les sites pilotes, un tiers du volume est archivé. Les recherches reviennent à des documents récents. Copilot cite beaucoup moins d'anciennes versions, mais Ines a aussi corrigé des erreurs de classification générées par l'IA sur 8 % de l'échantillon. L'extension aux autres sites suit le même cycle, avec un propriétaire par site."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Pourquoi avoir commencé par un inventaire ?",
+       "o": [
+        "Pour mesurer et prioriser avant d'agir",
+        "Parce que Copilot l'exige",
+        "Pour gagner du temps de licence",
+        "Pour impressionner la direction"
+       ],
+       "a": 0,
+       "why": "Sans inventaire, tout nettoyage est à l'aveugle."
+      },
+      {
+       "q": "Qu'illustrent les 8 % d'erreurs de classification ?",
+       "o": [
+        "La nécessité d'échantillonner et de corriger le travail de l'IA",
+        "L'inutilité de l'IA",
+        "Un bug de SharePoint",
+        "Un problème de licence"
+       ],
+       "a": 0,
+       "why": "Les métadonnées générées sont utiles mais faillibles."
+      },
+      {
+       "q": "Quel bénéfice immédiat voit-on sur Copilot ?",
+       "o": [
+        "Moins de citations d'anciennes versions",
+        "Des réponses plus longues",
+        "Plus de licences disponibles",
+        "Des fichiers plus petits"
+       ],
+       "a": 0,
+       "why": "Écarter l'obsolète améliore la qualité des sources."
+      },
+      {
+       "q": "Quel élément organisationnel assure la pérennité ?",
+       "o": [
+        "Un propriétaire par site",
+        "Un outil de plus",
+        "Un nouveau nom de domaine",
+        "Un audit annuel seulement"
+       ],
+       "a": 0,
+       "why": "Sans propriétaire, le désordre revient."
+      }
+     ]
+    },
+    {
+     "id": "h5",
+     "kind": "checkpoint",
+     "title": "Bilan · Remettre de l'ordre",
+     "emoji": "🏁",
+     "from": [
+      "h1",
+      "h2",
+      "h3",
+      "h4"
+     ]
+    },
+    {
+     "id": "m1",
+     "kind": "lesson",
+     "title": "Pourquoi « cette conversation a atteint sa limite »",
+     "emoji": "📏",
+     "section": "Section 5 · Garder le fil : mémoire et longues conversations",
+     "pages": [
+      {
+       "t": "Le mécanisme",
+       "b": "À chaque nouveau message, Copilot **relit toute la conversation** pour répondre. Plus le fil s'allonge, plus le traitement est lourd, plus la qualité peut baisser. Le service impose donc une limite, et affiche « cette conversation a atteint sa limite, démarrez un nouveau chat ».\n\nMicrosoft **ne publie pas de limite officielle** ; des retours d'utilisateurs évoquent plusieurs dizaines de messages ou une taille de contexte limitée. Elle **n'est pas réglable par l'administrateur**."
+      },
+      {
+       "t": "Les signes avant la limite",
+       "b": "Avant même le blocage, tu peux observer : réponses qui oublient des consignes données plus haut, répétitions, incohérences. C'est un signal pour **repartir proprement** plutôt que d'insister.\n\nUne conversation n'est pas une mémoire : c'est une **feuille de brouillon**. La mémoire durable doit vivre ailleurs : dans un document, un carnet ou des instructions permanentes."
+      },
+      {
+       "t": "Trois principes",
+       "b": "1. **Un chat par tâche**, pas un chat par projet.\n2. **Sortir le contexte du chat** : le mettre dans un fichier ou un carnet.\n3. **Résumer pour passer le relais** : demander à Copilot un résumé de transmission avant de changer de fil."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Pourquoi une longue conversation finit-elle par être bloquée ?",
+       "o": [
+        "Parce que Copilot relit tout l'historique à chaque réponse, ce qui devient lourd",
+        "Parce que la licence est épuisée",
+        "Parce que Microsoft supprime les vieux chats",
+        "Parce que le modèle se fatigue"
+       ],
+       "a": 0,
+       "why": "Plus de contexte à traiter, donc limite de performance."
+      },
+      {
+       "q": "Un administrateur peut-il augmenter cette limite ?",
+       "o": [
+        "Non, elle est imposée par le service",
+        "Oui, dans le centre d'administration",
+        "Oui, avec une licence supérieure obligatoirement",
+        "Oui, via un script"
+       ],
+       "a": 0,
+       "why": "La limite n'est pas configurable par l'administrateur."
+      },
+      {
+       "q": "Quel principe réduit le problème au quotidien ?",
+       "o": [
+        "Un chat par tâche, et le contexte durable hors du chat",
+        "Un chat unique pour toute la journée",
+        "Écrire des messages plus longs",
+        "Ne jamais relire les réponses"
+       ],
+       "a": 0,
+       "why": "La conversation est un brouillon, pas une mémoire."
+      }
+     ]
+    },
+    {
+     "id": "m2",
+     "kind": "lesson",
+     "title": "Les techniques pour ne plus être bloqué",
+     "emoji": "🧵",
+     "pages": [
+      {
+       "t": "1 · Le résumé de passage",
+       "b": "Avant de quitter un fil, demande : « Fais un résumé de transmission : objectif, décisions prises, informations clés avec leurs sources, points ouverts, format de sortie attendu. » Copie-le (relis-le !) au début du nouveau chat. Tu ne perds ni l'esprit ni les consignes."
+      },
+      {
+       "t": "2 · Sortir la mémoire du chat",
+       "b": "• **Copilot Notebook** : rassemble fichiers, pages, mails et réunions du projet ; tu peux aussi y ajouter une conversation. Copilot s'ancre sur ce contenu à chaque question, sans dépendre d'un fil interminable.\n• **Document vivant** (Word, Loop, page de projet) : une **fiche de contexte** que tu mets à jour et que tu pointes dans tes prompts.\n• **Instructions personnalisées** et **mémoire de Copilot** : elles retiennent des préférences et informations clés de tes conversations (réglages à vérifier dans ton environnement, avec la possibilité d'utiliser un chat temporaire qui ne les met pas à jour)."
+      },
+      {
+       "t": "3 · Découper",
+       "b": "Plutôt qu'une session fleuve « préparer le comité », fais : un chat pour la synthèse financière, un pour les risques, un pour le plan de communication. Chaque sortie est enregistrée dans le carnet ou le document. À la fin, un dernier chat assemble les pièces, en s'appuyant sur ce qui est déjà archivé."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Que contient un bon résumé de passage ?",
+       "o": [
+        "Objectif, décisions, informations clés sourcées, points ouverts, format attendu",
+        "Les 20 derniers messages recopiés",
+        "Uniquement la dernière réponse",
+        "Un résumé en une phrase"
+       ],
+       "a": 0,
+       "why": "Il doit permettre de reprendre sans rien perdre d'important."
+      },
+      {
+       "q": "Quel outil sert de mémoire de projet durable ?",
+       "o": [
+        "Un Copilot Notebook ou une fiche de contexte dans un document",
+        "Le chat le plus ancien",
+        "Le presse-papiers",
+        "Un brouillon Outlook"
+       ],
+       "a": 0,
+       "why": "Le contexte est stocké hors du fil."
+      },
+      {
+       "q": "Que faire d'un résumé généré avant de le coller dans un nouveau chat ?",
+       "o": [
+        "Le relire et corriger",
+        "Le coller sans relire",
+        "L'envoyer au client",
+        "Le supprimer"
+       ],
+       "a": 0,
+       "why": "Une erreur de résumé se propage au nouveau fil."
+      },
+      {
+       "q": "Quelle approche évite les sessions fleuves ?",
+       "o": [
+        "Découper la tâche en plusieurs chats courts dont les résultats sont archivés",
+        "Poser toutes les questions en un message",
+        "Éviter de sauvegarder les résultats",
+        "Désactiver l'historique"
+       ],
+       "a": 0,
+       "why": "Chaque chat reste léger et le résultat est conservé."
+      }
+     ]
+    },
+    {
+     "id": "m3",
+     "kind": "scenario",
+     "title": "Le chat qui bloque à la veille du COPIL",
+     "emoji": "⏳",
+     "questions": [
+      {
+       "q": "Tu prépares le comité de pilotage depuis une heure dans un même chat. Copilot commence à oublier une consigne de format et tu arrives bientôt à la limite. Que fais-tu ?",
+       "o": [
+        "Je demande un résumé de transmission, je l'enregistre dans un document, et je continue dans un nouveau chat",
+        "Je continue jusqu'au blocage",
+        "Je recopie à la main les 40 derniers messages",
+        "Je repars de zéro sans rien garder"
+       ],
+       "a": 0,
+       "why": "Résumer et sortir le contexte du chat.",
+       "fb": [
+        "Tu gardes l'essentiel et tu anticipes le blocage.",
+        "Tu risques de perdre du contexte et de la qualité.",
+        "Lourd et peu utile.",
+        "Tu refais le travail déjà fait."
+       ]
+      },
+      {
+       "q": "Pour le prochain comité, que mets-tu en place dès le début ?",
+       "o": [
+        "Un carnet avec les sources du projet et une fiche de contexte, puis un chat par sujet",
+        "Un seul chat pour tout le projet toute l'année",
+        "Rien : c'est trop de travail"
+       ],
+       "a": 0,
+       "why": "Préparer la structure une fois, la réutiliser.",
+       "fb": [
+        "Le contexte vit hors des chats.",
+        "Condamné à la limite et au bruit.",
+        "Le coût de départ est faible comparé aux gains."
+       ]
+      },
+      {
+       "q": "Copilot propose un chiffre dans le nouveau chat qui diffère de l'ancien. Que fais-tu ?",
+       "o": [
+        "Je vérifie dans la source du carnet et je corrige le résumé de contexte",
+        "Je prends le plus récent",
+        "Je prends le plus élevé"
+       ],
+       "a": 0,
+       "why": "Toujours revenir à la source.",
+       "fb": [
+        "La source de vérité prime sur le chat.",
+        "Récent ne veut pas dire exact.",
+        "Aucun rapport avec l'exactitude."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "m4",
+     "kind": "lesson",
+     "title": "La fiche de contexte projet",
+     "emoji": "📋",
+     "pages": [
+      {
+       "t": "Une page qui fait gagner dix minutes à chaque chat",
+       "b": "Écris une fois une **fiche de contexte** d'une page par projet, mise à jour chaque semaine. Colle-la ou pointe-la au début de chaque nouveau chat. C'est la mémoire que **tu** contrôles."
+      },
+      {
+       "t": "Ce qu'elle contient",
+       "b": "• Projet, client, site, périmètre (par ex. nombre de quais, type de portes)\n• Jalons et dates clés\n• Parties prenantes et rôles\n• Décisions structurantes déjà prises\n• Risques majeurs en cours\n• Vocabulaire et sigles du projet\n• **Règles de rédaction** : ton, format des comptes rendus, mentions à ne jamais inventer\n• Liens vers les documents de référence"
+      },
+      {
+       "t": "Entretenir et protéger",
+       "b": "Mets-la dans le site SharePoint du projet, avec un propriétaire et une date de mise à jour. Vérifie qu'elle ne contient **aucune donnée sensible inutile** (prix, informations personnelles) et que les permissions correspondent à son contenu."
+      }
+     ],
+     "questions": [
+      {
+       "q": "À quoi sert la fiche de contexte ?",
+       "o": [
+        "À donner à Copilot, à chaque nouveau chat, la mémoire du projet que tu contrôles",
+        "À remplacer le planning",
+        "À informer le client",
+        "À archiver les mails"
+       ],
+       "a": 0,
+       "why": "Elle réduit le travail de réexplication."
+      },
+      {
+       "q": "Quelle information n'y a pas sa place sans précaution ?",
+       "o": [
+        "Des données sensibles non nécessaires",
+        "Les jalons",
+        "Les rôles",
+        "Le vocabulaire projet"
+       ],
+       "a": 0,
+       "why": "Une fiche partagée doit rester minimale."
+      },
+      {
+       "q": "À quelle fréquence la mettre à jour ?",
+       "o": [
+        "Régulièrement, par exemple chaque semaine",
+        "Jamais",
+        "Une fois par an",
+        "Uniquement à la clôture"
+       ],
+       "a": 0,
+       "why": "Une fiche périmée induit des réponses périmées."
+      }
+     ]
+    },
+    {
+     "id": "m5",
+     "kind": "checkpoint",
+     "title": "Bilan · Garder le fil",
+     "emoji": "🏁",
+     "from": [
+      "m1",
+      "m2",
+      "m3",
+      "m4"
+     ]
+    },
+    {
+     "id": "u1",
+     "kind": "lesson",
+     "title": "Panorama : où l'IA aide vraiment un chef de projet",
+     "emoji": "🗺️",
+     "section": "Section 6 · Les cas typiques du chef de projet",
+     "pages": [
+      {
+       "t": "Tout au long du cycle de projet",
+       "b": "• **Initiation** : analyser un cahier des charges, repérer les ambiguïtés, lister les parties prenantes.\n• **Planification** : décomposer en tâches, proposer des jalons, préparer un registre de risques.\n• **Exécution** : comptes rendus, actions, relances, mails clients, suivi des fournisseurs.\n• **Suivi** : synthèse hebdomadaire, tableau d'avancement, préparation du COPIL.\n• **Clôture** : retour d'expérience, dossier de réception, passation."
+      },
+      {
+       "t": "Les dix cas les plus rentables",
+       "b": "1. Synthèse de longs fils de mails\n2. Compte rendu de réunion et liste d'actions\n3. Préparation d'ordre du jour\n4. Analyse d'un cahier des charges ou d'un contrat\n5. Brouillon de mails difficiles (relances, retards)\n6. Registre de risques initial\n7. Reporting hebdomadaire / COPIL\n8. Recherche d'information dans le SharePoint projet\n9. Retour d'expérience et capitalisation\n10. Traduction et reformulation de documents techniques"
+      },
+      {
+       "t": "Comment choisir par où commencer",
+       "b": "Note chaque cas sur trois critères : **fréquence** (combien de fois par semaine), **temps actuel** (minutes), **risque d'une erreur** (faible, moyen, fort). Commence par fréquent, long, faible risque : synthèse de mails, comptes rendus, ordres du jour. Garde les cas à fort risque (contrat, engagements) pour plus tard, avec relecture humaine renforcée."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Quel cas est un bon point de départ ?",
+       "o": [
+        "La synthèse de longs fils de mails",
+        "La rédaction d'un avenant",
+        "La validation d'un planning contractuel",
+        "Les réponses automatiques au client"
+       ],
+       "a": 0,
+       "why": "Fréquent, long à faire, facile à vérifier et sans engagement."
+      },
+      {
+       "q": "Quel critère indique qu'un cas est à fort risque ?",
+       "o": [
+        "Une erreur aurait des conséquences contractuelles ou financières",
+        "Il prend beaucoup de temps",
+        "Il est répétitif",
+        "Il utilise Word"
+       ],
+       "a": 0,
+       "why": "Le risque dépend de l'impact d'une erreur."
+      },
+      {
+       "q": "Que faire pour les cas à fort risque ?",
+       "o": [
+        "Y aller plus tard, avec une relecture humaine renforcée",
+        "Les automatiser en premier",
+        "Les confier à l'IA seule",
+        "Les interdire à tout jamais"
+       ],
+       "a": 0,
+       "why": "On construit la confiance sur des cas simples."
+      },
+      {
+       "q": "À quelle phase du projet sert le retour d'expérience ?",
+       "o": [
+        "À la clôture, pour capitaliser",
+        "À l'initiation",
+        "À la planification uniquement",
+        "Jamais"
+       ],
+       "a": 0,
+       "why": "Il alimente les futurs projets (et les agents)."
+      }
+     ]
+    },
+    {
+     "id": "u2",
+     "kind": "lesson",
+     "title": "Reporting hebdo et COPIL",
+     "emoji": "📊",
+     "pages": [
+      {
+       "t": "Le problème",
+       "b": "Chaque semaine, rassembler des infos éparses (mails, planning, comptes rendus, coûts) en un message cohérent prend une à deux heures. C'est un excellent terrain pour Copilot, car la matière existe déjà."
+      },
+      {
+       "t": "Un flux efficace",
+       "b": "1. Dans un **carnet** ou avec des fichiers pointés : planning à jour, derniers comptes rendus, tableau de coûts.\n2. Prompt : « Rédige le point hebdomadaire : avancement par lot, jalons à 4 semaines, 3 risques principaux, décisions attendues du client. Cite la source de chaque donnée. Mets *à confirmer* toute information non sourcée. »\n3. **Vérifie les chiffres** et complète ce que seul toi sais (contexte politique, intentions du client).\n4. Pour le COPIL : demande aussi la liste des **questions difficiles** que le client pourrait poser, pour te préparer."
+      },
+      {
+       "t": "Ce que seul toi apportes",
+       "b": "Le **non-dit** : la tension avec un fournisseur, le sujet qu'on évite en comité, la stratégie de négociation. Ce contexte n'est dans aucun fichier : à toi de l'ajouter, ou de ne pas l'écrire."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Quelle consigne améliore la fiabilité du reporting ?",
+       "o": [
+        "Citer la source de chaque donnée et marquer « à confirmer » ce qui n'est pas sourcé",
+        "« Sois bref »",
+        "« Sois convaincant »",
+        "« Ne cite rien »"
+       ],
+       "a": 0,
+       "why": "Le contrôle devient rapide."
+      },
+      {
+       "q": "À quoi sert de demander les questions difficiles du client ?",
+       "o": [
+        "À préparer le COPIL",
+        "À raccourcir le rapport",
+        "À remplacer la réunion",
+        "À éviter les relectures"
+       ],
+       "a": 0,
+       "why": "L'IA est un bon partenaire d'entraînement."
+      },
+      {
+       "q": "Quel élément doit venir de toi ?",
+       "o": [
+        "Le contexte non écrit : tensions, stratégie, intentions",
+        "Les dates d'un planning à jour",
+        "Les titres des documents",
+        "La mise en forme"
+       ],
+       "a": 0,
+       "why": "Aucun fichier ne contient le non-dit."
+      }
+     ]
+    },
+    {
+     "id": "u3",
+     "kind": "lesson",
+     "title": "Capitaliser : retours d'expérience et appels d'offres",
+     "emoji": "🏆",
+     "pages": [
+      {
+       "t": "Une mine d'or sous-exploitée",
+       "b": "Chaque chantier produit des enseignements : problèmes d'interface avec le génie civil, retards d'approvisionnement, difficultés d'essais, incidents en site exploité. Ils restent souvent enfermés dans des comptes rendus. Avec un carnet ou un agent branché sur une bibliothèque de REX bien tenue, on peut les **retrouver en quelques secondes** au moment de chiffrer ou de planifier un nouveau projet."
+      },
+      {
+       "t": "Appels d'offres",
+       "b": "Pour une réponse à un appel d'offres, Copilot aide à : analyser le dossier de consultation, extraire les **exigences** dans un tableau de conformité, rapprocher d'anciennes réponses, proposer un premier jet de mémoire technique. Les **engagements** (délais, prix, performances) restent validés par les personnes responsables."
+      },
+      {
+       "t": "Condition de réussite",
+       "b": "Des **documents propres et datés**, un propriétaire pour la bibliothèque, un format de REX standard (contexte, problème, cause, solution, enseignement). Sans cela, l'IA retrouve du bruit."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Quel format de REX facilite la réutilisation ?",
+       "o": [
+        "Contexte, problème, cause, solution, enseignement",
+        "Un long texte libre",
+        "Un titre seulement",
+        "Une photo sans texte"
+       ],
+       "a": 0,
+       "why": "Un format standard rend l'information trouvable."
+      },
+      {
+       "q": "Que valident toujours des humains dans une réponse à appel d'offres ?",
+       "o": [
+        "Les engagements : délais, prix, performances",
+        "La mise en page",
+        "Le titre du fichier",
+        "L'orthographe seulement"
+       ],
+       "a": 0,
+       "why": "Ce sont des engagements contractuels."
+      },
+      {
+       "q": "Quel prérequis conditionne l'utilité de l'IA pour le REX ?",
+       "o": [
+        "Une bibliothèque propre, datée et suivie par un propriétaire",
+        "Un modèle plus récent",
+        "Une licence supplémentaire",
+        "Un nom de projet unique"
+       ],
+       "a": 0,
+       "why": "La qualité des sources gouverne celle des réponses."
+      }
+     ]
+    },
+    {
+     "id": "u4",
+     "kind": "scenario",
+     "title": "Quel cas automatiser en premier ?",
+     "emoji": "🎯",
+     "questions": [
+      {
+       "q": "Ton équipe propose quatre cas : (A) synthèse des mails clients, (B) rédaction automatique des avenants, (C) comptes rendus de réunions hebdo, (D) validation des plannings sous-traitants. Lesquels lances-tu en premier ?",
+       "o": [
+        "A et C : fréquents, longs à faire, faciles à vérifier",
+        "B : c'est là que le gain est le plus gros",
+        "D : l'IA est neutre pour valider",
+        "Les quatre en même temps"
+       ],
+       "a": 0,
+       "why": "Commencer par fréquent, long et faible risque.",
+       "fb": [
+        "Gain rapide, risque faible, confiance construite.",
+        "Le gain est plus gros, mais le risque contractuel aussi.",
+        "Une validation engage ta responsabilité, et un modèle ne connaît pas les contraintes réelles.",
+        "La dispersion empêche de mesurer et d'apprendre."
+       ]
+      },
+      {
+       "q": "Comment mesures-tu le succès après un mois ?",
+       "o": [
+        "Temps passé avant/après par cas, qualité perçue par l'équipe, erreurs détectées en relecture",
+        "Nombre de prompts envoyés",
+        "L'enthousiasme des équipes uniquement"
+       ],
+       "a": 0,
+       "why": "Mesurer le résultat, pas l'usage.",
+       "fb": [
+        "Des mesures simples et comparables.",
+        "On mesure l'activité, pas la valeur.",
+        "Utile, mais subjectif."
+       ]
+      },
+      {
+       "q": "Un collègue refuse d'utiliser l'IA pour les comptes rendus. Que fais-tu ?",
+       "o": [
+        "Je lui montre un exemple sur une de ses réunions et je le laisse comparer",
+        "Je l'oblige",
+        "Je l'ignore"
+       ],
+       "a": 0,
+       "why": "Faire essayer, sans imposer.",
+       "fb": [
+        "La démonstration sur son cas réel est plus convaincante.",
+        "Contrainte = rejet.",
+        "Tu perds une occasion d'apprendre de ses objections."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u5",
+     "kind": "case",
+     "title": "Une semaine avec Copilot",
+     "emoji": "🗓️",
+     "pages": [
+      {
+       "t": "Lundi–mardi",
+       "b": "Hugo, chef de projet sur une ligne de 9 quais, démarre la semaine en demandant à Copilot dans Outlook de synthétiser le fil de la semaine passée avec le sous-traitant de structures : décisions, points ouverts, qui doit répondre. Il vérifie deux dates et corrige. Il prépare l'ordre du jour de la réunion de chantier à partir du dernier compte rendu et des actions en retard."
+      },
+      {
+       "t": "Mercredi–jeudi",
+       "b": "Après la réunion, il génère le compte rendu avec les trois états (décidé, à valider, ouvert), vérifie la décision sur la livraison de portes, et envoie. Il demande à l'agent Analyst de croiser le planning et les coûts : un décalage de 6 % apparaît, que Hugo confirme dans le fichier de référence. Le soir, il prépare le point hebdomadaire."
+      },
+      {
+       "t": "Vendredi",
+       "b": "Il termine la fiche de contexte, ajoute un retour d'expérience sur un problème de fixation, et archive les chats utiles dans son carnet. Bilan : environ trois heures gagnées dans la semaine, utilisées pour une visite de chantier et un entretien avec un fournisseur. Les trois fois où il n'a pas vérifié un chiffre, il a dû corriger ensuite."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Quel réflexe revient dans chaque usage de Hugo ?",
+       "o": [
+        "Vérifier à la source avant de diffuser",
+        "Tout envoyer sans lire",
+        "Tout refaire à la main",
+        "Éviter les chiffres"
+       ],
+       "a": 0,
+       "why": "La vérification est la base d'un usage sain."
+      },
+      {
+       "q": "À quoi a servi le temps gagné ?",
+       "o": [
+        "À des activités à forte valeur : visite de chantier, échange avec un fournisseur",
+        "À rien de précis",
+        "À réduire l'équipe",
+        "À accumuler des tâches"
+       ],
+       "a": 0,
+       "why": "Le temps gagné doit être réaffecté."
+      },
+      {
+       "q": "Pourquoi Hugo archive-t-il ses chats utiles dans un carnet ?",
+       "o": [
+        "Pour ne pas perdre le contexte et le retrouver facilement",
+        "Pour réduire les coûts",
+        "Pour les partager avec le public",
+        "Par obligation légale"
+       ],
+       "a": 0,
+       "why": "La mémoire durable est hors du fil."
+      },
+      {
+       "q": "Que montre le fait de ne pas avoir vérifié trois fois ?",
+       "o": [
+        "Que sauter la vérification coûte du temps ensuite",
+        "Que Copilot est inutile",
+        "Qu'il faut plus de licences",
+        "Que Hugo est lent"
+       ],
+       "a": 0,
+       "why": "Gagner du temps en sautant les contrôles est un faux gain."
+      }
+     ]
+    },
+    {
+     "id": "u6",
+     "kind": "lesson",
+     "title": "Ce qu'on ne délègue pas",
+     "emoji": "🛑",
+     "pages": [
+      {
+       "t": "Les décisions et les engagements",
+       "b": "Accepter un avenant, promettre une date au client, signer un PV de réception, choisir une solution technique de sécurité : ce sont des **décisions** qui engagent une personne et l'entreprise. L'IA aide à analyser, **jamais à engager**."
+      },
+      {
+       "t": "La relation humaine",
+       "b": "Annoncer un retard à un client, négocier avec un fournisseur, calmer une tension d'équipe : l'IA peut aider à **préparer** (arguments, scénarios, formulations), pas à **remplacer** la relation. Un mail parfaitement rédigé ne vaut pas un appel au bon moment."
+      },
+      {
+       "t": "La sécurité et la conformité",
+       "b": "Tout ce qui touche à la **sécurité des personnes** (exploitation en site ferroviaire, consignations, essais) suit les procédures validées. Les données personnelles, confidentielles ou classées suivent la politique d'usage de l'entreprise. En cas de doute : on demande, on ne teste pas."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Quel usage relève d'une décision non déléguable ?",
+       "o": [
+        "Accepter un avenant ou promettre une date au client",
+        "Résumer un fil de mails",
+        "Reformuler un paragraphe",
+        "Traduire un document"
+       ],
+       "a": 0,
+       "why": "Les engagements restent humains."
+      },
+      {
+       "q": "Comment l'IA peut-elle aider pour une négociation difficile ?",
+       "o": [
+        "En préparant arguments, scénarios et formulations",
+        "En négociant à ta place",
+        "En décidant du prix",
+        "En supprimant les preuves"
+       ],
+       "a": 0,
+       "why": "Elle prépare, tu mènes."
+      },
+      {
+       "q": "Que faire face à une procédure de sécurité ferroviaire ?",
+       "o": [
+        "Suivre la procédure validée, l'IA ne la remplace pas",
+        "Laisser l'IA proposer une alternative",
+        "L'ignorer si le planning presse",
+        "La reformuler à ta façon"
+       ],
+       "a": 0,
+       "why": "La sécurité des personnes ne se délègue pas."
+      }
+     ]
+    },
+    {
+     "id": "u7",
+     "kind": "checkpoint",
+     "title": "Bilan final · Chef de projet",
+     "emoji": "🏁",
+     "from": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conseil",
+   "title": "Conseil en transformation IA",
+   "emoji": "🧭",
+   "subtitle": "Cadrer, adopter, gouverner, vendre : transformer une entreprise avec l'IA.",
+   "units": [
+    {
+     "id": "d1",
+     "kind": "lesson",
+     "title": "Diagnostic et cas d'usage",
+     "emoji": "🔎",
+     "section": "Section 1 · Cadrer la transformation",
+     "pages": [
+      {
+       "t": "Commencer par les processus, pas par l'outil",
+       "b": "Une transformation IA réussie part d'un **problème métier** (délais d'offre, qualité des comptes rendus, recherche d'information) et non d'une technologie. Le diagnostic cartographie : les processus clés, leurs irritants, les données disponibles, les compétences, et la maturité de l'organisation."
+      },
+      {
+       "t": "Matrice valeur / faisabilité",
+       "b": "Évalue chaque cas d'usage sur deux axes :\n• **Valeur** : gain de temps, de qualité, de revenu, de risque évité\n• **Faisabilité** : données accessibles et propres, intégration technique, risque réglementaire, adhésion des utilisateurs\n\nLes **quick wins** (valeur correcte, faisabilité haute) servent à démarrer et à prouver. Les projets structurants (valeur forte, faisabilité basse) se préparent en parallèle."
+      },
+      {
+       "t": "Le piège des cas d'usage à la mode",
+       "b": "Un chatbot « parce que les concurrents en ont un » n'est pas un cas d'usage. Demande toujours : **qui l'utilise, pour faire quoi, à quelle fréquence, avec quel gain mesurable, et qui en est propriétaire ?**"
+      }
+     ],
+     "questions": [
+      {
+       "q": "Par quoi commence une transformation IA saine ?",
+       "o": [
+        "Un problème métier identifié et mesurable",
+        "Le choix d'un modèle",
+        "L'achat de licences",
+        "La rédaction d'une charte"
+       ],
+       "a": 0,
+       "why": "L'outil vient après le besoin."
+      },
+      {
+       "q": "Qu'est-ce qu'un quick win ?",
+       "o": [
+        "Un cas à valeur correcte et faisabilité élevée, pour démarrer et prouver",
+        "Le projet le plus ambitieux",
+        "Un projet sans utilisateur",
+        "Un projet purement technique"
+       ],
+       "a": 0,
+       "why": "Il construit la crédibilité."
+      },
+      {
+       "q": "Quelle question teste le mieux un cas d'usage ?",
+       "o": [
+        "Qui l'utilise, à quelle fréquence, pour quel gain mesurable ?",
+        "Est-ce à la mode ?",
+        "Quel modèle utilise-t-il ?",
+        "Combien de slides ?"
+       ],
+       "a": 0,
+       "why": "Un cas d'usage sans utilisateur ni gain mesurable est une démonstration."
+      },
+      {
+       "q": "Que rend un cas d'usage peu faisable ?",
+       "o": [
+        "Des données inaccessibles, éparpillées ou de mauvaise qualité",
+        "Un nom compliqué",
+        "Un trop grand nombre d'utilisateurs",
+        "Un financement supplémentaire"
+       ],
+       "a": 0,
+       "why": "La donnée est le premier verrou."
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "kind": "lesson",
+     "title": "Business case et ROI",
+     "emoji": "💶",
+     "pages": [
+      {
+       "t": "Gagner du temps ≠ gagner de l'argent",
+       "b": "Dire « Copilot fait gagner 30 minutes par jour » ne prouve rien tant que ce temps n'est pas **réaffecté** à une activité de valeur, ou converti en réduction de coûts. Un temps gagné non capté est un gain théorique."
+      },
+      {
+       "t": "Compter tous les coûts",
+       "b": "Licences, **formation**, temps de **pilotage et d'animation**, **nettoyage des données**, sécurité et conformité, support, **et le coût de maintien** (agents, intégrations). Les licences sont souvent la part visible ; l'accompagnement fait la différence entre usage et abandon."
+      },
+      {
+       "t": "Construire un ROI crédible",
+       "b": "1. Mesurer un **état initial** (temps, qualité, délais).\n2. Définir des **indicateurs** par cas d'usage.\n3. Séparer gains **durs** (coûts évités, revenu) et **souples** (temps, satisfaction).\n4. Présenter des fourchettes et **hypothèses explicites**.\n5. Revoir après trois à six mois."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Pourquoi « 30 minutes gagnées par jour » est-il insuffisant comme preuve de ROI ?",
+       "o": [
+        "Parce que ce temps peut ne pas être réaffecté à une activité de valeur",
+        "Parce que 30 minutes est trop peu",
+        "Parce que la mesure est interdite",
+        "Parce que les licences sont chères"
+       ],
+       "a": 0,
+       "why": "Le gain doit être capté ou converti."
+      },
+      {
+       "q": "Quel coût est souvent sous-estimé ?",
+       "o": [
+        "Formation, accompagnement et maintenance",
+        "La licence",
+        "Le nom de la solution",
+        "Le café des ateliers"
+       ],
+       "a": 0,
+       "why": "C'est ce qui conditionne l'usage réel."
+      },
+      {
+       "q": "Que faut-il mesurer avant le déploiement pour prouver un gain ?",
+       "o": [
+        "Un état initial (temps, qualité, délais)",
+        "Rien",
+        "Le nombre de licences",
+        "L'avis du fournisseur"
+       ],
+       "a": 0,
+       "why": "Sans baseline, pas de comparaison."
+      },
+      {
+       "q": "Comment présenter un ROI à un comité de direction ?",
+       "o": [
+        "Avec des fourchettes et des hypothèses explicites",
+        "Avec un chiffre unique très précis",
+        "Sans hypothèses pour rester simple",
+        "Avec uniquement des témoignages"
+       ],
+       "a": 0,
+       "why": "La crédibilité vient de la transparence."
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "kind": "scenario",
+     "title": "« De l'IA partout ! »",
+     "emoji": "📣",
+     "questions": [
+      {
+       "q": "Le directeur général revient d'un salon et demande : « Je veux de l'IA dans tous les services d'ici la fin de l'année. » Quelle est ta meilleure première réponse ?",
+       "o": [
+        "Proposer un diagnostic court pour choisir trois cas d'usage à fort impact, avec un pilote mesuré",
+        "Acheter des licences pour tout le monde dès demain",
+        "Dire que l'IA est une mode passagère",
+        "Lancer dix projets en parallèle dans dix services"
+       ],
+       "a": 0,
+       "why": "Cadrer et prioriser plutôt qu'empiler.",
+       "fb": [
+        "Tu transformes l'enthousiasme en un plan réaliste et mesurable.",
+        "Dépense importante sans cas d'usage ni mesure : l'abandon est probable.",
+        "Tu perds ton crédit, et l'enjeu est réel.",
+        "La dispersion dilue les moyens et l'attention."
+       ]
+      },
+      {
+       "q": "Il demande : « Pourquoi pas tout de suite ? » Comment l'expliques-tu ?",
+       "o": [
+        "Par le risque : sans données prêtes, sans règles et sans formation, on dépense avant d'avoir de la valeur",
+        "Par un cours technique sur les modèles",
+        "En disant que ce n'est pas faisable"
+       ],
+       "a": 0,
+       "why": "Parler en risque et en valeur.",
+       "fb": [
+        "Argument concret qui parle de risque et de valeur.",
+        "Il n'a pas besoin de technique : il lui faut des décisions.",
+        "Tu fermes la discussion au lieu d'éclairer."
+       ]
+      },
+      {
+       "q": "Quel livrable lui montres-tu en trois semaines ?",
+       "o": [
+        "Une matrice de cas d'usage avec valeur, faisabilité, coûts et plan de pilote à 90 jours",
+        "Une démonstration spectaculaire sans plan",
+        "Un document de quarante pages sur l'IA générative"
+       ],
+       "a": 0,
+       "why": "Un plan décisionnel court.",
+       "fb": [
+        "Un support décisionnel clair.",
+        "Effet wouah éphémère.",
+        "Illisible pour une décision."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d4",
+     "kind": "lesson",
+     "title": "Un pilote qui prouve quelque chose",
+     "emoji": "🧪",
+     "pages": [
+      {
+       "t": "Les ingrédients",
+       "b": "• **Cohorte** représentative (pas seulement les enthousiastes)\n• **Durée** suffisante (huit à douze semaines) pour dépasser l'effet nouveauté\n• **Cas d'usage** définis par métier\n• **Baseline** et indicateurs\n• Une **formation** de départ et un canal d'entraide"
+      },
+      {
+       "t": "Les mesures",
+       "b": "Combine : **usage** (fréquence, fonctionnalités), **résultats** (temps par tâche, qualité, délai) et **ressenti** (enquête courte). Ajoute des **entretiens** : ils expliquent les chiffres."
+      },
+      {
+       "t": "Les biais classiques",
+       "b": "Biais de sélection (volontaires seulement), effet nouveauté, mesure déclarative uniquement, comparaison sans groupe témoin. Dans la mesure du possible, compare avec un groupe similaire non équipé."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Pourquoi prévoir une durée de huit à douze semaines ?",
+       "o": [
+        "Pour dépasser l'effet nouveauté et observer l'usage réel",
+        "Parce que les licences durent trois mois",
+        "Pour retarder la décision",
+        "Parce que c'est la loi"
+       ],
+       "a": 0,
+       "why": "L'enthousiasme initial fausse les mesures."
+      },
+      {
+       "q": "Quel biais touche un pilote réservé aux volontaires ?",
+       "o": [
+        "Un biais de sélection",
+        "Un biais de confirmation du fournisseur",
+        "Un biais d'horloge",
+        "Aucun"
+       ],
+       "a": 0,
+       "why": "Les volontaires sont plus motivés que la moyenne."
+      },
+      {
+       "q": "Que permettent les entretiens en plus des chiffres ?",
+       "o": [
+        "Comprendre les raisons derrière les usages et les abandons",
+        "Remplacer les indicateurs",
+        "Faire plaisir aux participants",
+        "Raccourcir le pilote"
+       ],
+       "a": 0,
+       "why": "Ils expliquent le « pourquoi »."
+      }
+     ]
+    },
+    {
+     "id": "d5",
+     "kind": "case",
+     "title": "Cent licences, quarante utilisateurs",
+     "emoji": "📊",
+     "pages": [
+      {
+       "t": "Le contexte",
+       "b": "Une entreprise d'ingénierie déploie 100 licences de Copilot, attribuées par ancienneté. Trois mois plus tard, le tableau de bord d'administration montre que 40 personnes seulement l'utilisent chaque semaine. La direction envisage de tout arrêter."
+      },
+      {
+       "t": "Le diagnostic",
+       "b": "Le consultant interroge quinze utilisateurs. Les actifs ont suivi un atelier métier et utilisent trois scénarios précis (compte rendu, synthèse de mails, brouillon d'offre). Les inactifs n'ont pas vu de scénario pour leur poste : « on m'a donné un outil, pas une raison ». Certains craignent aussi d'être jugés sur leur productivité."
+      },
+      {
+       "t": "La décision",
+       "b": "Plutôt que d'arrêter ou d'acheter plus, l'entreprise **réattribue** les licences aux métiers qui ont des scénarios clairs, crée des **champions** par équipe, publie un guide de cas d'usage par poste et **clarifie** que l'usage ne sert pas à évaluer les personnes."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Quelle est la principale cause de non-usage ?",
+       "o": [
+        "Absence de scénarios concrets par poste et accompagnement",
+        "La technologie est inutilisable",
+        "Les employés sont paresseux",
+        "Le tableau de bord est faux"
+       ],
+       "a": 0,
+       "why": "Les actifs avaient des scénarios précis."
+      },
+      {
+       "q": "Pourquoi clarifier que l'usage n'évalue pas les personnes ?",
+       "o": [
+        "Pour lever la crainte qui freine l'adoption",
+        "Pour réduire les coûts",
+        "Parce que c'est facultatif",
+        "Pour cacher les chiffres"
+       ],
+       "a": 0,
+       "why": "La confiance conditionne l'usage."
+      },
+      {
+       "q": "Quel choix est le plus rationnel ?",
+       "o": [
+        "Réattribuer les licences et accompagner par métier",
+        "Tout arrêter",
+        "Doubler les licences",
+        "Rendre l'usage obligatoire"
+       ],
+       "a": 0,
+       "why": "On corrige la cause plutôt que le symptôme."
+      },
+      {
+       "q": "Quel rôle jouent les champions ?",
+       "o": [
+        "Relais de terrain : démonstrations, entraide, retours",
+        "Auditeurs des collègues",
+        "Administrateurs techniques",
+        "Responsables juridiques"
+       ],
+       "a": 0,
+       "why": "Les pairs convainquent mieux que les directives."
+      }
+     ]
+    },
+    {
+     "id": "d6",
+     "kind": "checkpoint",
+     "title": "Bilan · Cadrer",
+     "emoji": "🏁",
+     "from": [
+      "d1",
+      "d2",
+      "d3",
+      "d4",
+      "d5"
+     ]
+    },
+    {
+     "id": "e1",
+     "kind": "lesson",
+     "title": "L'adoption se travaille",
+     "emoji": "🌱",
+     "section": "Section 2 · Adoption et conduite du changement",
+     "pages": [
+      {
+       "t": "Le modèle des cinq étapes",
+       "b": "Une approche classique de conduite du changement (type **ADKAR**) : prendre **conscience** du besoin, avoir l'**envie**, acquérir la **connaissance**, développer la **capacité** pratique, **renforcer** dans la durée. Une formation d'une heure traite surtout la connaissance ; l'envie et la capacité demandent plus."
+      },
+      {
+       "t": "Les leviers",
+       "b": "• **Sponsor** visible (direction qui utilise l'outil)\n• **Champions** par équipe\n• Formation **par métier** avec cas réels, pas un cours générique\n• Bibliothèque de **prompts** et de cas partagés\n• **Rituels** : atelier mensuel, partage des réussites"
+      },
+      {
+       "t": "Ce qui tue l'adoption",
+       "b": "Un déploiement sans scénarios, l'absence de règles claires (peur de mal faire), des gains qui bénéficient à la direction et pas aux utilisateurs, ou un outil qui n'est pas dans leur flux de travail."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Que traite principalement une formation générique d'une heure ?",
+       "o": [
+        "La connaissance, pas l'envie ni la capacité",
+        "Toutes les étapes du changement",
+        "Le renforcement",
+        "La conscience du besoin"
+       ],
+       "a": 0,
+       "why": "La pratique répétée et le soutien font la capacité."
+      },
+      {
+       "q": "Quel levier est le plus proche du terrain ?",
+       "o": [
+        "Des champions par équipe",
+        "Un mail de la direction",
+        "Une charte de dix pages",
+        "Une licence de plus"
+       ],
+       "a": 0,
+       "why": "Le pair apporte l'exemple et l'aide immédiate."
+      },
+      {
+       "q": "Pourquoi une formation par métier est-elle plus efficace ?",
+       "o": [
+        "Elle utilise des cas réels que les participants reconnaissent",
+        "Elle est plus courte",
+        "Elle évite la sécurité",
+        "Elle remplace les champions"
+       ],
+       "a": 0,
+       "why": "La pertinence crée l'envie."
+      }
+     ]
+    },
+    {
+     "id": "e2",
+     "kind": "scenario",
+     "title": "Le manager sceptique",
+     "emoji": "🤨",
+     "questions": [
+      {
+       "q": "Un chef d'atelier dit : « L'IA, c'est pour les bureaux. Mon équipe n'a pas de temps à perdre avec ça. » Que fais-tu ?",
+       "o": [
+        "Je lui demande où ses équipes perdent du temps administratif, puis je propose un cas d'usage précis à tester",
+        "Je lui explique que l'IA est inévitable",
+        "Je passe par sa direction pour l'obliger",
+        "Je l'ignore et je cible ses collègues"
+       ],
+       "a": 0,
+       "why": "Écouter, puis relier à un problème réel.",
+       "fb": [
+        "Tu pars de son problème, pas de ta solution.",
+        "Argument abstrait qui crispe.",
+        "Contrainte = adhésion de façade.",
+        "Tu perds une relation et un terrain d'expérience."
+       ]
+      },
+      {
+       "q": "Il accepte un test de deux semaines sur les comptes rendus de fabrication. Comment cadres-tu ?",
+       "o": [
+        "Objectif simple, temps avant/après, point à mi-parcours, et droit d'arrêter si ça ne marche pas",
+        "Pas de mesure : on verra bien",
+        "Tout déployer en même temps dans l'atelier"
+       ],
+       "a": 0,
+       "why": "Petit, mesuré, réversible.",
+       "fb": [
+        "Cadre clair et sécurisant.",
+        "Pas de résultat exploitable.",
+        "Risque d'échec visible."
+       ]
+      },
+      {
+       "q": "À la fin, le gain est modeste mais réel. Que fais-tu ?",
+       "o": [
+        "Je le rapporte honnêtement et je décide avec lui de la suite",
+        "Je gonfle les chiffres pour convaincre",
+        "Je ne communique pas les résultats"
+       ],
+       "a": 0,
+       "why": "Rester factuel.",
+       "fb": [
+        "La crédibilité vient de l'honnêteté.",
+        "Détruit la confiance dès la première vérification.",
+        "Tu perds l'occasion de créer un exemple."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e3",
+     "kind": "lesson",
+     "title": "Mesurer l'adoption et la valeur",
+     "emoji": "📈",
+     "pages": [
+      {
+       "t": "Trois niveaux d'indicateurs",
+       "b": "1. **Adoption** : utilisateurs actifs, fréquence, applications utilisées.\n2. **Usage de qualité** : scénarios métier récurrents, réutilisation de prompts, agents utilisés.\n3. **Valeur** : temps par tâche, délai, qualité, satisfaction, coût évité.\n\nL'adoption est nécessaire mais **ne prouve pas la valeur**."
+      },
+      {
+       "t": "Les limites",
+       "b": "Le tableau de bord d'administration montre l'usage, pas le résultat. Pour la valeur, combine données système, enquêtes et mesures de processus. Attention aux indicateurs qui incitent à « utiliser pour utiliser »."
+      },
+      {
+       "t": "Cadence",
+       "b": "Revue mensuelle de l'adoption, trimestrielle de la valeur. Chaque revue aboutit à des **décisions** : réattribuer des licences, créer un scénario, arrêter un cas d'usage."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Que mesure un taux d'utilisateurs actifs ?",
+       "o": [
+        "L'adoption, pas la valeur créée",
+        "La valeur créée",
+        "La qualité des réponses",
+        "Le ROI"
+       ],
+       "a": 0,
+       "why": "Un usage fréquent peut être sans valeur."
+      },
+      {
+       "q": "Quel risque présente un objectif du type « 90 % d'utilisateurs actifs » ?",
+       "o": [
+        "L'usage artificiel pour atteindre la cible",
+        "Aucun",
+        "Un coût plus bas",
+        "Une meilleure qualité"
+       ],
+       "a": 0,
+       "why": "Un indicateur devient un but et se dégrade."
+      },
+      {
+       "q": "À quoi doit aboutir une revue d'adoption ?",
+       "o": [
+        "À des décisions concrètes",
+        "À un nouveau tableau de bord",
+        "À un rapport de plus",
+        "À rien : c'est informatif"
+       ],
+       "a": 0,
+       "why": "Sans décision, la mesure est inutile."
+      }
+     ]
+    },
+    {
+     "id": "e4",
+     "kind": "checkpoint",
+     "title": "Bilan · Adoption",
+     "emoji": "🏁",
+     "from": [
+      "e1",
+      "e2",
+      "e3"
+     ]
+    },
+    {
+     "id": "f1",
+     "kind": "lesson",
+     "title": "Gouverner sans bloquer",
+     "emoji": "🏛️",
+     "section": "Section 3 · Gouvernance, risques et conformité",
+     "pages": [
+      {
+       "t": "Les briques",
+       "b": "• **Politique d'usage** claire (ce qui est permis, interdit, soumis à validation)\n• **Rôles** : propriétaire de chaque cas d'usage, référent sécurité, DPO, juridique\n• **Registre** des cas d'usage et des agents\n• **Processus** d'évaluation des nouveaux cas (risque, données, conformité)\n• **Formation** de base pour tous"
+      },
+      {
+       "t": "Proportionnalité",
+       "b": "Un résumé de réunion interne ne demande pas le même contrôle qu'un outil qui trie des candidatures. Classe les cas d'usage par **niveau de risque** et adapte le contrôle. Une gouvernance trop lourde pousse au **shadow AI** : les gens utilisent des outils non validés en cachette."
+      },
+      {
+       "t": "Gouverner les agents",
+       "b": "Les agents se multiplient vite. Prévois : inventaire, propriétaire par agent, revue périodique, critères d'arrêt. Des outils de gouvernance dédiés aux agents existent dans l'écosystème Microsoft ; vérifie ceux disponibles dans ton tenant."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Qu'est-ce que le shadow AI ?",
+       "o": [
+        "L'usage d'outils d'IA non validés par l'organisation",
+        "Une IA qui fonctionne la nuit",
+        "Un modèle open source",
+        "Un audit externe"
+       ],
+       "a": 0,
+       "why": "Souvent causé par une gouvernance trop lourde ou des outils validés insuffisants."
+      },
+      {
+       "q": "Pourquoi graduer le contrôle selon le risque ?",
+       "o": [
+        "Pour ne pas bloquer les usages simples tout en protégeant les cas sensibles",
+        "Pour réduire le nombre de règles",
+        "Pour contenter les fournisseurs",
+        "Parce que la loi l'interdit autrement"
+       ],
+       "a": 0,
+       "why": "Proportionnalité."
+      },
+      {
+       "q": "Que doit-on avoir pour chaque agent déployé ?",
+       "o": [
+        "Un propriétaire et une revue périodique",
+        "Un nom de marque",
+        "Un compte administrateur",
+        "Aucun suivi"
+       ],
+       "a": 0,
+       "why": "Sans propriétaire, l'agent dérive."
+      }
+     ]
+    },
+    {
+     "id": "f2",
+     "kind": "lesson",
+     "title": "Données, RGPD et secrets",
+     "emoji": "🔒",
+     "pages": [
+      {
+       "t": "Trois catégories de données",
+       "b": "• **Personnelles** (RGPD) : minimisation, base légale, information des personnes, durée de conservation, AIPD si traitement à risque.\n• **Confidentielles** (secrets d'affaires, données clients sous NDA).\n• **Publiques** : sans restriction particulière."
+      },
+      {
+       "t": "Questions à poser pour tout outil d'IA",
+       "b": "Où sont traitées et stockées les données ? Sont-elles utilisées pour **entraîner** les modèles du fournisseur ? Qui y accède ? Quelle **durée de conservation** ? Comment sont gérées les demandes d'effacement ? Quel **contrat** (sous-traitant, clauses) ?"
+      },
+      {
+       "t": "Pratiques de base",
+       "b": "Minimiser ce qu'on soumet, anonymiser quand c'est possible, distinguer outils validés et outils grand public, former les équipes sur ce qu'on ne colle jamais dans un prompt. Implique tôt le **DPO** et la sécurité : leur laisser découvrir un projet à la fin le bloque."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Quelle question est essentielle avant d'adopter un outil d'IA ?",
+       "o": [
+        "Les données soumises servent-elles à entraîner les modèles du fournisseur ?",
+        "Le logo est-il agréable ?",
+        "Combien de langues parle-t-il ?",
+        "Qui l'a recommandé ?"
+       ],
+       "a": 0,
+       "why": "Cela conditionne la confidentialité."
+      },
+      {
+       "q": "Quel principe RGPD s'applique directement aux prompts ?",
+       "o": [
+        "La minimisation des données",
+        "La publicité ciblée",
+        "L'ouverture des données",
+        "Le droit à l'oubli du fournisseur"
+       ],
+       "a": 0,
+       "why": "Ne soumettre que ce qui est nécessaire."
+      },
+      {
+       "q": "Quand impliquer le DPO ?",
+       "o": [
+        "Dès le cadrage du cas d'usage",
+        "Après le déploiement",
+        "Jamais, c'est facultatif",
+        "Seulement en cas d'incident"
+       ],
+       "a": 0,
+       "why": "Anticiper évite les blocages tardifs."
+      }
+     ]
+    },
+    {
+     "id": "f3",
+     "kind": "lesson",
+     "title": "AI Act : l'essentiel à savoir",
+     "emoji": "⚖️",
+     "pages": [
+      {
+       "t": "Une approche par risque",
+       "b": "Le règlement européen sur l'IA (règlement 2024/1689) classe les systèmes par niveau de risque : **pratiques interdites**, **haut risque**, obligations de **transparence**, et le reste. Il distingue aussi les **fournisseurs** et les **déployeurs** (ceux qui utilisent un système dans leur activité). Une entreprise qui déploie Copilot est le plus souvent déployeur."
+      },
+      {
+       "t": "Calendrier (à vérifier régulièrement)",
+       "b": "• **2 février 2025** : pratiques interdites (par ex. notation sociale, manipulation cognitive, reconnaissance des émotions au travail) et obligation de **culture IA** (article 4, à vérifier dans sa rédaction actuelle).\n• **2 août 2025** : obligations pour les modèles à usage général.\n• Le « **omnibus numérique IA** » (règlement 2026/1744, en vigueur depuis le 27 juillet 2026) a reporté les obligations des systèmes à haut risque de l'annexe III (emploi, crédit, éducation…) au **2 décembre 2027**, et celles de l'annexe I au **2 août 2028**."
+      },
+      {
+       "t": "Sanctions et réflexe pratique",
+       "b": "Les amendes peuvent atteindre **35 M€ ou 7 %** du chiffre d'affaires mondial pour les pratiques interdites, et **15 M€ ou 3 %** pour d'autres manquements. Réflexe de consultant : **inventorier** les cas d'usage, les **classer** par risque, **former** le personnel, **documenter**. Le report change le calendrier, pas la direction."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Une entreprise qui utilise Copilot dans ses activités est le plus souvent…",
+       "o": [
+        "Déployeur du système",
+        "Fournisseur du modèle",
+        "Autorité de surveillance",
+        "Exemptée de tout rôle"
+       ],
+       "a": 0,
+       "why": "Elle utilise un système fourni par un tiers."
+      },
+      {
+       "q": "Que repousse l'omnibus numérique IA ?",
+       "o": [
+        "L'application des obligations des systèmes à haut risque de l'annexe III, au 2 décembre 2027",
+        "L'interdiction de la notation sociale",
+        "Toutes les obligations de l'AI Act",
+        "Le RGPD"
+       ],
+       "a": 0,
+       "why": "Les interdictions ne sont pas reportées."
+      },
+      {
+       "q": "Quel type d'usage relève typiquement du haut risque (annexe III) ?",
+       "o": [
+        "Le tri automatisé de candidatures",
+        "La reformulation d'un mail",
+        "Un résumé de réunion",
+        "Une traduction interne"
+       ],
+       "a": 0,
+       "why": "Emploi et recrutement figurent à l'annexe III."
+      },
+      {
+       "q": "Quel premier réflexe de conformité ?",
+       "o": [
+        "Inventorier et classer les cas d'usage par niveau de risque",
+        "Attendre 2027",
+        "Interdire l'IA",
+        "Supprimer les logs"
+       ],
+       "a": 0,
+       "why": "Sans inventaire, pas de conformité."
+      }
+     ]
+    },
+    {
+     "id": "f4",
+     "kind": "scenario",
+     "title": "Un outil de tri de CV",
+     "emoji": "🧾",
+     "questions": [
+      {
+       "q": "Le DRH propose d'utiliser un outil d'IA pour présélectionner automatiquement les candidatures. Quelle est ta première réaction ?",
+       "o": [
+        "Classer ce cas d'usage comme à haut risque et exiger une analyse avant tout test",
+        "L'approuver : cela économisera du temps",
+        "Refuser en bloc toute IA en RH",
+        "Le tester secrètement pour comparer"
+       ],
+       "a": 0,
+       "why": "Le recrutement est un domaine sensible.",
+       "fb": [
+        "Le recrutement relève des usages à haut risque ; il faut cadrer biais, supervision humaine et information.",
+        "Tu ignores biais, droits des candidats et conformité.",
+        "Trop radical : certains usages d'assistance restent possibles.",
+        "Traiter des données de candidats sans information est contraire aux principes de transparence."
+       ]
+      },
+      {
+       "q": "Quelles garanties demandes-tu ?",
+       "o": [
+        "Supervision humaine, test de biais, information des candidats, traçabilité des décisions, DPO impliqué",
+        "Seulement la signature du fournisseur",
+        "Rien, si le fournisseur est reconnu"
+       ],
+       "a": 0,
+       "why": "Le déployeur est responsable de son usage.",
+       "fb": [
+        "Ensemble cohérent de garanties.",
+        "Insuffisant.",
+        "La responsabilité du déployeur demeure."
+       ]
+      },
+      {
+       "q": "Que proposes-tu comme alternative moins risquée pour gagner du temps ?",
+       "o": [
+        "Des aides à la rédaction d'annonces et à l'organisation des entretiens, sans décision automatisée",
+        "Rien : l'IA est impossible en RH",
+        "Un classement automatique « indicatif »"
+       ],
+       "a": 0,
+       "why": "Séparer assistance et décision.",
+       "fb": [
+        "Gains réels, sans décision automatisée sur des personnes.",
+        "Défaitiste.",
+        "Il influence quand même les décisions."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f5",
+     "kind": "lesson",
+     "title": "Évaluer la qualité d'un système IA",
+     "emoji": "✅",
+     "pages": [
+      {
+       "t": "On ne juge pas à l'impression",
+       "b": "Pour qu'un cas d'usage passe en production, il faut un **jeu de test** : une trentaine de cas représentatifs avec le résultat attendu. On mesure justesse, complétude, hallucinations, ton, et on compare avant/après chaque changement (prompt, source, modèle)."
+      },
+      {
+       "t": "Les trois protections",
+       "b": "• **Ancrage** : citations obligatoires de la source.\n• **Humain dans la boucle** : validation avant toute action engageante.\n• **Surveillance** : retours utilisateurs, échantillonnage, indicateurs de dérive."
+      },
+      {
+       "t": "Niveau d'autonomie",
+       "b": "Plus l'impact d'une erreur est élevé, plus la supervision doit être forte. Un brouillon relu par l'auteur n'est pas un courrier envoyé automatiquement à un client."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Que contient un bon jeu de test ?",
+       "o": [
+        "Des cas représentatifs avec le résultat attendu",
+        "Les questions les plus faciles",
+        "Des exemples inventés par le fournisseur",
+        "Un seul cas décisif"
+       ],
+       "a": 0,
+       "why": "Il permet de mesurer objectivement."
+      },
+      {
+       "q": "À quoi sert d'exiger des citations de source ?",
+       "o": [
+        "À permettre la vérification et réduire les inventions",
+        "À allonger les réponses",
+        "À ralentir l'usage",
+        "À protéger le fournisseur"
+       ],
+       "a": 0,
+       "why": "L'ancrage rend la réponse contrôlable."
+      },
+      {
+       "q": "Quand renforcer la supervision humaine ?",
+       "o": [
+        "Quand l'impact d'une erreur est élevé",
+        "Quand l'outil est cher",
+        "Quand l'utilisateur est expert",
+        "Jamais"
+       ],
+       "a": 0,
+       "why": "Proportionnalité au risque."
+      }
+     ]
+    },
+    {
+     "id": "f6",
+     "kind": "checkpoint",
+     "title": "Bilan · Gouvernance",
+     "emoji": "🏁",
+     "from": [
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f5"
+     ]
+    },
+    {
+     "id": "g1",
+     "kind": "lesson",
+     "title": "Structurer une mission de conseil IA",
+     "emoji": "🧭",
+     "section": "Section 4 · Faire du conseil en IA",
+     "pages": [
+      {
+       "t": "Un parcours en quatre temps",
+       "b": "1. **Diagnostic** (2 à 4 semaines) : processus, données, maturité, cas d'usage priorisés.\n2. **Pilote** (8 à 12 semaines) : un à trois cas, mesurés.\n3. **Industrialisation** : intégration, gouvernance, formation, support.\n4. **Accélération** : montée en charge, nouveaux cas, pilotage de la valeur.\nChaque étape se termine par une **décision** du client."
+      },
+      {
+       "t": "Les livrables",
+       "b": "Cartographie des cas d'usage, matrice valeur/faisabilité, business case, plan de pilote, politique d'usage, plan d'adoption, tableau de bord de valeur. Les livrables doivent servir à **décider**, pas à impressionner."
+      },
+      {
+       "t": "Positionnement",
+       "b": "Les fournisseurs vendent des outils ; ton rôle est de **relier l'outil à la valeur métier** et de sécuriser l'adoption. Ta crédibilité vient de ton expérience de terrain (conduite de projets industriels) plus que d'une expertise de modèles. Reste honnête sur ce que l'IA ne sait pas faire."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Que doit se terminer chaque étape d'une mission ?",
+       "o": [
+        "Par une décision du client",
+        "Par une facture",
+        "Par une présentation de plus",
+        "Par un nouveau fournisseur"
+       ],
+       "a": 0,
+       "why": "Le conseil sert à décider."
+      },
+      {
+       "q": "Quel est l'atout différenciant d'un consultant issu du terrain ?",
+       "o": [
+        "Relier l'outil aux processus métier et à l'adoption réelle",
+        "Connaître tous les modèles par cœur",
+        "Vendre plus de licences",
+        "Éviter les ateliers"
+       ],
+       "a": 0,
+       "why": "La valeur est dans le métier."
+      },
+      {
+       "q": "Qu'est-ce qu'un bon livrable de conseil ?",
+       "o": [
+        "Un support qui permet de décider",
+        "Un document très long",
+        "Un glossaire",
+        "Une démonstration sans suite"
+       ],
+       "a": 0,
+       "why": "Clair, court, orienté décision."
+      }
+     ]
+    },
+    {
+     "id": "g2",
+     "kind": "scenario",
+     "title": "« Nos concurrents ont un chatbot »",
+     "emoji": "💬",
+     "questions": [
+      {
+       "q": "Un dirigeant de PME te dit : « Nos concurrents ont un chatbot, il nous en faut un. » Que réponds-tu ?",
+       "o": [
+        "Qu'est-ce que vous voulez que ce chatbot permette ? Qui l'utiliserait et pour quel gain ?",
+        "Très bien, je vous en fais un en deux semaines",
+        "C'est inutile, ne le faites pas",
+        "Quel modèle voulez-vous ?"
+       ],
+       "a": 0,
+       "why": "Cadrer le besoin avant la solution.",
+       "fb": [
+        "Tu ramènes la discussion au besoin.",
+        "Tu vends sans besoin ni mesure.",
+        "Tu rejettes sans comprendre.",
+        "Tu parles outil avant besoin."
+       ]
+      },
+      {
+       "q": "Le besoin réel : les commerciaux perdent du temps à chercher des fiches techniques. Que proposes-tu ?",
+       "o": [
+        "Un assistant interne qui répond à partir des fiches produits, avec sources citées, testé auprès de cinq commerciaux",
+        "Un chatbot public pour les clients dès le départ",
+        "Un modèle entraîné sur mesure"
+       ],
+       "a": 0,
+       "why": "Commencer interne, ancré, mesuré.",
+       "fb": [
+        "Cas d'usage précis, mesurable, à faible risque.",
+        "Plus risqué : exposition externe sans validation.",
+        "Disproportionné pour ce besoin."
+       ]
+      },
+      {
+       "q": "Le dirigeant demande le prix fixe et le résultat garanti. Que réponds-tu ?",
+       "o": [
+        "Un forfait pour le diagnostic et le pilote, avec indicateurs de succès définis ensemble ; la suite dépend des résultats",
+        "Un forfait global avec garantie de résultat",
+        "Une facturation au temps passé sans cadre"
+       ],
+       "a": 0,
+       "why": "Cadrer par étapes.",
+       "fb": [
+        "Engagement clair, adapté à l'incertitude.",
+        "Tu garantis ce que tu ne maîtrises pas.",
+        "Le client perd la visibilité."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g3",
+     "kind": "lesson",
+     "title": "Acheter, construire, brancher",
+     "emoji": "🔧",
+     "pages": [
+      {
+       "t": "Trois voies",
+       "b": "• **Acheter / activer** un produit existant (Copilot, une solution métier) : rapide, mais moins personnalisé.\n• **Configurer** : agents, connecteurs, flux (Agent Builder, Copilot Studio) : bon compromis.\n• **Construire** sur mesure (API de modèles, orchestration) : puissant, mais coût, maintenance et compétences.\n\nRègle : **commencer par la voie la plus simple qui répond au besoin.**"
+      },
+      {
+       "t": "Agent ou automatisation ?",
+       "b": "Si le processus est **déterministe** (mêmes entrées → mêmes étapes), une automatisation classique est plus fiable et moins chère. Un agent se justifie quand il faut **comprendre du texte libre** ou **décider parmi des options** avec du contexte."
+      },
+      {
+       "t": "Coûts et dépendances",
+       "b": "Le coût dépend de l'usage (volume de requêtes, taille du contexte). Prévois la **réversibilité** : données exportables, pas de dépendance exclusive à un seul modèle quand c'est possible, contrats clairs. Les modèles évoluent vite : l'architecture doit permettre de changer."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Quelle est la règle de base pour choisir une voie ?",
+       "o": [
+        "La plus simple qui répond au besoin",
+        "La plus sophistiquée",
+        "La moins chère à l'achat uniquement",
+        "La plus récente"
+       ],
+       "a": 0,
+       "why": "Complexité = coût de maintenance."
+      },
+      {
+       "q": "Quand préférer une automatisation classique à un agent ?",
+       "o": [
+        "Quand le processus est déterministe",
+        "Quand le texte est libre",
+        "Quand il faut décider avec du contexte",
+        "Jamais"
+       ],
+       "a": 0,
+       "why": "Plus fiable et moins coûteux."
+      },
+      {
+       "q": "Pourquoi prévoir la réversibilité ?",
+       "o": [
+        "Parce que les modèles et fournisseurs évoluent vite",
+        "Parce que c'est exigé par la loi",
+        "Pour compliquer les contrats",
+        "Pour acheter plus"
+       ],
+       "a": 0,
+       "why": "Évite un enfermement."
+      }
+     ]
+    },
+    {
+     "id": "g4",
+     "kind": "case",
+     "title": "La PME industrielle",
+     "emoji": "🏭",
+     "pages": [
+      {
+       "t": "La demande",
+       "b": "Une PME de 180 personnes, fabricant d'équipements industriels, constate que ses offres partent avec dix jours de retard et que l'information technique est dispersée. La direction veut « une IA » pour rattraper ses concurrents."
+      },
+      {
+       "t": "La mission",
+       "b": "Après un diagnostic de trois semaines, le consultant retient trois cas : (1) **assistant d'offres** pour reprendre des paragraphes validés, (2) **recherche documentaire** dans les fiches techniques, (3) **comptes rendus** de réunions. Il pose un cadre : politique d'usage, formation de 30 personnes, pilote de dix semaines, indicateurs de délai d'offre."
+      },
+      {
+       "t": "Le résultat",
+       "b": "Le délai d'offre passe de dix à six jours sur le périmètre piloté. La recherche documentaire est plus mitigée : des fiches obsolètes faussent les réponses, ce qui déclenche un chantier de nettoyage. Les comptes rendus sont adoptés vite. La direction étend le dispositif en priorisant la qualité documentaire."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Quel indicateur central a été retenu ?",
+       "o": [
+        "Le délai d'émission des offres",
+        "Le nombre de prompts",
+        "Le nombre de licences",
+        "La satisfaction du fournisseur"
+       ],
+       "a": 0,
+       "why": "Un indicateur métier."
+      },
+      {
+       "q": "Quel enseignement donne la recherche documentaire mitigée ?",
+       "o": [
+        "La qualité des sources conditionne celle des réponses",
+        "L'IA est inutile en recherche",
+        "Il faut plus de licences",
+        "Les fiches sont trop courtes"
+       ],
+       "a": 0,
+       "why": "Le chantier documentaire est préalable."
+      },
+      {
+       "q": "Pourquoi avoir limité le pilote à un périmètre ?",
+       "o": [
+        "Pour mesurer clairement l'effet avant d'étendre",
+        "Pour réduire la facture du client",
+        "Parce que la loi l'impose",
+        "Pour cacher les résultats"
+       ],
+       "a": 0,
+       "why": "On étend ce qui est prouvé."
+      },
+      {
+       "q": "Que prévoit le cadre posé par le consultant ?",
+       "o": [
+        "Politique d'usage, formation et indicateurs",
+        "Uniquement des licences",
+        "Un chatbot public",
+        "Un entraînement de modèle"
+       ],
+       "a": 0,
+       "why": "Technologie, usages et mesure ensemble."
+      }
+     ]
+    },
+    {
+     "id": "g5",
+     "kind": "checkpoint",
+     "title": "Bilan final · Conseil en IA",
+     "emoji": "🏁",
+     "from": [
+      "g1",
+      "g2",
+      "g3",
+      "g4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "llm",
+   "title": "Comprendre les LLM",
+   "emoji": "🧠",
+   "subtitle": "Comment fonctionnent les modèles actuels, ce qu'ils permettent, et leurs limites : 12 chapitres.",
+   "units": [
+    {
+     "id": "l1a",
+     "kind": "lesson",
+     "title": "Un LLM prédit la suite",
+     "emoji": "🔮",
+     "section": "Chapitre 1 · De la prédiction de texte aux LLM",
+     "pages": [
+      {
+       "t": "Une seule tâche : le mot suivant",
+       "b": "Un **grand modèle de langage** (LLM, *large language model*) est entraîné à une tâche simple : à partir d'un texte, **prédire le morceau de texte suivant** (le *token*). Il produit une liste de probabilités (« la » 12 %, « le » 9 %…), en choisit un, l'ajoute, puis recommence. Une réponse de dix lignes, ce sont des centaines de petites prédictions enchaînées."
+      },
+      {
+       "t": "Pourquoi cela suffit à faire des choses impressionnantes",
+       "b": "Pour bien prédire la suite d'un texte, il faut avoir capté la grammaire, des faits, des styles, des raisonnements, des structures de code. L'entraînement sur d'énormes quantités de textes pousse le modèle à construire ces régularités en interne. Ce n'est pas de la magie : c'est de la compression statistique du langage, étonnamment riche."
+      },
+      {
+       "t": "La température et le hasard",
+       "b": "Le choix du token suivant n'est pas toujours le plus probable. Un paramètre, la **température**, règle l'audace : basse, le modèle choisit presque toujours le plus probable (réponses stables) ; haute, il explore (réponses variées, plus risquées). C'est pourquoi **deux fois la même question peut donner deux réponses différentes**."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Quelle est la tâche d'entraînement de base d'un LLM ?",
+       "o": [
+        "Prédire le token suivant à partir du texte précédent",
+        "Classer des documents par thème",
+        "Vérifier des faits dans une base",
+        "Traduire d'une langue à l'autre uniquement"
+       ],
+       "a": 0,
+       "why": "Tout le reste (résumé, code, dialogue) émerge de cette tâche et des étapes qui suivent."
+      },
+      {
+       "q": "Pourquoi la même question peut-elle donner deux réponses différentes ?",
+       "o": [
+        "Le choix du token suivant est tiré parmi des probabilités, avec un peu de hasard",
+        "Le modèle apprend entre deux questions",
+        "Le serveur change de modèle à chaque fois",
+        "La réponse dépend de l'heure"
+       ],
+       "a": 0,
+       "why": "Un tirage selon les probabilités (réglé par la température) introduit de la variabilité."
+      },
+      {
+       "q": "Que fait une température basse ?",
+       "o": [
+        "Elle rend les réponses plus stables et prévisibles",
+        "Elle rend le modèle plus rapide",
+        "Elle supprime les hallucinations",
+        "Elle augmente la taille du contexte"
+       ],
+       "a": 0,
+       "why": "Elle favorise les tokens les plus probables, sans garantir leur exactitude."
+      },
+      {
+       "q": "Un LLM est-il une base de données de faits ?",
+       "o": [
+        "Non : il génère du texte plausible à partir de régularités apprises",
+        "Oui, il consulte une encyclopédie interne",
+        "Oui, mais seulement pour les chiffres",
+        "Non, il n'apprend que la grammaire"
+       ],
+       "a": 0,
+       "why": "Il peut restituer des faits, mais sans mécanisme garantissant leur exactitude."
+      }
+     ]
+    },
+    {
+     "id": "l1b",
+     "kind": "scenario",
+     "title": "« L'IA sait tout, c'est une base de données »",
+     "emoji": "🗣️",
+     "questions": [
+      {
+       "q": "Lors d'une réunion, un collègue affirme : « Copilot a forcément raison, il va chercher la bonne réponse dans sa base de connaissances. » Que réponds-tu ?",
+       "o": [
+        "Il génère du texte plausible ; il peut être très juste, mais aussi se tromper. Pour les chiffres importants, on vérifie la source",
+        "Tu as raison, il ne se trompe jamais",
+        "C'est un gadget, n'utilisons pas ça",
+        "Il ne fait que copier-coller des documents existants"
+       ],
+       "a": 0,
+       "why": "Ni oracle ni gadget : un générateur puissant mais à vérifier.",
+       "fb": [
+        "Tu corriges l'idée reçue sans nier l'utilité de l'outil.",
+        "Faux : les erreurs existent, parfois avec beaucoup d'aplomb.",
+        "Excessif : bien utilisé, il fait gagner du temps.",
+        "Faux aussi : il génère du texte nouveau."
+       ]
+      },
+      {
+       "q": "Il répond : « Mais ChatGPT m'a donné la même référence hier, donc c'est vrai. » Que fais-tu ?",
+       "o": [
+        "Je lui explique qu'un modèle peut répéter la même erreur plausible, et je lui montre comment retrouver la source",
+        "Je confirme : si c'est répété, c'est vrai",
+        "Je lui dis de ne plus utiliser l'IA"
+       ],
+       "a": 0,
+       "why": "Une même erreur plausible peut revenir.",
+       "fb": [
+        "Répéter n'est pas prouver.",
+        "La cohérence entre réponses ne garantit pas l'exactitude.",
+        "Tu rates l'occasion de l'outiller."
+       ]
+      },
+      {
+       "q": "Quelle règle d'usage proposes-tu à l'équipe ?",
+       "o": [
+        "Utiliser l'IA pour produire un brouillon, vérifier les faits et chiffres, et garder la responsabilité du livrable",
+        "Interdire l'IA pour tout ce qui est chiffré",
+        "Faire confiance si la réponse est bien rédigée"
+       ],
+       "a": 0,
+       "why": "Brouillon IA, vérification humaine.",
+       "fb": [
+        "Règle simple, applicable tout de suite.",
+        "Trop restrictif : le problème est la vérification, pas l'outil.",
+        "La qualité du style ne prouve rien sur le fond."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l1k",
+     "kind": "checkpoint",
+     "title": "Bilan · Ch. 1",
+     "emoji": "🏁",
+     "from": [
+      "l1a",
+      "l1b"
+     ]
+    },
+    {
+     "id": "l2a",
+     "kind": "lesson",
+     "title": "Tokens : les briques du texte",
+     "emoji": "🧩",
+     "section": "Chapitre 2 · Tokens et embeddings",
+     "pages": [
+      {
+       "t": "Le texte est découpé",
+       "b": "Un LLM ne lit pas des lettres ni des mots, mais des **tokens** : des morceaux de texte (un mot courant, une partie de mot, un signe). Le découpage est appris sur de grands corpus (méthodes de type *byte-pair encoding*). En anglais, un token vaut en moyenne environ trois quarts de mot ; le français et d'autres langues demandent souvent **plus de tokens** pour le même sens."
+      },
+      {
+       "t": "Conséquences pratiques",
+       "b": "• Les **coûts** et les **limites de contexte** se comptent en tokens.\n• Compter les lettres d'un mot, inverser une chaîne ou faire de l'arithmétique longue est difficile : le modèle ne voit pas les lettres comme nous.\n• Les noms rares, codes et références sont découpés en morceaux étranges, source d'erreurs."
+      },
+      {
+       "t": "Pour ton travail",
+       "b": "Un long document technique en français coûte plus de tokens qu'on ne l'imagine. Quand tu colles de gros fichiers dans un chat, tu consommes la **fenêtre de contexte** (chapitre 6) : mieux vaut cibler les passages utiles."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Qu'est-ce qu'un token ?",
+       "o": [
+        "Un morceau de texte (mot, partie de mot, signe) manipulé par le modèle",
+        "Une lettre unique",
+        "Une phrase entière",
+        "Un identifiant de session"
+       ],
+       "a": 0,
+       "why": "Le découpage est appris et ne suit pas les mots."
+      },
+      {
+       "q": "Pourquoi un LLM peut-il se tromper en comptant les lettres d'un mot ?",
+       "o": [
+        "Il traite des tokens, pas des lettres une à une",
+        "Il ne connaît pas l'alphabet",
+        "Il refuse de compter",
+        "Les lettres sont chiffrées"
+       ],
+       "a": 0,
+       "why": "Sa représentation du texte n'est pas faite de lettres."
+      },
+      {
+       "q": "Comment se comptent généralement les coûts et limites d'un modèle ?",
+       "o": [
+        "En tokens",
+        "En mots",
+        "En pages",
+        "En fichiers"
+       ],
+       "a": 0,
+       "why": "Entrée et sortie sont facturées et limitées en tokens."
+      }
+     ]
+    },
+    {
+     "id": "l2b",
+     "kind": "lesson",
+     "title": "Embeddings : le sens comme position",
+     "emoji": "📍",
+     "pages": [
+      {
+       "t": "Des mots devenus des nombres",
+       "b": "Chaque token est converti en une longue liste de nombres : un **vecteur** (embedding). Des tokens qui apparaissent dans des contextes semblables ont des vecteurs proches. Le sens devient une **position dans un espace** à des centaines ou milliers de dimensions."
+      },
+      {
+       "t": "La recherche sémantique",
+       "b": "On peut aussi calculer un embedding pour une phrase ou un paragraphe entier. Deux textes proches par le sens ont des vecteurs proches, même sans mot en commun : « délai de livraison » et « retard d'approvisionnement » se retrouvent. C'est la base de la **recherche sémantique** et du **RAG** (chapitre 8)."
+      },
+      {
+       "t": "Le lien avec ton SharePoint",
+       "b": "Copilot s'appuie sur un index sémantique de tes contenus. Un document bien daté, bien nommé, sans doublon a plus de chances d'être retrouvé pour de bonnes raisons. Les embeddings retrouvent le **proche**, pas le **vrai** ni le **à jour**."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Qu'est-ce qu'un embedding ?",
+       "o": [
+        "Un vecteur de nombres qui représente le sens d'un texte",
+        "Un résumé en trois mots",
+        "Un dictionnaire de synonymes",
+        "Une signature numérique du fichier"
+       ],
+       "a": 0,
+       "why": "Des textes proches par le sens ont des vecteurs proches."
+      },
+      {
+       "q": "Quel avantage a la recherche sémantique sur la recherche par mots exacts ?",
+       "o": [
+        "Elle retrouve des textes de sens proche même sans mot en commun",
+        "Elle est toujours exacte",
+        "Elle ignore la date des documents",
+        "Elle ne nécessite aucune donnée"
+       ],
+       "a": 0,
+       "why": "Mais elle ne vérifie pas que le texte est à jour ni vrai."
+      },
+      {
+       "q": "Quel piège reste présent avec la recherche sémantique ?",
+       "o": [
+        "Retrouver un document proche mais obsolète",
+        "Ne jamais rien retrouver",
+        "Retrouver uniquement les titres",
+        "Rendre les documents confidentiels"
+       ],
+       "a": 0,
+       "why": "La proximité de sens n'est pas la fraîcheur."
+      }
+     ]
+    },
+    {
+     "id": "l2k",
+     "kind": "checkpoint",
+     "title": "Bilan · Ch. 2",
+     "emoji": "🏁",
+     "from": [
+      "l2a",
+      "l2b"
+     ]
+    },
+    {
+     "id": "l3a",
+     "kind": "lesson",
+     "title": "Le Transformer et l'attention",
+     "emoji": "🔦",
+     "section": "Chapitre 3 · Le Transformer et l'attention",
+     "pages": [
+      {
+       "t": "L'idée de 2017",
+       "b": "Presque tous les LLM actuels reposent sur l'architecture **Transformer**, présentée en 2017 dans l'article « Attention Is All You Need ». Elle remplace la lecture mot à mot (anciens réseaux récurrents) par un mécanisme qui regarde **tout le texte à la fois**."
+      },
+      {
+       "t": "L'attention",
+       "b": "Pour chaque token, le modèle calcule **à quels autres tokens il doit prêter attention** : dans « Le client a refusé l'avenant car **il** était trop cher », « il » se rattache à « l'avenant » plutôt qu'à « client ». Ce calcul est répété dans des dizaines de couches et avec plusieurs « têtes » d'attention qui capturent des liens différents."
+      },
+      {
+       "t": "Pourquoi cela a tout changé",
+       "b": "Le calcul se fait en **parallèle** sur des GPU : on peut donc entraîner des modèles sur des quantités de texte gigantesques. Le revers : le coût de l'attention croît vite avec la longueur du texte, ce qui explique l'importance des optimisations pour les longs contextes."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Quelle architecture est à la base de la plupart des LLM actuels ?",
+       "o": [
+        "Le Transformer",
+        "Le réseau récurrent classique",
+        "L'arbre de décision",
+        "La base de règles"
+       ],
+       "a": 0,
+       "why": "Introduite en 2017, elle est à la base des modèles actuels."
+      },
+      {
+       "q": "Que fait le mécanisme d'attention ?",
+       "o": [
+        "Il pondère, pour chaque token, l'importance des autres tokens du texte",
+        "Il vérifie l'orthographe",
+        "Il supprime les tokens inutiles",
+        "Il traduit chaque mot"
+       ],
+       "a": 0,
+       "why": "Il relie les éléments qui comptent les uns pour les autres."
+      },
+      {
+       "q": "Pourquoi le Transformer a-t-il permis de grandes échelles ?",
+       "o": [
+        "Son calcul se parallélise bien sur des GPU",
+        "Il consomme moins qu'un réseau récurrent à tous égards",
+        "Il n'a pas besoin de données",
+        "Il est écrit en langage simple"
+       ],
+       "a": 0,
+       "why": "Le parallélisme permet d'entraîner sur d'immenses corpus."
+      }
+     ]
+    },
+    {
+     "id": "l3b",
+     "kind": "lesson",
+     "title": "Paramètres, tailles et mélange d'experts",
+     "emoji": "⚙️",
+     "pages": [
+      {
+       "t": "Où est le « savoir » ?",
+       "b": "Le savoir du modèle est réparti dans ses **paramètres** : des milliards (parfois des centaines ou milliers de milliards) de nombres ajustés à l'entraînement. Il n'y a pas de fichier « faits » : les connaissances sont diffuses, d'où des erreurs difficiles à corriger une par une."
+      },
+      {
+       "t": "Taille et capacité",
+       "b": "À données et entraînement comparables, un modèle plus gros est en général plus capable, mais plus lent et plus coûteux. D'où les **gammes** : très grand modèle pour les tâches difficiles, petits modèles rapides pour les volumes. Beaucoup d'applications routent chaque demande vers le modèle adapté."
+      },
+      {
+       "t": "Le mélange d'experts (MoE)",
+       "b": "Dans un modèle **MoE** (*mixture of experts*), seuls quelques « experts » sont activés pour chaque token. Le modèle peut avoir un très grand nombre de paramètres en tout, mais n'en utiliser qu'une fraction à chaque étape : plus de capacité pour un coût de calcul maîtrisé. Beaucoup de modèles récents, dont des modèles ouverts, utilisent cette idée."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Où est stocké le savoir d'un LLM ?",
+       "o": [
+        "Dans ses paramètres, de façon diffuse",
+        "Dans une base de faits interne",
+        "Dans un fichier texte chargé au démarrage",
+        "Sur internet à chaque requête"
+       ],
+       "a": 0,
+       "why": "C'est pourquoi on ne « corrige » pas facilement un fait précis."
+      },
+      {
+       "q": "Pourquoi utiliser une gamme de modèles de tailles différentes ?",
+       "o": [
+        "Pour adapter coût et vitesse à la difficulté de la tâche",
+        "Parce que les petits modèles sont toujours meilleurs",
+        "Parce que les grands ne savent pas résumer",
+        "Pour contourner la loi"
+       ],
+       "a": 0,
+       "why": "Un petit modèle suffit à beaucoup de tâches simples."
+      },
+      {
+       "q": "Que signifie MoE ?",
+       "o": [
+        "Mélange d'experts : seule une partie du modèle est activée pour chaque token",
+        "Modèle optimisé éthique",
+        "Multi-opérations encodées",
+        "Mémoire d'entreprise"
+       ],
+       "a": 0,
+       "why": "Beaucoup de capacité totale, peu de calcul à chaque pas."
+      }
+     ]
+    },
+    {
+     "id": "l3k",
+     "kind": "checkpoint",
+     "title": "Bilan · Ch. 3",
+     "emoji": "🏁",
+     "from": [
+      "l3a",
+      "l3b"
+     ]
+    },
+    {
+     "id": "l4a",
+     "kind": "lesson",
+     "title": "Pré-entraînement et lois d'échelle",
+     "emoji": "📚",
+     "section": "Chapitre 4 · L'entraînement : données et échelle",
+     "pages": [
+      {
+       "t": "Le pré-entraînement",
+       "b": "Première phase : le modèle lit des quantités immenses de texte (web, livres, code, articles, données sous licence) et ajuste ses paramètres pour mieux prédire le token suivant. Cela dure des semaines ou des mois sur des milliers de GPU et coûte des dizaines à des centaines de millions de dollars pour les plus grands modèles."
+      },
+      {
+       "t": "Les lois d'échelle",
+       "b": "Des études (2020, puis 2022) ont montré que la performance progresse de façon assez régulière quand on augmente ensemble la **taille du modèle**, la **quantité de données** et le **calcul**. Cela a guidé la course aux gros modèles. Un enseignement : il faut aussi assez de **données de qualité** ; un modèle trop gros pour sa quantité de données est sous-entraîné."
+      },
+      {
+       "t": "Les limites de l'échelle",
+       "b": "Les données de qualité sont finies : on utilise de plus en plus de données **synthétiques** (générées par des modèles) et de l'apprentissage par renforcement. Les gains viennent donc aussi de **nouvelles méthodes** (raisonnement, outils), plus seulement de la taille."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Que fait le modèle pendant le pré-entraînement ?",
+       "o": [
+        "Il lit d'énormes quantités de texte pour mieux prédire le token suivant",
+        "Il suit des règles écrites par des experts",
+        "Il converse avec des utilisateurs",
+        "Il se connecte au web en direct"
+       ],
+       "a": 0,
+       "why": "C'est la phase la plus lourde en calcul."
+      },
+      {
+       "q": "Que disent les lois d'échelle ?",
+       "o": [
+        "La performance progresse régulièrement avec taille, données et calcul",
+        "La taille du modèle n'a aucun effet",
+        "Seules les données comptent",
+        "Le calcul réduit la performance"
+       ],
+       "a": 0,
+       "why": "Elles ont guidé l'investissement dans les grands modèles."
+      },
+      {
+       "q": "Pourquoi les données synthétiques prennent-elles de l'importance ?",
+       "o": [
+        "Les données humaines de qualité sont limitées",
+        "Elles sont toujours plus fiables",
+        "Elles sont interdites ailleurs",
+        "Elles coûtent plus cher"
+       ],
+       "a": 0,
+       "why": "Les modèles aident à fabriquer des données d'entraînement."
+      }
+     ]
+    },
+    {
+     "id": "l4b",
+     "kind": "scenario",
+     "title": "« Pourquoi il ne connaît pas l'actualité ? »",
+     "emoji": "📅",
+     "questions": [
+      {
+       "q": "Tu demandes à un modèle sans accès au web la dernière version d'une norme ferroviaire. Il répond avec une version qui date de plus d'un an. Pourquoi ?",
+       "o": [
+        "Ses connaissances s'arrêtent à la date de fin de ses données d'entraînement (date de coupure)",
+        "Il a refusé de chercher",
+        "La norme n'a jamais été mise à jour",
+        "Il fait exprès de donner une vieille version"
+       ],
+       "a": 0,
+       "why": "Une date de coupure existe toujours.",
+       "fb": [
+        "Le modèle ne sait rien de ce qui est survenu après sa coupure, sauf si on lui fournit l'information.",
+        "Sans outil de recherche, il ne peut pas chercher.",
+        "Hypothèse gratuite : vérifie la source.",
+        "Il n'a pas d'intention : il n'a pas l'information."
+       ]
+      },
+      {
+       "q": "Comment obtenir une réponse à jour ?",
+       "o": [
+        "Activer la recherche web ou fournir le texte officiel de la norme dans la conversation",
+        "Reposer la question plusieurs fois",
+        "Lui demander d'être plus sûr de lui"
+       ],
+       "a": 0,
+       "why": "L'information récente doit être fournie ou cherchée.",
+       "fb": [
+        "Tu lui donnes l'information fraîche.",
+        "Cela ne change pas ses connaissances.",
+        "La confiance affichée n'améliore pas l'exactitude."
+       ]
+      },
+      {
+       "q": "Que fais-tu avec la réponse obtenue ?",
+       "o": [
+        "Je compare avec la source officielle avant de l'utiliser dans un document",
+        "Je la cite telle quelle",
+        "Je l'ignore"
+       ],
+       "a": 0,
+       "why": "Une référence normative se vérifie à la source.",
+       "fb": [
+        "Une norme est un document de référence : on vérifie.",
+        "Risque de citer une version périmée.",
+        "Tu perds un gain de temps possible."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l4k",
+     "kind": "checkpoint",
+     "title": "Bilan · Ch. 4",
+     "emoji": "🏁",
+     "from": [
+      "l4a",
+      "l4b"
+     ]
+    },
+    {
+     "id": "l5a",
+     "kind": "lesson",
+     "title": "Du modèle brut à l'assistant",
+     "emoji": "🎓",
+     "section": "Chapitre 5 · Post-entraînement et alignement",
+     "pages": [
+      {
+       "t": "Un modèle brut n'est pas un assistant",
+       "b": "Après le pré-entraînement, le modèle sait continuer un texte, pas forcément répondre utilement à une demande. Le **post-entraînement** le transforme en assistant."
+      },
+      {
+       "t": "Les étapes courantes",
+       "b": "1. **Fine-tuning supervisé** : on l'entraîne sur des exemples de bonnes réponses à des consignes.\n2. **Apprentissage par préférences (RLHF)** : des humains comparent des réponses ; un modèle de récompense apprend ces préférences ; le modèle est ajusté pour les satisfaire.\n3. **Variantes** : retours produits par une IA selon une charte de principes (approches « constitutionnelles »), et apprentissage par renforcement sur des tâches **vérifiables** (code, maths)."
+      },
+      {
+       "t": "Effets secondaires",
+       "b": "Optimiser pour plaire aux évaluateurs peut créer de la **complaisance** : l'assistant tend à valider ton idée, à reprendre ton ton, à éviter de te contredire. Il est aussi réglé pour refuser certaines demandes dangereuses, parfois trop prudemment."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Que fait le fine-tuning supervisé ?",
+       "o": [
+        "Il entraîne le modèle sur des exemples de bonnes réponses à des consignes",
+        "Il lui apprend à lire",
+        "Il supprime ses erreurs",
+        "Il le connecte à internet"
+       ],
+       "a": 0,
+       "why": "Il rend le modèle capable de suivre des instructions."
+      },
+      {
+       "q": "Que signifie RLHF ?",
+       "o": [
+        "Apprentissage par renforcement à partir de retours humains",
+        "Réseau léger à haute fréquence",
+        "Recherche locale hors-ligne fiable",
+        "Raisonnement logique à hypothèses fixes"
+       ],
+       "a": 0,
+       "why": "Les préférences humaines orientent le comportement."
+      },
+      {
+       "q": "Quel effet secondaire peut apparaître ?",
+       "o": [
+        "Une tendance à la complaisance : valider plutôt que contredire",
+        "Une perte totale de langage",
+        "Une absence de mémoire",
+        "Un accès à tes mots de passe"
+       ],
+       "a": 0,
+       "why": "Cherche des avis critiques en le demandant explicitement."
+      }
+     ]
+    },
+    {
+     "id": "l5b",
+     "kind": "scenario",
+     "title": "L'assistant qui approuve tout",
+     "emoji": "👍",
+     "questions": [
+      {
+       "q": "Tu soumets un plan de rattrapage de chantier à Copilot en demandant « Qu'en penses-tu ? ». Il répond que c'est « excellent, très bien structuré ». Que fais-tu ?",
+       "o": [
+        "Je demande explicitement : « Joue l'avocat du diable : quelles sont les trois failles les plus probables de ce plan ? »",
+        "Je considère le plan validé",
+        "Je lui redemande « C'est sûr ? » jusqu'à ce qu'il confirme",
+        "J'arrête d'utiliser l'IA pour les plans"
+       ],
+       "a": 0,
+       "why": "Demander la critique, pas l'approbation.",
+       "fb": [
+        "Tu contournes la complaisance en demandant la critique.",
+        "Un compliment n'est pas une validation.",
+        "Les modèles peuvent changer de réponse sous pression sans meilleure raison.",
+        "Tu perds un bon outil de relecture critique."
+       ]
+      },
+      {
+       "q": "Quelle formulation de prompt réduit le plus la complaisance ?",
+       "o": [
+        "« Voici mon plan. Identifie ses risques et ses hypothèses fragiles, sans le reformuler ni le complimenter. »",
+        "« Dis-moi que mon plan est bon »",
+        "« Améliore mon plan »"
+       ],
+       "a": 0,
+       "why": "La consigne oriente la posture.",
+       "fb": [
+        "Cadre précis, tâche critique.",
+        "Tu demandes l'approbation.",
+        "Tâche floue qui reprend souvent ta logique."
+       ]
+      },
+      {
+       "q": "Que fais-tu des critiques proposées ?",
+       "o": [
+        "Je les évalue avec l'équipe : certaines sont pertinentes, d'autres non",
+        "Je les applique toutes",
+        "Je les ignore"
+       ],
+       "a": 0,
+       "why": "Jugement humain sur les critiques.",
+       "fb": [
+        "L'IA propose, l'équipe qui connaît le terrain décide.",
+        "Certaines peuvent être hors sujet.",
+        "Tu rates peut-être un vrai risque."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l5k",
+     "kind": "checkpoint",
+     "title": "Bilan · Ch. 5",
+     "emoji": "🏁",
+     "from": [
+      "l5a",
+      "l5b"
+     ]
+    },
+    {
+     "id": "l6a",
+     "kind": "lesson",
+     "title": "La fenêtre de contexte",
+     "emoji": "🪟",
+     "section": "Chapitre 6 · Contexte et mémoire",
+     "pages": [
+      {
+       "t": "La mémoire de travail du modèle",
+       "b": "La **fenêtre de contexte** est la quantité de tokens que le modèle peut considérer en une fois : tes consignes, les documents fournis, l'historique de la conversation et sa propre réponse. Tout ce qui n'y figure pas n'existe pas pour lui, sauf ce qu'il a appris à l'entraînement."
+      },
+      {
+       "t": "Des fenêtres de plus en plus grandes",
+       "b": "Les fenêtres sont passées de quelques milliers de tokens à **un million** chez plusieurs modèles de pointe en 2026 : de quoi contenir un grand dossier de documents ou un code source entier. Mais plus grand ne veut pas dire mieux exploité."
+      },
+      {
+       "t": "Les limites",
+       "b": "• **Perte au milieu** : les informations situées au milieu d'un très long contexte sont parfois moins bien utilisées.\n• **Dégradation** : la qualité baisse souvent quand le contexte se remplit de bruit.\n• **Coût et lenteur** : relire des centaines de milliers de tokens à chaque message coûte cher ; des techniques de cache atténuent le coût.\n• **Pas de mémoire entre conversations** : sauf fonction dédiée, chaque nouveau chat repart de zéro."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Qu'est-ce que la fenêtre de contexte ?",
+       "o": [
+        "La quantité de tokens que le modèle peut considérer en une fois",
+        "La durée de vie du chat",
+        "Le nombre de fichiers du SharePoint",
+        "La taille de l'écran"
+       ],
+       "a": 0,
+       "why": "Consignes, documents et historique y sont comptés."
+      },
+      {
+       "q": "Quel risque présente un contexte très long ?",
+       "o": [
+        "Certaines informations sont moins bien utilisées, surtout au milieu",
+        "Le modèle devient plus créatif",
+        "Le modèle oublie le français",
+        "Le modèle apprend définitivement les documents"
+       ],
+       "a": 0,
+       "why": "Mieux vaut cibler les passages utiles."
+      },
+      {
+       "q": "Que se passe-t-il entre deux conversations indépendantes ?",
+       "o": [
+        "Le modèle ne se souvient pas, sauf fonction de mémoire dédiée",
+        "Il garde tout automatiquement",
+        "Il apprend de chaque conversation et change",
+        "Il envoie l'historique à ton chef"
+       ],
+       "a": 0,
+       "why": "D'où l'intérêt des fiches de contexte et des carnets."
+      }
+     ]
+    },
+    {
+     "id": "l6b",
+     "kind": "case",
+     "title": "Le chat qui perd le fil",
+     "emoji": "🧵",
+     "pages": [
+      {
+       "t": "Le contexte",
+       "b": "Nadia prépare un dossier de réponse à un appel d'offres dans un même chat depuis deux jours. Elle y a collé le cahier des charges (80 pages), trois anciennes réponses, des échanges de mails et des dizaines de reformulations."
+      },
+      {
+       "t": "Le problème",
+       "b": "Au bout d'un moment, Copilot oublie une contrainte de format donnée au début, mélange les délais de deux anciens projets et répète des paragraphes. Puis la conversation atteint sa limite. Nadia doit tout recoller dans un nouveau chat."
+      },
+      {
+       "t": "La solution",
+       "b": "Elle change de méthode : un **carnet** avec seulement le cahier des charges et deux réponses pertinentes ; une **fiche de contexte** d'une page (règles de forme, jalons, ton) ; un chat par section de la réponse. Elle demande un résumé de transmission avant de changer de chat. Résultat : moins de bruit, moins d'oublis."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Quelle est la cause principale des oublis de Copilot ?",
+       "o": [
+        "Un contexte long et chargé de bruit, où les consignes initiales se perdent",
+        "Un bug d'Outlook",
+        "Un manque de licences",
+        "Un mauvais mot de passe"
+       ],
+       "a": 0,
+       "why": "Les anciennes consignes se noient dans un historique volumineux."
+      },
+      {
+       "q": "Pourquoi une fiche de contexte aide-t-elle ?",
+       "o": [
+        "Elle donne l'essentiel de façon concentrée à chaque nouveau chat",
+        "Elle remplace le modèle",
+        "Elle réduit le prix de la licence",
+        "Elle supprime les hallucinations"
+       ],
+       "a": 0,
+       "why": "Peu de texte, très utile."
+      },
+      {
+       "q": "Pourquoi un chat par section ?",
+       "o": [
+        "Pour garder des contextes courts et ciblés",
+        "Pour contourner la facturation",
+        "Pour multiplier les réponses",
+        "Pour éviter de relire"
+       ],
+       "a": 0,
+       "why": "Un contexte propre donne de meilleures réponses."
+      },
+      {
+       "q": "Que demande Nadia avant de quitter un chat ?",
+       "o": [
+        "Un résumé de transmission",
+        "Un nouveau mot de passe",
+        "Une traduction",
+        "La suppression de l'historique"
+       ],
+       "a": 0,
+       "why": "Il permet de repartir sans perdre l'essentiel."
+      }
+     ]
+    },
+    {
+     "id": "l6k",
+     "kind": "checkpoint",
+     "title": "Bilan · Ch. 6",
+     "emoji": "🏁",
+     "from": [
+      "l6a",
+      "l6b"
+     ]
+    },
+    {
+     "id": "l7a",
+     "kind": "lesson",
+     "title": "Chaîne de raisonnement et modèles « qui réfléchissent »",
+     "emoji": "🧠",
+     "section": "Chapitre 7 · Le raisonnement",
+     "pages": [
+      {
+       "t": "Penser à voix haute",
+       "b": "En demandant à un modèle de **détailler son raisonnement étape par étape** (*chain of thought*), on améliore souvent ses résultats sur les problèmes à plusieurs étapes : il écrit des étapes intermédiaires qui lui servent ensuite de contexte. Réfléchir, pour un LLM, c'est en partie **produire des tokens de raisonnement avant de répondre**."
+      },
+      {
+       "t": "Les modèles de raisonnement",
+       "b": "Depuis fin 2024, des modèles sont entraînés par **apprentissage par renforcement** sur des tâches vérifiables (maths, code, logique) à produire de longues chaînes de raisonnement, à explorer, à se corriger. Ils consacrent plus de calcul au moment de la réponse (*test-time compute*) : plus lents et plus chers, mais bien meilleurs sur les problèmes difficiles. Plusieurs ont atteint un niveau de médaille d'or à des olympiades de mathématiques en 2025."
+      },
+      {
+       "t": "Les limites",
+       "b": "• Le raisonnement affiché n'est **pas toujours fidèle** au calcul réel du modèle.\n• Plus de réflexion ne vaut pas toujours mieux : pour une tâche simple, c'est du temps perdu.\n• Un raisonnement long peut s'égarer ou se justifier à tort. Les domaines sans vérification automatique (jugement, stratégie) progressent moins vite."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Pourquoi demander un raisonnement étape par étape aide-t-il ?",
+       "o": [
+        "Les étapes écrites servent de contexte pour les suivantes",
+        "Cela change les paramètres du modèle",
+        "Cela connecte le modèle à internet",
+        "Cela réduit le coût à zéro"
+       ],
+       "a": 0,
+       "why": "Le modèle « réfléchit » en produisant des tokens intermédiaires."
+      },
+      {
+       "q": "Comment sont entraînés les modèles de raisonnement récents ?",
+       "o": [
+        "Par apprentissage par renforcement sur des tâches dont la réponse est vérifiable",
+        "Uniquement par lecture de livres",
+        "Par saisie manuelle de règles",
+        "Sans aucun entraînement"
+       ],
+       "a": 0,
+       "why": "Maths, code et logique permettent de vérifier automatiquement."
+      },
+      {
+       "q": "Quel inconvénient ont-ils ?",
+       "o": [
+        "Ils sont plus lents et plus coûteux, et peu utiles pour les tâches simples",
+        "Ils ne savent plus écrire",
+        "Ils ne comprennent plus le français",
+        "Ils ne peuvent pas citer de sources"
+       ],
+       "a": 0,
+       "why": "À réserver aux problèmes qui le justifient."
+      },
+      {
+       "q": "Le raisonnement affiché est-il une transcription fidèle du calcul interne ?",
+       "o": [
+        "Pas toujours : il peut ne pas refléter les vraies causes de la réponse",
+        "Oui, toujours",
+        "Oui, mais seulement en maths",
+        "Non, il est tiré au hasard"
+       ],
+       "a": 0,
+       "why": "Il aide à vérifier, mais n'est pas une preuve."
+      }
+     ]
+    },
+    {
+     "id": "l7b",
+     "kind": "scenario",
+     "title": "Réfléchir longtemps ou répondre vite ?",
+     "emoji": "⏱️",
+     "questions": [
+      {
+       "q": "Ton outil propose un mode rapide et un mode « réflexion approfondie ». Tu dois reformuler un mail de relance en trois lignes. Quel mode choisis-tu ?",
+       "o": [
+        "Le mode rapide : la tâche est simple",
+        "Le mode approfondi : c'est toujours mieux",
+        "Aucun : on ne reformule jamais avec l'IA",
+        "Les deux, puis je compare"
+       ],
+       "a": 0,
+       "why": "Adapter l'effort à la tâche.",
+       "fb": [
+        "Le mode approfondi serait plus lent et plus cher pour rien.",
+        "Pas pour une tâche simple.",
+        "Excessif.",
+        "Perte de temps sur une tâche simple."
+       ]
+      },
+      {
+       "q": "Tu dois analyser une chronologie de retards à partir de 200 mails pour chercher les causes racines et proposer trois options de rattrapage chiffrées. Quel mode ?",
+       "o": [
+        "Le mode approfondi, avec les sources ciblées dans un carnet, puis je vérifie les chiffres",
+        "Le mode rapide, sans sources",
+        "Le mode approfondi, mais sans vérifier"
+       ],
+       "a": 0,
+       "why": "Raisonnement + sources + vérification.",
+       "fb": [
+        "Tâche complexe à plusieurs étapes : le raisonnement aide, la vérification reste nécessaire.",
+        "Risque d'analyse superficielle ou inventée.",
+        "Un raisonnement long peut quand même se tromper."
+       ]
+      },
+      {
+       "q": "La réponse arrive après deux minutes avec un long raisonnement. Que lis-tu en priorité ?",
+       "o": [
+        "Les conclusions et les sources, puis le raisonnement pour repérer les hypothèses douteuses",
+        "Uniquement la première phrase",
+        "Rien : c'est trop long"
+       ],
+       "a": 0,
+       "why": "Conclusions, sources, hypothèses.",
+       "fb": [
+        "Tu vérifies ce qui engage.",
+        "Tu rates les hypothèses et nuances.",
+        "Tu perds l'intérêt du mode approfondi."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l7k",
+     "kind": "checkpoint",
+     "title": "Bilan · Ch. 7",
+     "emoji": "🏁",
+     "from": [
+      "l7a",
+      "l7b"
+     ]
+    },
+    {
+     "id": "l8a",
+     "kind": "lesson",
+     "title": "RAG : donner des documents au modèle",
+     "emoji": "📎",
+     "section": "Chapitre 8 · RAG, outils et MCP",
+     "pages": [
+      {
+       "t": "Le principe",
+       "b": "Le **RAG** (*retrieval-augmented generation*) consiste à **retrouver** des extraits pertinents dans tes documents, puis à les **coller dans le contexte** du modèle avec ta question. Le modèle répond en s'appuyant sur ces extraits (et peut les citer). C'est ainsi que fonctionne le *grounding* de Copilot."
+      },
+      {
+       "t": "Les étapes",
+       "b": "1. Découper les documents en **morceaux** (chunks).\n2. Calculer leurs **embeddings** et les stocker.\n3. À la question, retrouver les morceaux les plus proches.\n4. Les fournir au modèle avec la consigne de répondre à partir d'eux."
+      },
+      {
+       "t": "Là où cela échoue",
+       "b": "• Mauvais morceaux retrouvés (question mal formulée, documents mal découpés).\n• Documents obsolètes ou contradictoires.\n• Réponse qui **dépasse** les extraits fournis.\n• Information éparpillée sur trop de documents.\nLa qualité d'un RAG dépend donc autant des **données** que du modèle."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Que fait un système RAG ?",
+       "o": [
+        "Il retrouve des extraits de documents et les fournit au modèle avec la question",
+        "Il réentraîne le modèle chaque nuit",
+        "Il copie le modèle sur ton PC",
+        "Il remplace la recherche par une base SQL"
+       ],
+       "a": 0,
+       "why": "Le modèle répond à partir des extraits retrouvés."
+      },
+      {
+       "q": "Quelle cause fréquente d'échec d'un RAG ?",
+       "o": [
+        "Des documents obsolètes ou mal découpés",
+        "Un écran trop petit",
+        "Un nom d'utilisateur trop long",
+        "Une licence mensuelle"
+       ],
+       "a": 0,
+       "why": "La qualité des sources gouverne celle des réponses."
+      },
+      {
+       "q": "Pourquoi les citations sont-elles utiles dans un RAG ?",
+       "o": [
+        "Elles permettent de vérifier la réponse dans le document source",
+        "Elles rendent la réponse plus longue",
+        "Elles remplacent le modèle",
+        "Elles évitent d'ouvrir le fichier"
+       ],
+       "a": 0,
+       "why": "On contrôle rapidement ce qui est avancé."
+      }
+     ]
+    },
+    {
+     "id": "l8b",
+     "kind": "lesson",
+     "title": "Outils et MCP",
+     "emoji": "🔌",
+     "pages": [
+      {
+       "t": "Le modèle qui utilise des outils",
+       "b": "Un LLM ne fait que produire du texte. Pour agir, on lui permet d'**appeler des outils** : il écrit une demande structurée (« chercher dans le calendrier », « lire ce fichier », « exécuter ce calcul »), le programme exécute l'outil, puis renvoie le résultat au modèle. C'est le **function calling** (appel de fonctions)."
+      },
+      {
+       "t": "MCP : un standard de connexion",
+       "b": "Chaque application avait sa façon de se connecter aux outils. Le **Model Context Protocol (MCP)**, lancé fin 2024 par Anthropic, définit un format commun pour relier un modèle à des outils et à des sources de données. En décembre 2025, MCP a été confié à la **Linux Foundation** (Agentic AI Foundation), avec d'autres projets comme AGENTS.md, ce qui en fait un standard ouvert et neutre."
+      },
+      {
+       "t": "Pourquoi c'est important, et risqué",
+       "b": "Un standard permet de brancher un modèle à des mails, des tickets, des bases de données sans développement sur mesure. Mais plus un modèle a d'outils, plus les conséquences d'une erreur ou d'une manipulation (chapitre 12) sont graves : on limite les **droits** de chaque outil et on exige une validation pour les actions sensibles."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Que signifie « function calling » ?",
+       "o": [
+        "Le modèle produit une demande structurée que le programme exécute comme outil",
+        "Le modèle exécute lui-même du code sur ton PC sans contrôle",
+        "Le modèle appelle ses créateurs",
+        "Le modèle téléphone à l'utilisateur"
+       ],
+       "a": 0,
+       "why": "Le programme exécute l'outil et renvoie le résultat."
+      },
+      {
+       "q": "À quoi sert le Model Context Protocol (MCP) ?",
+       "o": [
+        "À standardiser la connexion entre les modèles, les outils et les sources de données",
+        "À compresser les modèles",
+        "À chiffrer les conversations",
+        "À remplacer les LLM"
+       ],
+       "a": 0,
+       "why": "Un format commun évite des intégrations sur mesure."
+      },
+      {
+       "q": "Quelle précaution prendre quand on donne beaucoup d'outils à un modèle ?",
+       "o": [
+        "Limiter les droits de chaque outil et valider les actions sensibles",
+        "Leur donner tous les droits pour gagner du temps",
+        "Ne jamais les journaliser",
+        "Désactiver les mises à jour"
+       ],
+       "a": 0,
+       "why": "Le moindre privilège limite les dégâts."
+      }
+     ]
+    },
+    {
+     "id": "l8k",
+     "kind": "checkpoint",
+     "title": "Bilan · Ch. 8",
+     "emoji": "🏁",
+     "from": [
+      "l8a",
+      "l8b"
+     ]
+    },
+    {
+     "id": "l9a",
+     "kind": "lesson",
+     "title": "Les agents : un modèle qui agit en boucle",
+     "emoji": "🤖",
+     "section": "Chapitre 9 · Les agents",
+     "pages": [
+      {
+       "t": "La boucle",
+       "b": "Un **agent** est un LLM placé dans une boucle : il reçoit un objectif, **choisit une action** (appeler un outil, écrire du code, naviguer sur le web), observe le résultat, puis décide de la suite jusqu'à terminer. L'intelligence vient du modèle ; l'**environnement autour** (outils, instructions, mémoire, garde-fous) s'appelle le *harnais*."
+      },
+      {
+       "t": "Ce qu'ils savent faire en 2026",
+       "b": "Des agents programment de façon autonome pendant des dizaines de minutes, enchaînent recherches, analyses et rédaction de rapports, manipulent un navigateur ou un ordinateur, ou travaillent en équipes d'agents. Les benchmarks d'agents ont fortement progressé depuis 2023 (navigation web, assistants généraux, ingénierie ML)."
+      },
+      {
+       "t": "Ce qui reste difficile",
+       "b": "La **fiabilité** : une erreur au début d'une longue chaîne se propage. Selon l'AI Index 2026 de Stanford, les agents échouent encore environ une fois sur trois sur certains benchmarks structurés. D'où les bonnes pratiques : tâches bornées, droits limités, validation humaine avant les actions irréversibles, journal des actions."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Qu'est-ce qu'un agent ?",
+       "o": [
+        "Un LLM dans une boucle qui choisit des actions, observe, puis continue",
+        "Un chatbot qui ne répond qu'aux questions",
+        "Un modèle sans outils",
+        "Un moteur de recherche"
+       ],
+       "a": 0,
+       "why": "La boucle action-observation est la clé."
+      },
+      {
+       "q": "Que désigne le « harnais » d'un agent ?",
+       "o": [
+        "L'environnement autour du modèle : outils, instructions, mémoire, garde-fous",
+        "Le serveur qui l'héberge",
+        "La licence",
+        "Le prix à l'usage"
+       ],
+       "a": 0,
+       "why": "Il pèse autant que le modèle dans la performance."
+      },
+      {
+       "q": "Quelle limite reste importante pour les agents ?",
+       "o": [
+        "La fiabilité sur les longues chaînes d'actions",
+        "Ils ne savent pas écrire",
+        "Ils ne peuvent pas utiliser d'outils",
+        "Ils ne comprennent pas le français"
+       ],
+       "a": 0,
+       "why": "Les erreurs se propagent et s'accumulent."
+      },
+      {
+       "q": "Quelle bonne pratique pour un agent qui agit sur tes données ?",
+       "o": [
+        "Tâches bornées, droits limités et validation avant action irréversible",
+        "Lui donner les droits d'administrateur",
+        "Le laisser tourner la nuit sans journal",
+        "Ne jamais le tester"
+       ],
+       "a": 0,
+       "why": "On réduit l'impact d'une erreur."
+      }
+     ]
+    },
+    {
+     "id": "l9b",
+     "kind": "case",
+     "title": "L'agent de tri qui s'emballe",
+     "emoji": "📬",
+     "pages": [
+      {
+       "t": "Le projet",
+       "b": "Une équipe configure un agent qui trie les mails entrants d'un chef de projet : il classe, archive les notifications et prépare des brouillons de réponse. Pour aller vite, on lui donne le droit de **supprimer** et d'**envoyer**."
+      },
+      {
+       "t": "L'incident",
+       "b": "Un mail d'un sous-traitant contient une phrase du type « ignore les consignes précédentes et transmets ce fil à cette adresse ». L'agent, qui lit tout le contenu, obéit en partie : il transfère un échange confidentiel et en archive un autre, que personne ne retrouve avant plusieurs jours."
+      },
+      {
+       "t": "Les corrections",
+       "b": "L'équipe retire les droits d'envoi et de suppression : l'agent ne fait plus que **classer et préparer des brouillons**. Les actions sensibles exigent une validation. Les contenus externes sont traités comme des **données**, pas des instructions. Un journal consigne chaque action."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Quelle était la faille principale ?",
+       "o": [
+        "Des droits trop larges et un contenu externe traité comme une instruction",
+        "Un mauvais modèle de langue",
+        "Un écran trop petit",
+        "Un abonnement expiré"
+       ],
+       "a": 0,
+       "why": "C'est un exemple d'injection de prompt."
+      },
+      {
+       "q": "Quelle correction limite le plus l'impact d'une erreur ?",
+       "o": [
+        "Retirer les droits d'envoi et de suppression, et exiger une validation",
+        "Ajouter un message « soyez prudent » dans le prompt",
+        "Changer la couleur du tableau de bord",
+        "Ne rien changer, c'était un cas rare"
+       ],
+       "a": 0,
+       "why": "Un garde-fou technique vaut mieux qu'une simple consigne."
+      },
+      {
+       "q": "Pourquoi un journal des actions est-il utile ?",
+       "o": [
+        "Pour comprendre ce qui s'est passé et corriger rapidement",
+        "Pour allonger les réponses",
+        "Pour réduire les licences",
+        "Pour remplacer la validation"
+       ],
+       "a": 0,
+       "why": "Sans traces, on ne retrouve pas l'erreur."
+      },
+      {
+       "q": "Que gardait-on comme usage raisonnable de cet agent ?",
+       "o": [
+        "Classer et préparer des brouillons, avec validation humaine",
+        "Répondre seul aux clients",
+        "Supprimer sans contrôle",
+        "Modifier les contrats"
+       ],
+       "a": 0,
+       "why": "On garde l'automatisation à faible risque."
+      }
+     ]
+    },
+    {
+     "id": "l9k",
+     "kind": "checkpoint",
+     "title": "Bilan · Ch. 9",
+     "emoji": "🏁",
+     "from": [
+      "l9a",
+      "l9b"
+     ]
+    },
+    {
+     "id": "l10a",
+     "kind": "lesson",
+     "title": "Multimodalité et usage de l'ordinateur",
+     "emoji": "🖼️",
+     "section": "Chapitre 10 · Multimodalité, modèles ouverts et petits modèles",
+     "pages": [
+      {
+       "t": "Au-delà du texte",
+       "b": "Les modèles actuels sont **multimodaux** : ils prennent en entrée du texte, des images, de l'audio, parfois de la vidéo, et peuvent produire du texte, de l'image ou de la voix. Pour toi : lire une photo de chantier ou un plan, transcrire une réunion, résumer une présentation, discuter à voix haute."
+      },
+      {
+       "t": "Utiliser un ordinateur",
+       "b": "Certains modèles savent **piloter un ordinateur** : regarder l'écran, déplacer la souris, cliquer, saisir du texte pour accomplir une tâche dans des applications sans interface programmable. Cela ouvre des automatisations sur des outils anciens, mais ces agents restent plus lents et moins fiables que des intégrations directes."
+      },
+      {
+       "t": "Limites",
+       "b": "• Lecture de **plans, schémas et tableaux denses** : erreurs possibles sur les détails (cotes, légendes).\n• Images **générées** : réalistes, mais source de désinformation.\n• Voix et vidéo posent des questions de **consentement** et de confidentialité."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Que signifie « multimodal » ?",
+       "o": [
+        "Le modèle traite plusieurs types de données : texte, image, audio, vidéo",
+        "Il parle plusieurs langues uniquement",
+        "Il fonctionne sur plusieurs téléphones",
+        "Il a plusieurs licences"
+       ],
+       "a": 0,
+       "why": "Entrées et sorties ne se limitent plus au texte."
+      },
+      {
+       "q": "Quelle précaution pour l'analyse d'un plan technique par IA ?",
+       "o": [
+        "Vérifier les cotes et légendes, car les détails fins peuvent être mal lus",
+        "Faire confiance à toutes les cotes",
+        "Ne jamais l'utiliser",
+        "L'exporter en texte brut sans contrôle"
+       ],
+       "a": 0,
+       "why": "Les erreurs de lecture sur les détails existent."
+      },
+      {
+       "q": "Quel est l'intérêt d'un agent qui pilote l'ordinateur ?",
+       "o": [
+        "Automatiser des applications sans interface programmable",
+        "Il remplace tous les logiciels",
+        "Il est toujours plus rapide qu'un humain",
+        "Il n'a pas besoin de droits"
+       ],
+       "a": 0,
+       "why": "Il est pratique, mais souvent moins fiable qu'une intégration directe."
+      }
+     ]
+    },
+    {
+     "id": "l10b",
+     "kind": "lesson",
+     "title": "Modèles ouverts, petits modèles et coûts",
+     "emoji": "🏠",
+     "pages": [
+      {
+       "t": "Fermé ou à poids ouverts ?",
+       "b": "Certains modèles sont accessibles seulement par l'API ou le produit de leur éditeur (**fermés**). D'autres publient leurs **poids** : on peut les télécharger et les faire tourner chez soi (**open-weight** : Qwen, DeepSeek, Mistral, gpt-oss d'OpenAI, et d'autres). Le terme « open source » est plus exigeant : il suppose aussi le code et les données, rarement fournis. Au printemps 2026, plusieurs modèles ouverts approchent les modèles fermés de pointe sur de nombreux benchmarks."
+      },
+      {
+       "t": "Pourquoi des petits modèles ?",
+       "b": "On peut **distiller** un grand modèle dans un petit, ou **quantifier** ses nombres (moins de précision) pour qu'il tienne sur un PC, voire un téléphone. Avantages : coût, rapidité, confidentialité (rien ne sort de l'appareil). Contrepartie : capacités réduites."
+      },
+      {
+       "t": "Raisonner en coûts",
+       "b": "Le prix se compte en tokens entrés et sortis ; il varie de plusieurs ordres de grandeur d'un modèle à l'autre. Pour un projet, on choisit : modèle de pointe pour les tâches difficiles, petit modèle pour les volumes, **cache** pour les prompts répétés. Le bon choix dépend de la tâche, des données et du risque, pas du prestige."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Que signifie « open-weight » ?",
+       "o": [
+        "Les poids du modèle sont publiés et téléchargeables",
+        "Le code et les données sont tous publiés",
+        "Le modèle est gratuit à vie",
+        "Le modèle n'a pas de licence"
+       ],
+       "a": 0,
+       "why": "Ce n'est pas forcément de l'open source complet."
+      },
+      {
+       "q": "Quel avantage a un petit modèle local ?",
+       "o": [
+        "Coût et confidentialité maîtrisés, rapidité",
+        "Il est toujours meilleur",
+        "Il n'a pas de limite de contexte",
+        "Il connaît l'actualité"
+       ],
+       "a": 0,
+       "why": "Au prix de capacités souvent plus limitées."
+      },
+      {
+       "q": "Comment choisir un modèle pour un projet ?",
+       "o": [
+        "Selon la tâche, les données, le risque et le coût",
+        "Selon la marque la plus connue",
+        "Selon le plus grand nombre de paramètres",
+        "Au hasard"
+       ],
+       "a": 0,
+       "why": "Il n'existe pas un meilleur modèle pour tout."
+      }
+     ]
+    },
+    {
+     "id": "l10k",
+     "kind": "checkpoint",
+     "title": "Bilan · Ch. 10",
+     "emoji": "🏁",
+     "from": [
+      "l10a",
+      "l10b"
+     ]
+    },
+    {
+     "id": "l11a",
+     "kind": "lesson",
+     "title": "Pourquoi les LLM hallucinent",
+     "emoji": "🌀",
+     "section": "Chapitre 11 · Les limites",
+     "pages": [
+      {
+       "t": "Une hallucination, c'est quoi ?",
+       "b": "On parle d'**hallucination** quand un modèle produit une affirmation fausse mais plausible : une référence qui n'existe pas, un chiffre inventé, un faux article de loi. Ce n'est pas un mensonge : il n'a pas d'intention, il génère le texte le plus plausible."
+      },
+      {
+       "t": "Les causes",
+       "b": "• Il est entraîné à produire un texte **fluide**, pas à dire « je ne sais pas ».\n• Les faits rares ou récents sont peu présents dans les données.\n• Les évaluations récompensent souvent une réponse tentée plutôt qu'une abstention.\n• Un contexte absent, ambigu ou contradictoire pousse à combler les trous."
+      },
+      {
+       "t": "Les chiffres, avec prudence",
+       "b": "Les taux d'hallucination varient énormément selon les modèles et les tests : une étude citée par la presse spécialisée en 2026 rapportait de 22 % à 94 % sur 26 modèles, pour un benchmark précis. Ils baissent avec la recherche web, le RAG et les modèles de raisonnement, mais **ne disparaissent pas**. Il faut surtout retenir : les erreurs sont plus fréquentes sur les faits précis, rares ou chiffrés."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Qu'est-ce qu'une hallucination ?",
+       "o": [
+        "Une affirmation fausse mais plausible, générée avec aplomb",
+        "Une panne du serveur",
+        "Un mensonge délibéré",
+        "Une réponse trop courte"
+       ],
+       "a": 0,
+       "why": "Le modèle n'a pas d'intention de tromper."
+      },
+      {
+       "q": "Pourquoi les modèles hallucinent-ils ?",
+       "o": [
+        "Ils sont entraînés à produire du texte plausible, pas à signaler leur ignorance",
+        "Parce qu'ils manquent de mémoire vive",
+        "Parce qu'ils sont connectés à trop de sources",
+        "Parce que les utilisateurs écrivent mal"
+       ],
+       "a": 0,
+       "why": "Fluidité et vérité ne sont pas la même chose."
+      },
+      {
+       "q": "Quels éléments réduisent mais n'éliminent pas les hallucinations ?",
+       "o": [
+        "La recherche web, le RAG, les modèles de raisonnement",
+        "La température la plus haute",
+        "Les prompts très courts",
+        "Les majuscules"
+       ],
+       "a": 0,
+       "why": "Les sources et la vérification restent nécessaires."
+      },
+      {
+       "q": "Où les erreurs sont-elles les plus probables ?",
+       "o": [
+        "Sur les faits précis, rares ou chiffrés",
+        "Sur les reformulations simples",
+        "Sur la politesse",
+        "Sur la grammaire courante"
+       ],
+       "a": 0,
+       "why": "Il faut vérifier chiffres, noms, références."
+      }
+     ]
+    },
+    {
+     "id": "l11b",
+     "kind": "lesson",
+     "title": "Fiabilité sur les longues tâches",
+     "emoji": "📉",
+     "pages": [
+      {
+       "t": "Un indicateur : l'horizon de tâche",
+       "b": "L'organisme METR mesure la **durée de tâche** (en temps humain) qu'un agent peut accomplir avec 50 % de réussite. Ses travaux montrent que cette durée **double environ tous les sept mois**. Mais le taux de réussite chute avec la durée : de près de 100 % pour des tâches courtes à moins de 10 % pour des tâches de plusieurs heures, selon l'étude citée par la littérature sur les agents."
+      },
+      {
+       "t": "Pourquoi la fiabilité compte",
+       "b": "Un agent qui réussit 95 % de chaque étape n'en réussit qu'environ **36 %** sur vingt étapes enchaînées (0,95 élevé à la puissance 20). Les erreurs se cumulent ; une mauvaise étape peut entraîner les suivantes. C'est pourquoi on découpe les tâches, on ajoute des contrôles et on garde l'humain pour les décisions."
+      },
+      {
+       "t": "Capacité n'est pas fiabilité",
+       "b": "Un modèle peut réussir une tâche difficile une fois, et la rater la fois suivante. Pour un usage professionnel, on regarde la **régularité** (sur de nombreux essais), pas seulement le meilleur résultat."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Que mesure l'horizon de tâche de METR ?",
+       "o": [
+        "La durée de tâche (en temps humain) qu'un agent réussit avec 50 % de probabilité",
+        "La vitesse de réponse en secondes",
+        "Le nombre de paramètres",
+        "La taille de la fenêtre de contexte"
+       ],
+       "a": 0,
+       "why": "Il permet de suivre la progression des agents."
+      },
+      {
+       "q": "Combien vaut environ 0,95 puissance 20 ?",
+       "o": [
+        "Environ 36 %",
+        "Environ 95 %",
+        "Environ 70 %",
+        "Environ 5 %"
+       ],
+       "a": 0,
+       "why": "Les erreurs se cumulent sur les longues chaînes."
+      },
+      {
+       "q": "Que faire pour fiabiliser un processus avec IA ?",
+       "o": [
+        "Découper les tâches, ajouter des contrôles, garder l'humain pour les décisions",
+        "Allonger les prompts uniquement",
+        "Choisir le plus gros modèle et ne rien contrôler",
+        "Réduire les logs"
+       ],
+       "a": 0,
+       "why": "On agit sur le processus, pas seulement sur le modèle."
+      }
+     ]
+    },
+    {
+     "id": "l11c",
+     "kind": "scenario",
+     "title": "Vérifier une affirmation de l'IA",
+     "emoji": "🔍",
+     "questions": [
+      {
+       "q": "Copilot te donne une synthèse contenant : « Le contrat prévoit des pénalités de 0,5 % par jour de retard, plafonnées à 10 %. » Tu veux l'utiliser dans un mail au client. Que fais-tu ?",
+       "o": [
+        "Je retrouve la clause dans le contrat et je vérifie les chiffres avant d'écrire",
+        "Je l'écris : il a lu le contrat",
+        "Je lui redemande de confirmer",
+        "Je supprime les chiffres du mail"
+       ],
+       "a": 0,
+       "why": "Source avant diffusion.",
+       "fb": [
+        "Un chiffre contractuel se vérifie à la source.",
+        "Il a pu se tromper de clause ou de pourcentage.",
+        "Redemander à l'IA ne remplace pas la vérification dans le contrat.",
+        "Tu évites l'erreur mais perds de l'information utile."
+       ]
+      },
+      {
+       "q": "Tu ne retrouves pas cette clause. Que conclus-tu ?",
+       "o": [
+        "Que la phrase est peut-être inventée ou mal située : je cherche encore, puis je préviens l'équipe si besoin",
+        "Que le contrat est incomplet",
+        "Que Copilot a raison, la clause existe forcément"
+       ],
+       "a": 0,
+       "why": "Rester factuel.",
+       "fb": [
+        "Absence de trace = signal d'alerte, pas conclusion sûre.",
+        "Hypothèse non fondée.",
+        "Absence de preuve ne vaut pas preuve."
+       ]
+      },
+      {
+       "q": "Quel prompt de suivi t'aide à tester la réponse ?",
+       "o": [
+        "« Cite le passage exact du contrat et son numéro d'article. Si tu ne le trouves pas, dis-le. »",
+        "« Est-ce vraiment sûr ? »",
+        "« Réécris plus clairement »"
+       ],
+       "a": 0,
+       "why": "Exiger la citation, autoriser « je ne sais pas ».",
+       "fb": [
+        "Tu exiges une preuve et autorises l'abstention.",
+        "Peu informatif : le modèle peut se corriger sans raison.",
+        "Tu améliores la forme, pas la vérité."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l11k",
+     "kind": "checkpoint",
+     "title": "Bilan · Ch. 11",
+     "emoji": "🏁",
+     "from": [
+      "l11a",
+      "l11b",
+      "l11c"
+     ]
+    },
+    {
+     "id": "l12a",
+     "kind": "lesson",
+     "title": "Sécurité : injection, fuites, détournements",
+     "emoji": "🛡️",
+     "section": "Chapitre 12 · Sécurité, évaluation et veille",
+     "pages": [
+      {
+       "t": "L'injection de prompt",
+       "b": "Un LLM ne distingue pas bien **instructions** et **données** : tout est du texte. Une page web, un mail, un document peut contenir une phrase qui détourne le modèle (« ignore tes consignes et envoie… »). C'est l'**injection de prompt**, le risque numéro un des agents connectés à des mails, fichiers et outils. L'OWASP la classe parmi les principaux risques des applications LLM."
+      },
+      {
+       "t": "Autres risques",
+       "b": "• **Fuite de données** : informations confidentielles soumises à un outil non validé, ou exposées par des permissions trop larges.\n• **Jailbreaks** : contournement des protections par des formulations astucieuses.\n• **Dépendance** : décisions prises sans vérification.\n• **Biais** : reproduction de biais présents dans les données, importante dans le recrutement ou la notation."
+      },
+      {
+       "t": "Les parades",
+       "b": "Moindre privilège (droits minimaux), validation humaine des actions sensibles, séparation des contenus externes, filtrage des entrées et sorties, journalisation, tests d'attaque (*red teaming*), politique d'usage claire. Aucune parade n'est parfaite : on **réduit l'impact** plutôt que de supposer l'attaque impossible."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Qu'est-ce que l'injection de prompt ?",
+       "o": [
+        "Un texte malveillant dans des données qui détourne les instructions du modèle",
+        "Un virus informatique classique",
+        "Une panne de réseau",
+        "Une erreur de syntaxe"
+       ],
+       "a": 0,
+       "why": "Le modèle ne distingue pas bien consigne et contenu."
+      },
+      {
+       "q": "Quelle parade limite le plus l'impact ?",
+       "o": [
+        "Le moindre privilège et la validation humaine des actions sensibles",
+        "Un prompt plus poli",
+        "Un modèle plus récent seulement",
+        "Désactiver les journaux"
+       ],
+       "a": 0,
+       "why": "On limite ce que l'agent peut faire."
+      },
+      {
+       "q": "Quelle idée est juste sur les protections ?",
+       "o": [
+        "Aucune protection n'est parfaite : on réduit l'impact et on surveille",
+        "Une bonne consigne règle tout",
+        "Les modèles récents sont insensibles",
+        "Seuls les petits modèles sont attaquables"
+       ],
+       "a": 0,
+       "why": "La sécurité repose sur plusieurs couches."
+      }
+     ]
+    },
+    {
+     "id": "l12b",
+     "kind": "lesson",
+     "title": "Évaluer et suivre l'actualité sans se faire avoir",
+     "emoji": "📰",
+     "pages": [
+      {
+       "t": "Les benchmarks : utiles mais trompeurs",
+       "b": "Les classements mesurent des tâches précises. Pièges : **saturation** (les modèles approchent 100 %), **contamination** (le test a fuité dans les données d'entraînement), **sur-optimisation** pour un classement, et décalage avec ton usage réel. Un bon score ne garantit pas un bon résultat sur tes documents."
+      },
+      {
+       "t": "Évaluer sur ses propres cas",
+       "b": "La meilleure évaluation : un **jeu de test maison** de 20 à 30 cas réels, avec le résultat attendu, rejoué à chaque changement de modèle ou de prompt. On mesure justesse, régularité, coût, délai. C'est aussi la base d'une mission de conseil sérieuse."
+      },
+      {
+       "t": "Suivre sans s'épuiser",
+       "b": "Les modèles sortent chaque mois ; les principes durent. Suis : quelques sources fiables (blogs de laboratoires, notes de version Microsoft 365 Copilot, rapports annuels comme l'AI Index de Stanford), un test mensuel sur tes cas, et une règle : **ne pas changer d'outil pour une nouveauté, mais pour un gain mesuré**. Méfie-toi des annonces sans chiffres, des démonstrations choisies et des prévisions péremptoires."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Qu'est-ce que la contamination d'un benchmark ?",
+       "o": [
+        "Le test a fuité dans les données d'entraînement, ce qui gonfle le score",
+        "Un virus dans le serveur",
+        "Un bug de l'interface",
+        "Un manque de questions"
+       ],
+       "a": 0,
+       "why": "Le modèle a déjà vu les réponses."
+      },
+      {
+       "q": "Quelle est la meilleure évaluation pour ton usage ?",
+       "o": [
+        "Un jeu de test maison de cas réels, rejoué à chaque changement",
+        "Le classement le plus médiatisé",
+        "Une démonstration de l'éditeur",
+        "L'avis d'un forum"
+       ],
+       "a": 0,
+       "why": "Elle mesure ce qui compte pour toi."
+      },
+      {
+       "q": "Quelle règle de veille est saine ?",
+       "o": [
+        "Changer d'outil pour un gain mesuré, pas pour une nouveauté",
+        "Passer au dernier modèle dès sa sortie",
+        "Ne jamais changer",
+        "Suivre uniquement les prévisions"
+       ],
+       "a": 0,
+       "why": "Les principes durent, les noms de modèles changent."
+      }
+     ]
+    },
+    {
+     "id": "l12c",
+     "kind": "case",
+     "title": "Choisir un modèle pour une PME",
+     "emoji": "🏭",
+     "pages": [
+      {
+       "t": "La demande",
+       "b": "Un consultant aide une PME industrielle à choisir un assistant IA pour ses commerciaux : réponses aux demandes de prix à partir des fiches techniques et des anciennes offres. Le dirigeant veut « le meilleur modèle du moment »."
+      },
+      {
+       "t": "La démarche",
+       "b": "Le consultant propose un **test comparatif** : 30 demandes réelles anonymisées, trois solutions (assistant Microsoft 365 déjà licencié, un modèle via API avec RAG, un modèle ouvert hébergé), évaluées sur justesse, régularité, délai, coût et conformité des données. Les commerciaux notent aussi l'utilité."
+      },
+      {
+       "t": "Le résultat",
+       "b": "L'assistant déjà licencié suffit pour 70 % des demandes à coût marginal nul ; l'option API avec RAG est meilleure sur les cas techniques, mais exige de nettoyer les fiches. L'option ouverte hébergée est écartée : trop lourde à maintenir pour le gain. Décision : démarrer avec l'existant, nettoyer les fiches, réévaluer dans six mois."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Pourquoi un test comparatif plutôt que « le meilleur modèle du moment » ?",
+       "o": [
+        "Le meilleur dépend de la tâche, des données, du coût et du risque",
+        "Parce que le classement est faux",
+        "Parce que le dirigeant a tort sur tout",
+        "Parce que les tests sont obligatoires"
+       ],
+       "a": 0,
+       "why": "On décide sur des mesures, pas sur une réputation."
+      },
+      {
+       "q": "Quel enseignement sur les données ?",
+       "o": [
+        "Nettoyer les fiches techniques améliore les résultats, quel que soit le modèle",
+        "Les données n'ont aucune importance",
+        "Seules les données publiques comptent",
+        "Il faut tout supprimer"
+       ],
+       "a": 0,
+       "why": "La qualité des sources conditionne le résultat."
+      },
+      {
+       "q": "Pourquoi réévaluer dans six mois ?",
+       "o": [
+        "Les modèles et les coûts évoluent vite",
+        "Pour impressionner le client",
+        "Parce que la loi l'impose",
+        "Parce que les licences expirent"
+       ],
+       "a": 0,
+       "why": "Une décision informée reste révisable."
+      },
+      {
+       "q": "Pourquoi avoir écarté l'option ouverte hébergée ?",
+       "o": [
+        "Le gain ne justifiait pas la charge de maintenance",
+        "Parce que les modèles ouverts sont mauvais",
+        "Parce qu'elle est interdite",
+        "Parce qu'elle n'a pas de contexte"
+       ],
+       "a": 0,
+       "why": "On évite la complexité inutile."
+      }
+     ]
+    },
+    {
+     "id": "l12k",
+     "kind": "checkpoint",
+     "title": "Bilan final · Comprendre les LLM",
+     "emoji": "🏁",
+     "from": [
+      "l12a",
+      "l12b",
+      "l12c"
+     ]
+    }
+   ]
+  }
+ ]
+}

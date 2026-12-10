@@ -1,0 +1,2707 @@
+{
+ "eras": [
+  {
+   "name": "Roma antica",
+   "years": "753 av. J.-C. – 476",
+   "intro": "Selon la légende, Romulus fonde Rome en 753 av. J.-C. La petite cité devient une République (509 av. J.-C.), puis un Empire (27 av. J.-C.) qui domine toute la Méditerranée. En 476, le dernier empereur d'Occident est déposé : c'est la fin de l'Antiquité."
+  },
+  {
+   "name": "Medioevo",
+   "years": "476 – 1350",
+   "intro": "L'Italie se morcelle : Ostrogoths, Byzantins, Lombards, Francs, Arabes et Normands se succèdent. Autour de l'an mil, les villes s'enrichissent : républiques maritimes (Venise, Gênes, Pise, Amalfi) et communes libres. Dante, Pétrarque et Boccace donnent naissance à la langue italienne."
+  },
+  {
+   "name": "Rinascimento",
+   "years": "1350 – 1600",
+   "intro": "Florence, Milan, Venise, Rome et de petites cours (Urbino, Ferrare, Mantoue) rivalisent de beauté. Artistes et savants redécouvrent l'Antiquité et inventent la perspective et la banque moderne. Mais les guerres d'Italie (1494–1559) laissent la péninsule sous influence étrangère."
+  },
+  {
+   "name": "Barocco e Lumi",
+   "years": "1600 – 1815",
+   "intro": "Rome devient la capitale du baroque, Venise celle de la musique, et Galilée révolutionne la science. Au XVIIIe siècle, les Lumières italiennes réfléchissent à la justice. Napoléon redessine la carte et crée un Royaume d'Italie (1805)."
+  },
+  {
+   "name": "Risorgimento",
+   "years": "1815 – 1871",
+   "intro": "Après le congrès de Vienne (1815), l'Italie est de nouveau divisée. Patriotes (Mazzini, Garibaldi) et diplomates (Cavour) mènent l'unification : le royaume d'Italie est proclamé le 17 mars 1861, et Rome devient capitale en 1871."
+  },
+  {
+   "name": "Italia moderna",
+   "years": "1871 – aujourd'hui",
+   "intro": "Industrialisation au Nord, émigration massive depuis le Sud. Après la Première Guerre mondiale, Trente et Trieste rejoignent l'Italie. De 1922 à 1943, la dictature fasciste de Mussolini mène le pays à l'alliance avec l'Allemagne nazie et à la guerre. Libérée en 1945, l'Italie devient une République en 1946, puis membre fondateur de l'Europe (1957)."
+  }
+ ],
+ "map": [
+  "######################################",
+  "##############TT######################",
+  "############LTTTTT####################",
+  "###########LLTTTTVVFF#################",
+  "#######LLLL#LTTTTVVVFF################",
+  "#####PPL~LLLTTTTVVVFFF################",
+  "####PPP~LLLLLTTTVVVVFFF###############",
+  "#PPPPPPLLLLL~TVVVVVFFF################",
+  "##PPPPPPLLLLLLVVVVV....###############",
+  "#PPPPPPPLLLLLLLVVV....################",
+  "##PPPPPPLLMMMLLMMMV....#..############",
+  "#PPPPPPGGMMMMLMMMM........############",
+  "##PPPPPGGGMMMMMMMMM........###########",
+  "#PPPPPGGGGGMMMMMMM.........###########",
+  "###GGG....GGOOMMMMM.........##########",
+  "###GG......OOOOOMMR.........##########",
+  "####........OOOOOMRRR........#########",
+  "##..........OOOOORRRRR.......#########",
+  "#...........OOOOOUUURR..........######",
+  "............OOOOU~URRR...........#####",
+  ".........#...OOOOUUURRR............###",
+  ".............OOOZUUURAA............###",
+  ".......###.....OZ~UUUAAA.............#",
+  ".......##......ZZZUUAAAA..............",
+  ".......###.......ZZZAAAAAA............",
+  ".......##........ZZZZZAAAAABB.........",
+  ".......###........ZZZZZAAAABBB........",
+  "........#..........ZZZZAACBBB.........",
+  "....................ZZZCCCCBBBB.......",
+  "........D.............CCCCCBBSBB......",
+  ".......DDD..............CCCCSSSBBB....",
+  ".....DDDDD..............C.CSSSSSBBB...",
+  "......DDDD................CCSSSSS.BB..",
+  "......DDDD................CCSSSS..BBB.",
+  ".......DDD...................SSS....B.",
+  "......DDDD...................KK.......",
+  ".......DDD...................KKK......",
+  "......DDDD...................KKKK.....",
+  "......DDDD....................KKK.....",
+  "......DD......................KKK.....",
+  "..............................KK......",
+  ".............................KK.......",
+  ".............................KK.......",
+  "...................II....IIIKK........",
+  "...................IIIIIIIII..........",
+  "...................IIIIIIII...........",
+  ".....................IIIIII...........",
+  "......................IIIII...........",
+  "........................IIII..........",
+  ".........................II...........",
+  "......................................"
+ ],
+ "terrain": [
+  "mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+  "mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+  "mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+  "mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+  "mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+  "mmmmmmmmwmmmmmhmmmmmmmmmmmmmmmmmmmmmmm",
+  "ffffmppwppfpppfppfppfppfffffffffffffff",
+  "fmmpppppppppwpppppfpppffffffffffffffff",
+  "ffppfppppppppppppppssssfffffffffffffff",
+  "fpfpppppppppppppppssssffffffffffffffff",
+  "ffppfppppppppppppppssssfssffffffffffff",
+  "fpfppphhppppppppppssssssssffffffffffff",
+  "ffppfphmhhhhpppppppssssssssfffffffffff",
+  "fpppphmhmmmmhhhhppsssssssssfffffffffff",
+  "fffpfpssssmmmmmmhfpsssssssssffffffffff",
+  "ffffpsssssshhmmmhhpsssssssssffffffffff",
+  "ffffsssssssspphhmmhhfssssssssfffffffff",
+  "ffssssssssssfpphhmmhppsssssssfffffffff",
+  "fsssssssssssppfpphmmhpssssssssssffffff",
+  "ssssssssssssfpppfwmmhpsssssssssssfffff",
+  "sssssssssfssspfppfhhmhpssssssssssssfff",
+  "ssssssssssssspppfpphmhhssssssssssssfff",
+  "sssssssfffsssssppwpphmmhsssssssssssssf",
+  "sssssssffsssssspfppfhhmhssssssssssssss",
+  "sssssssfffsssssssfppphmmhpssssssssssss",
+  "sssssssffssssssssppfphmmhfpppsssssssss",
+  "sssssssfffsssssssspppfphmmhfppssssssss",
+  "ssssssssfssssssssssfppfhmmhppsssssssss",
+  "sssssssssssssssssssspfpphmmhppfsssssss",
+  "sssssssspsssssssssssssfphhmhhfppssssss",
+  "sssssssphfsssssssssssssshphmmhfpppssss",
+  "sssssphhppsssssssssssssspshmmhppfppsss",
+  "ssssssfphfssssssssssssssssphmmhfpsfpss",
+  "sssssshhppssssssssssssssssfhmmhpsspfps",
+  "sssssssphmsssssssssssssssssssmhfssssps",
+  "sssssshhppsssssssssssssssssssmhsssssss",
+  "sssssssphhsssssssssssssssssssmmhssssss",
+  "ssssssphppsssssssssssssssssssmhpfsssss",
+  "ssssssfphhssssssssssssssssssssmhpsssss",
+  "ssssssphsssssssssssssssssssssshpfsssss",
+  "ssssssssssssssssssssssssssssssmhssssss",
+  "sssssssssssssssssssssssssssssmhsssssss",
+  "sssssssssssssssssssssssssssssmhsssssss",
+  "sssssssssssssssssssphssssphhhhssssssss",
+  "sssssssssssssssssssfphhphhppssssssssss",
+  "sssssssssssssssssssphfphfpvsssssssssss",
+  "ssssssssssssssssssssshhpphpsssssssssss",
+  "ssssssssssssssssssssssphfphsssssssssss",
+  "ssssssssssssssssssssssssphfpssssssssss",
+  "sssssssssssssssssssssssssphsssssssssss",
+  "ssssssssssssssssssssssssssssssssssssss"
+ ],
+ "regions": {
+  "P": "Piemonte",
+  "L": "Lombardia",
+  "T": "Trentino-Alto Adige",
+  "V": "Veneto",
+  "F": "Friuli-Venezia Giulia",
+  "M": "Emilia-Romagna",
+  "G": "Liguria",
+  "O": "Toscana",
+  "R": "Marche",
+  "U": "Umbria",
+  "Z": "Lazio",
+  "A": "Abruzzo e Molise",
+  "C": "Campania",
+  "B": "Puglia",
+  "S": "Basilicata",
+  "K": "Calabria",
+  "I": "Sicilia",
+  "D": "Sardegna"
+ },
+ "items": [
+  {
+   "id": "roma",
+   "kind": "city",
+   "era": 0,
+   "name": "Roma",
+   "emoji": "🏛️",
+   "year": -753,
+   "yearLabel": "753 av. J.-C.",
+   "clue": "la cité fondée, selon la légende, par Romulus",
+   "text": "Selon la légende, Romulus trace l'enceinte de Rome sur le Palatin le 21 avril 753 av. J.-C. La « Ville éternelle » deviendra la capitale d'un empire, de la chrétienté, puis de l'Italie.",
+   "it": "Roma è stata fondata nel 753 avanti Cristo.",
+   "fr": "Rome a été fondée en 753 avant Jésus-Christ.",
+   "start": true,
+   "hex": [
+    25,
+    18
+   ]
+  },
+  {
+   "id": "romolo",
+   "kind": "leader",
+   "era": 0,
+   "name": "Romolo",
+   "emoji": "🐺",
+   "year": -753,
+   "yearLabel": "VIIIe s. av. J.-C.",
+   "clue": "le fondateur légendaire de Rome, allaité par une louve",
+   "text": "D'après la légende, Romulus et son jumeau Rémus furent allaités par une louve. Romulus devint le premier roi de Rome. C'est un mythe, mais il dit beaucoup de la fierté des Romains.",
+   "it": "Romolo e Remo erano gemelli.",
+   "fr": "Romulus et Rémus étaient jumeaux.",
+   "bonus": {
+    "res": "culture",
+    "pct": 10
+   },
+   "start": true
+  },
+  {
+   "id": "diritto",
+   "kind": "tech",
+   "era": 0,
+   "name": "Droit romain",
+   "emoji": "⚖️",
+   "year": -450,
+   "yearLabel": "451–450 av. J.-C.",
+   "clue": "les lois des Douze Tables, base du droit occidental",
+   "text": "Vers 450 av. J.-C., les Romains gravent leurs lois sur douze tables exposées au Forum. Le droit romain inspire encore le Code civil français et celui de nombreux pays.",
+   "it": "Il diritto romano è alla base di molte leggi moderne.",
+   "fr": "Le droit romain est à la base de nombreuses lois modernes."
+  },
+  {
+   "id": "strade",
+   "kind": "tech",
+   "era": 0,
+   "name": "Routes romaines",
+   "emoji": "🛣️",
+   "year": -312,
+   "yearLabel": "312 av. J.-C.",
+   "clue": "le réseau pavé qui reliait tout l'Empire, à commencer par la Via Appia",
+   "text": "En 312 av. J.-C., le censeur Appius Claudius fait construire la Via Appia vers le sud. À son apogée, l'Empire compte plus de 80 000 km de routes pavées.",
+   "it": "Tutte le strade portano a Roma.",
+   "fr": "Tous les chemins mènent à Rome."
+  },
+  {
+   "id": "acquedotti",
+   "kind": "tech",
+   "era": 0,
+   "name": "Aqueducs",
+   "emoji": "💧",
+   "year": -312,
+   "yearLabel": "312 av. J.-C.",
+   "clue": "les ouvrages qui amenaient l'eau des montagnes jusqu'aux villes",
+   "text": "Le premier aqueduc de Rome, l'Aqua Appia, date aussi de 312 av. J.-C. Grâce à une pente calculée avec une grande précision, onze aqueducs alimentaient fontaines, thermes et maisons.",
+   "it": "L'acquedotto portava l'acqua in città.",
+   "fr": "L'aqueduc amenait l'eau en ville."
+  },
+  {
+   "id": "calcestruzzo",
+   "kind": "tech",
+   "era": 0,
+   "name": "Béton romain",
+   "emoji": "🧱",
+   "year": -200,
+   "yearLabel": "IIe s. av. J.-C.",
+   "clue": "le mélange à base de cendre volcanique qui a permis le Panthéon",
+   "text": "Les Romains mélangent chaux et cendre volcanique (la pouzzolane) pour obtenir un béton qui durcit même sous l'eau. Certains ouvrages tiennent debout depuis 2 000 ans.",
+   "it": "Il Pantheon è fatto di calcestruzzo romano.",
+   "fr": "Le Panthéon est fait de béton romain.",
+   "requires": [
+    "acquedotti"
+   ]
+  },
+  {
+   "id": "legioni",
+   "kind": "tech",
+   "era": 0,
+   "name": "Légions",
+   "emoji": "🛡️",
+   "year": -107,
+   "yearLabel": "107 av. J.-C.",
+   "clue": "l'armée de métier réformée par le consul Marius",
+   "text": "En 107 av. J.-C., Marius ouvre l'armée aux citoyens pauvres et en fait une armée de métier. Disciplinées, les légions conquièrent la Gaule, l'Égypte et la Bretagne.",
+   "it": "I legionari camminavano per molti chilometri.",
+   "fr": "Les légionnaires marchaient pendant de nombreux kilomètres.",
+   "requires": [
+    "strade"
+   ]
+  },
+  {
+   "id": "napoli",
+   "kind": "city",
+   "era": 0,
+   "name": "Napoli",
+   "emoji": "🌋",
+   "year": -470,
+   "yearLabel": "Ve s. av. J.-C.",
+   "clue": "la « ville nouvelle » fondée par les Grecs au pied du Vésuve",
+   "text": "Des colons grecs fondent Neapolis, la « ville nouvelle », dans le golfe dominé par le Vésuve. Elle reste longtemps de culture grecque, même sous domination romaine.",
+   "it": "Napoli significa « città nuova ».",
+   "fr": "Naples signifie « ville nouvelle ».",
+   "hex": [
+    30,
+    24
+   ]
+  },
+  {
+   "id": "siracusa",
+   "kind": "city",
+   "era": 0,
+   "name": "Siracusa",
+   "emoji": "🏺",
+   "year": -734,
+   "yearLabel": "734 av. J.-C.",
+   "clue": "la grande cité grecque de Sicile, patrie d'Archimède",
+   "text": "Fondée par des colons de Corinthe en 734 av. J.-C., Syracuse devient l'une des plus puissantes villes du monde grec. Archimède y naît et y meurt lors du siège romain de 212 av. J.-C.",
+   "it": "Archimede è nato a Siracusa.",
+   "fr": "Archimède est né à Syracuse.",
+   "hex": [
+    48,
+    27
+   ]
+  },
+  {
+   "id": "bologna",
+   "kind": "city",
+   "era": 0,
+   "name": "Bologna",
+   "emoji": "🍝",
+   "year": -189,
+   "yearLabel": "189 av. J.-C.",
+   "clue": "Bononia, colonie romaine au cœur de la plaine du Pô",
+   "text": "Ancienne ville étrusque, elle devient la colonie romaine de Bononia en 189 av. J.-C., sur la Via Aemilia. Elle abritera la plus ancienne université d'Europe.",
+   "it": "Bologna si trova in Emilia-Romagna.",
+   "fr": "Bologne se trouve en Émilie-Romagne.",
+   "hex": [
+    13,
+    14
+   ]
+  },
+  {
+   "id": "firenze",
+   "kind": "city",
+   "era": 0,
+   "name": "Firenze",
+   "emoji": "⚜️",
+   "year": -59,
+   "yearLabel": "59 av. J.-C.",
+   "clue": "Florentia, colonie romaine fondée sur les rives de l'Arno",
+   "text": "Florentia est fondée vers 59 av. J.-C. pour des vétérans de César, sur les rives de l'Arno. Son nom évoque la floraison du printemps.",
+   "it": "Firenze è attraversata dall'Arno.",
+   "fr": "Florence est traversée par l'Arno.",
+   "hex": [
+    16,
+    15
+   ]
+  },
+  {
+   "id": "milano",
+   "kind": "city",
+   "era": 0,
+   "name": "Milano",
+   "emoji": "🏙️",
+   "year": -222,
+   "yearLabel": "222 av. J.-C.",
+   "clue": "Mediolanum, qui fut capitale de l'Empire romain d'Occident",
+   "text": "Conquise par Rome en 222 av. J.-C., Mediolanum est capitale de l'Empire d'Occident de 286 à 402. C'est là qu'est proclamé l'édit de Milan en 313.",
+   "it": "Milano è la capitale economica d'Italia.",
+   "fr": "Milan est la capitale économique de l'Italie.",
+   "hex": [
+    8,
+    8
+   ]
+  },
+  {
+   "id": "ravenna",
+   "kind": "city",
+   "era": 0,
+   "name": "Ravenna",
+   "emoji": "⚓",
+   "year": 402,
+   "yearLabel": "402",
+   "clue": "la ville qui fut la dernière capitale de l'Empire d'Occident",
+   "text": "En 402, l'empereur Honorius s'installe à Ravenne, protégée par les marais. Elle reste capitale jusqu'en 476, puis devient celle de Théodoric et des Byzantins.",
+   "it": "Ravenna è famosa per i suoi mosaici.",
+   "fr": "Ravenne est célèbre pour ses mosaïques.",
+   "hex": [
+    13,
+    17
+   ]
+  },
+  {
+   "id": "augusto",
+   "kind": "leader",
+   "era": 0,
+   "name": "Augusto",
+   "emoji": "👑",
+   "year": -27,
+   "yearLabel": "27 av. J.-C. – 14",
+   "clue": "le premier empereur romain, fils adoptif de César",
+   "text": "Octave, petit-neveu et fils adoptif de César, met fin aux guerres civiles et reçoit en 27 av. J.-C. le titre d'Auguste. Son règne ouvre deux siècles de paix relative, la Pax Romana.",
+   "it": "Augusto è stato il primo imperatore romano.",
+   "fr": "Auguste a été le premier empereur romain.",
+   "bonus": {
+    "res": "gems",
+    "pct": 15
+   }
+  },
+  {
+   "id": "costantino",
+   "kind": "leader",
+   "era": 0,
+   "name": "Costantino",
+   "emoji": "✝️",
+   "year": 313,
+   "yearLabel": "306–337",
+   "clue": "l'empereur qui accorde la liberté de culte aux chrétiens en 313",
+   "text": "En 313, Constantin et Licinius accordent la liberté de culte aux chrétiens. Constantin fonde ensuite une nouvelle capitale à l'Est : Constantinople.",
+   "it": "Costantino ha fondato Costantinopoli.",
+   "fr": "Constantin a fondé Constantinople.",
+   "bonus": {
+    "res": "science",
+    "pct": 15
+   }
+  },
+  {
+   "id": "foro",
+   "kind": "building",
+   "era": 0,
+   "name": "Forum romain",
+   "emoji": "🏛",
+   "year": -500,
+   "yearLabel": "VIe s. av. J.-C.",
+   "clue": "la grande place de la Rome antique, cœur de la vie politique",
+   "text": "Au pied du Palatin, le Forum réunit temples, tribunaux et le Sénat. On y vote, on y plaide, on y fait ses courses : c'est le cœur de la vie publique romaine.",
+   "it": "Il Foro era il centro della vita pubblica.",
+   "fr": "Le Forum était le centre de la vie publique.",
+   "city": "roma"
+  },
+  {
+   "id": "terme",
+   "kind": "building",
+   "era": 0,
+   "name": "Thermes de Caracalla",
+   "emoji": "🛁",
+   "year": 216,
+   "yearLabel": "216",
+   "clue": "d'immenses bains publics de Rome, avec bassins chauds et froids",
+   "text": "Inaugurés en 216, ces thermes accueillaient plus de 1 500 baigneurs à la fois : bains chauds, tièdes et froids, gymnases et bibliothèques.",
+   "it": "Le terme erano bagni pubblici.",
+   "fr": "Les thermes étaient des bains publics.",
+   "city": "roma",
+   "requires": [
+    "acquedotti"
+   ]
+  },
+  {
+   "id": "teatro_greco",
+   "kind": "building",
+   "era": 0,
+   "name": "Théâtre grec de Syracuse",
+   "emoji": "🎭",
+   "year": -450,
+   "yearLabel": "Ve s. av. J.-C.",
+   "clue": "un théâtre taillé dans la roche où l'on joue encore des tragédies",
+   "text": "Creusé dans la colline, il pouvait accueillir environ 15 000 spectateurs. Chaque printemps, on y joue encore des tragédies grecques.",
+   "it": "Nel teatro greco si recitano ancora le tragedie.",
+   "fr": "Au théâtre grec, on joue encore des tragédies.",
+   "city": "siracusa"
+  },
+  {
+   "id": "colosseo",
+   "kind": "wonder",
+   "era": 0,
+   "name": "Colisée",
+   "emoji": "🏟️",
+   "year": 80,
+   "yearLabel": "80",
+   "clue": "l'amphithéâtre flavien, inauguré par l'empereur Titus",
+   "text": "Commencé sous Vespasien et inauguré par Titus en 80, l'amphithéâtre accueillait environ 50 000 spectateurs pour des combats de gladiateurs et des chasses.",
+   "it": "Il Colosseo poteva ospitare cinquantamila spettatori.",
+   "fr": "Le Colisée pouvait accueillir cinquante mille spectateurs.",
+   "city": "roma",
+   "requires": [
+    "calcestruzzo"
+   ]
+  },
+  {
+   "id": "pantheon",
+   "kind": "wonder",
+   "era": 0,
+   "name": "Panthéon",
+   "emoji": "🔆",
+   "year": 125,
+   "yearLabel": "vers 125",
+   "clue": "le temple à coupole percée d'un oculus, rebâti sous Hadrien",
+   "text": "Reconstruit sous Hadrien vers 125, il possède la plus grande coupole en béton non armé du monde, percée d'un oculus de 9 mètres. C'est aujourd'hui une église.",
+   "it": "La cupola del Pantheon ha un grande buco.",
+   "fr": "La coupole du Panthéon a un grand trou.",
+   "city": "roma",
+   "requires": [
+    "calcestruzzo"
+   ]
+  },
+  {
+   "id": "eneide",
+   "kind": "art",
+   "era": 0,
+   "name": "L'Énéide",
+   "emoji": "📜",
+   "year": -19,
+   "yearLabel": "29–19 av. J.-C.",
+   "clue": "l'épopée de Virgile sur les origines troyennes de Rome",
+   "text": "Virgile y raconte la fuite du Troyen Énée jusqu'en Italie, ancêtre légendaire des Romains. Dante choisira Virgile comme guide dans la Divine Comédie.",
+   "it": "Virgilio ha scritto l'Eneide.",
+   "fr": "Virgile a écrit l'Énéide.",
+   "city": "roma"
+  },
+  {
+   "id": "pompei",
+   "kind": "art",
+   "era": 0,
+   "name": "Fresques de Pompéi",
+   "emoji": "🖼️",
+   "year": 79,
+   "yearLabel": "79",
+   "clue": "des peintures préservées par l'éruption du Vésuve",
+   "text": "En 79, l'éruption du Vésuve ensevelit Pompéi et Herculanum sous les cendres. Redécouvertes au XVIIIe siècle, leurs fresques montrent la vie quotidienne des Romains.",
+   "it": "Il Vesuvio ha distrutto Pompei.",
+   "fr": "Le Vésuve a détruit Pompéi.",
+   "city": "napoli"
+  },
+  {
+   "id": "teodorico",
+   "kind": "leader",
+   "era": 1,
+   "name": "Teodorico",
+   "emoji": "🗡️",
+   "year": 493,
+   "yearLabel": "493–526",
+   "clue": "le roi des Ostrogoths qui gouverne l'Italie depuis Ravenne",
+   "text": "Roi des Ostrogoths, Théodoric règne sur l'Italie de 493 à 526 depuis Ravenne. Il respecte les institutions romaines et fait bâtir de magnifiques églises.",
+   "it": "Teodorico era il re degli Ostrogoti.",
+   "fr": "Théodoric était le roi des Ostrogoths.",
+   "bonus": {
+    "res": "culture",
+    "pct": 15
+   }
+  },
+  {
+   "id": "carlo_magno",
+   "kind": "leader",
+   "era": 1,
+   "name": "Carlo Magno",
+   "emoji": "👑",
+   "year": 800,
+   "yearLabel": "800",
+   "clue": "le roi franc couronné empereur à Rome le jour de Noël 800",
+   "text": "Roi des Francs, Charlemagne conquiert le royaume lombard en 774. Le pape Léon III le couronne empereur à Saint-Pierre de Rome le 25 décembre 800.",
+   "it": "Carlo Magno è stato incoronato a Roma.",
+   "fr": "Charlemagne a été couronné à Rome.",
+   "bonus": {
+    "res": "gems",
+    "pct": 15
+   }
+  },
+  {
+   "id": "federico",
+   "kind": "leader",
+   "era": 1,
+   "name": "Federico II",
+   "emoji": "🦅",
+   "year": 1220,
+   "yearLabel": "1194–1250",
+   "clue": "l'empereur dont la cour de Palerme mêle cultures latine, grecque et arabe",
+   "text": "Empereur et roi de Sicile, Frédéric II fait de Palerme un carrefour des savoirs. À sa cour, l'école sicilienne écrit les premiers poèmes en langue italienne.",
+   "it": "Federico II parlava molte lingue.",
+   "fr": "Frédéric II parlait de nombreuses langues.",
+   "bonus": {
+    "res": "science",
+    "pct": 18
+   }
+  },
+  {
+   "id": "dandolo",
+   "kind": "leader",
+   "era": 1,
+   "name": "Enrico Dandolo",
+   "emoji": "⛵",
+   "year": 1204,
+   "yearLabel": "doge 1192–1205",
+   "clue": "le vieux doge de Venise qui mène la quatrième croisade à Constantinople",
+   "text": "Doge de Venise déjà très âgé, Enrico Dandolo mène la flotte de la quatrième croisade qui prend Constantinople en 1204. Venise en tire un immense empire commercial.",
+   "it": "Il doge governava Venezia.",
+   "fr": "Le doge gouvernait Venise.",
+   "bonus": {
+    "res": "gems",
+    "pct": 18
+   }
+  },
+  {
+   "id": "venezia",
+   "kind": "city",
+   "era": 1,
+   "name": "Venezia",
+   "emoji": "🚣",
+   "year": 421,
+   "yearLabel": "421 (tradition)",
+   "clue": "la ville bâtie sur une lagune, devenue la Sérénissime République",
+   "text": "Fuyant les invasions, des habitants se réfugient sur les îlots de la lagune ; la tradition fixe la fondation de Venise au 25 mars 421. Elle devient une puissante république marchande.",
+   "it": "A Venezia si va in gondola.",
+   "fr": "À Venise, on se déplace en gondole.",
+   "hex": [
+    8,
+    18
+   ]
+  },
+  {
+   "id": "genova",
+   "kind": "city",
+   "era": 1,
+   "name": "Genova",
+   "emoji": "⛴️",
+   "year": 1100,
+   "yearLabel": "XIe–XIIe s.",
+   "clue": "« la Superbe », république maritime rivale de Venise",
+   "text": "Ses marins et banquiers dominent la Méditerranée occidentale et la mer Noire. Gênes, surnommée « la Superbe », est la patrie de Christophe Colomb.",
+   "it": "Genova è un grande porto.",
+   "fr": "Gênes est un grand port.",
+   "hex": [
+    13,
+    7
+   ]
+  },
+  {
+   "id": "pisa",
+   "kind": "city",
+   "era": 1,
+   "name": "Pisa",
+   "emoji": "🚢",
+   "year": 1063,
+   "yearLabel": "XIe s.",
+   "clue": "république maritime de Toscane, célèbre pour sa place des Miracles",
+   "text": "Au XIe siècle, Pise est une puissance navale. Avec ses richesses, elle bâtit la place des Miracles : cathédrale, baptistère et campanile.",
+   "it": "Pisa era una repubblica marinara.",
+   "fr": "Pise était une république maritime.",
+   "hex": [
+    16,
+    12
+   ]
+  },
+  {
+   "id": "amalfi",
+   "kind": "city",
+   "era": 1,
+   "name": "Amalfi",
+   "emoji": "🍋",
+   "year": 900,
+   "yearLabel": "IXe–XIe s.",
+   "clue": "la plus ancienne des républiques maritimes, sur la côte de Campanie",
+   "text": "Accrochée aux falaises, Amalfi commerce avec Byzance et le monde arabe. Ses Tables amalfitaines forment l'un des premiers codes de droit maritime.",
+   "it": "Amalfi è famosa per i limoni.",
+   "fr": "Amalfi est célèbre pour ses citrons.",
+   "hex": [
+    31,
+    24
+   ]
+  },
+  {
+   "id": "palermo",
+   "kind": "city",
+   "era": 1,
+   "name": "Palermo",
+   "emoji": "🕌",
+   "year": 831,
+   "yearLabel": "831",
+   "clue": "la ville devenue capitale arabe puis normande de la Sicile",
+   "text": "Conquise par les Arabes en 831, Palerme devient l'une des plus grandes villes d'Europe. Les Normands en font en 1130 la capitale du royaume de Sicile.",
+   "it": "Palermo è il capoluogo della Sicilia.",
+   "fr": "Palerme est le chef-lieu de la Sicile.",
+   "hex": [
+    43,
+    20
+   ]
+  },
+  {
+   "id": "siena",
+   "kind": "city",
+   "era": 1,
+   "name": "Siena",
+   "emoji": "🏇",
+   "year": 1125,
+   "yearLabel": "XIIe s.",
+   "clue": "la commune toscane du Palio, rivale de Florence",
+   "text": "Commune libre et riche place bancaire, Sienne rivalise avec Florence. Son Palio, course de chevaux entre quartiers, se court encore chaque été sur la Piazza del Campo.",
+   "it": "Il Palio di Siena è una corsa di cavalli.",
+   "fr": "Le Palio de Sienne est une course de chevaux.",
+   "hex": [
+    18,
+    15
+   ]
+  },
+  {
+   "id": "assisi",
+   "kind": "city",
+   "era": 1,
+   "name": "Assisi",
+   "emoji": "🕊️",
+   "year": 1182,
+   "yearLabel": "XIIe s.",
+   "clue": "la ville d'Ombrie de saint François et de sainte Claire",
+   "text": "Petite ville d'Ombrie, Assise est la patrie de saint François et de sainte Claire. La basilique Saint-François est commencée en 1228, deux ans après la mort du saint.",
+   "it": "San Francesco è nato ad Assisi.",
+   "fr": "Saint François est né à Assise.",
+   "hex": [
+    20,
+    19
+   ]
+  },
+  {
+   "id": "bari",
+   "kind": "city",
+   "era": 1,
+   "name": "Bari",
+   "emoji": "⛪",
+   "year": 1087,
+   "yearLabel": "1087",
+   "clue": "le port des Pouilles où reposent les reliques de saint Nicolas",
+   "text": "En 1087, des marins de Bari ramènent de Myre les reliques de saint Nicolas. La basilique construite pour elles fait de Bari un grand lieu de pèlerinage.",
+   "it": "San Nicola è il patrono di Bari.",
+   "fr": "Saint Nicolas est le patron de Bari.",
+   "hex": [
+    29,
+    31
+   ]
+  },
+  {
+   "id": "aquila",
+   "kind": "city",
+   "era": 1,
+   "name": "L'Aquila",
+   "emoji": "⛰️",
+   "year": 1254,
+   "yearLabel": "XIIIe s.",
+   "clue": "la ville des Abruzzes fondée au XIIIe siècle au pied du Gran Sasso",
+   "text": "Fondée au milieu du XIIIe siècle par le regroupement de villages, L'Aquila s'enrichit grâce au commerce de la laine, au pied du Gran Sasso.",
+   "it": "L'Aquila si trova in Abruzzo.",
+   "fr": "L'Aquila se trouve dans les Abruzzes.",
+   "hex": [
+    23,
+    21
+   ]
+  },
+  {
+   "id": "monachesimo",
+   "kind": "tech",
+   "era": 1,
+   "name": "Règle de saint Benoît",
+   "emoji": "📿",
+   "year": 529,
+   "yearLabel": "vers 529",
+   "clue": "« Ora et labora » : la règle des moines du Mont-Cassin",
+   "text": "Vers 529, Benoît de Nursie fonde l'abbaye du Mont-Cassin et rédige une règle : prière, travail et étude. Les moines copistes sauvent une grande partie des textes antiques.",
+   "it": "I monaci copiavano i libri.",
+   "fr": "Les moines copiaient les livres."
+  },
+  {
+   "id": "universita",
+   "kind": "tech",
+   "era": 1,
+   "name": "Université",
+   "emoji": "🎓",
+   "year": 1088,
+   "yearLabel": "1088",
+   "clue": "l'institution née à Bologne, la plus ancienne du monde occidental",
+   "text": "L'université de Bologne, traditionnellement datée de 1088, naît d'associations d'étudiants en droit. Elle est considérée comme la plus ancienne du monde occidental.",
+   "it": "L'università di Bologna è la più antica d'Europa.",
+   "fr": "L'université de Bologne est la plus ancienne d'Europe.",
+   "requires": [
+    "monachesimo"
+   ]
+  },
+  {
+   "id": "numeri_arabi",
+   "kind": "tech",
+   "era": 1,
+   "name": "Chiffres arabes",
+   "emoji": "🔢",
+   "year": 1202,
+   "yearLabel": "1202",
+   "clue": "les chiffres de 0 à 9 popularisés par Fibonacci",
+   "text": "Dans son Liber abaci (1202), le Pisan Leonardo Fibonacci fait connaître aux marchands européens les chiffres indo-arabes et le zéro, bien plus pratiques que les chiffres romains.",
+   "it": "Fibonacci era un matematico di Pisa.",
+   "fr": "Fibonacci était un mathématicien de Pise."
+  },
+  {
+   "id": "bussola",
+   "kind": "tech",
+   "era": 1,
+   "name": "Boussole marine",
+   "emoji": "🧭",
+   "year": 1250,
+   "yearLabel": "XIIIe s.",
+   "clue": "l'aiguille aimantée qui guide les navires des républiques maritimes",
+   "text": "Venue de Chine, la boussole se perfectionne en Méditerranée. Une tradition l'attribue à un Amalfitain, Flavio Gioia, mais c'est sans doute une légende.",
+   "it": "La bussola indica il nord.",
+   "fr": "La boussole indique le nord."
+  },
+  {
+   "id": "lettera_cambio",
+   "kind": "tech",
+   "era": 1,
+   "name": "Lettre de change",
+   "emoji": "📃",
+   "year": 1260,
+   "yearLabel": "XIIIe s.",
+   "clue": "le papier qui permet de payer à distance sans transporter d'or",
+   "text": "Les marchands italiens inventent un document qui permet de déposer de l'argent dans une ville et de le retirer dans une autre : l'ancêtre du chèque et de la banque internationale.",
+   "it": "I mercanti usavano la lettera di cambio.",
+   "fr": "Les marchands utilisaient la lettre de change.",
+   "requires": [
+    "numeri_arabi"
+   ]
+  },
+  {
+   "id": "montecassino",
+   "kind": "building",
+   "era": 1,
+   "name": "Abbaye du Mont-Cassin",
+   "emoji": "🔔",
+   "year": 529,
+   "yearLabel": "529",
+   "clue": "l'abbaye fondée par saint Benoît entre Rome et Naples",
+   "text": "Fondée par saint Benoît sur une colline entre Rome et Naples, l'abbaye a été détruite et reconstruite plusieurs fois, la dernière après les bombardements de 1944.",
+   "it": "L'abbazia si trova su una collina.",
+   "fr": "L'abbaye se trouve sur une colline.",
+   "city": "roma",
+   "requires": [
+    "monachesimo"
+   ]
+  },
+  {
+   "id": "arsenale",
+   "kind": "building",
+   "era": 1,
+   "name": "Arsenal de Venise",
+   "emoji": "🛠️",
+   "year": 1104,
+   "yearLabel": "vers 1104",
+   "clue": "le chantier naval capable d'assembler une galère en une journée",
+   "text": "Fondé vers 1104, l'Arsenal devient le plus grand complexe industriel d'Europe : à son apogée, il pouvait assembler une galère en une journée.",
+   "it": "All'Arsenale si costruivano le navi.",
+   "fr": "À l'Arsenal, on construisait les navires.",
+   "city": "venezia"
+  },
+  {
+   "id": "cappella_palatina",
+   "kind": "building",
+   "era": 1,
+   "name": "Chapelle Palatine",
+   "emoji": "✨",
+   "year": 1140,
+   "yearLabel": "1132–1140",
+   "clue": "la chapelle des rois normands, entre mosaïques byzantines et plafond arabe",
+   "text": "Construite pour le roi Roger II, elle associe mosaïques byzantines dorées et plafond de bois peint à la manière arabe : le symbole d'une Sicile multiculturelle.",
+   "it": "La Cappella Palatina è piena di mosaici d'oro.",
+   "fr": "La Chapelle Palatine est pleine de mosaïques d'or.",
+   "city": "palermo"
+  },
+  {
+   "id": "san_marco",
+   "kind": "wonder",
+   "era": 1,
+   "name": "Basilique Saint-Marc",
+   "emoji": "🦁",
+   "year": 1094,
+   "yearLabel": "1094",
+   "clue": "l'église aux coupoles qui abrite les reliques de l'évangéliste patron de Venise",
+   "text": "Consacrée en 1094, la basilique abrite les reliques de saint Marc, rapportées d'Alexandrie en 828. Ses mosaïques d'or et ses coupoles rappellent Byzance.",
+   "it": "Il leone è il simbolo di Venezia.",
+   "fr": "Le lion est le symbole de Venise.",
+   "city": "venezia"
+  },
+  {
+   "id": "torre_pisa",
+   "kind": "wonder",
+   "era": 1,
+   "name": "Tour de Pise",
+   "emoji": "🗼",
+   "year": 1173,
+   "yearLabel": "1173–1372",
+   "clue": "le campanile qui s'est mis à pencher pendant sa construction",
+   "text": "Commencé en 1173, le campanile se met à pencher dès le troisième étage à cause d'un sol trop mou. Il faudra deux siècles pour l'achever ; des travaux l'ont stabilisé vers 2000.",
+   "it": "La torre di Pisa è pendente.",
+   "fr": "La tour de Pise est penchée.",
+   "city": "pisa"
+  },
+  {
+   "id": "mosaici",
+   "kind": "art",
+   "era": 1,
+   "name": "Mosaïques de San Vitale",
+   "emoji": "💠",
+   "year": 547,
+   "yearLabel": "547",
+   "clue": "les mosaïques byzantines de Justinien et Théodora à Ravenne",
+   "text": "Consacrée en 547, la basilique San Vitale de Ravenne montre l'empereur Justinien et l'impératrice Théodora en mosaïques étincelantes, chef-d'œuvre de l'art byzantin.",
+   "it": "I mosaici sono fatti di piccole pietre colorate.",
+   "fr": "Les mosaïques sont faites de petites pierres colorées.",
+   "city": "ravenna"
+  },
+  {
+   "id": "cantico",
+   "kind": "art",
+   "era": 1,
+   "name": "Cantique des créatures",
+   "emoji": "☀️",
+   "year": 1225,
+   "yearLabel": "vers 1225",
+   "clue": "la prière de saint François qui loue « frère Soleil » et « sœur Lune »",
+   "text": "Composé vers 1225 en dialecte ombrien, c'est l'un des premiers grands textes de la littérature italienne. François y loue Dieu pour toutes les créatures.",
+   "it": "Laudato si', mi' Signore.",
+   "fr": "Loué sois-tu, mon Seigneur.",
+   "city": "assisi"
+  },
+  {
+   "id": "commedia",
+   "kind": "art",
+   "era": 1,
+   "name": "La Divine Comédie",
+   "emoji": "🔥",
+   "year": 1320,
+   "yearLabel": "vers 1304–1321",
+   "clue": "le voyage de Dante en Enfer, au Purgatoire et au Paradis",
+   "text": "Exilé de Florence, Dante écrit en toscan, et non en latin, le récit de son voyage dans l'au-delà, guidé par Virgile puis par Béatrice. Ce poème fonde la langue italienne.",
+   "it": "Dante ha scritto in volgare, non in latino.",
+   "fr": "Dante a écrit en langue vulgaire, pas en latin.",
+   "city": "firenze"
+  },
+  {
+   "id": "cosimo",
+   "kind": "leader",
+   "era": 2,
+   "name": "Cosimo de' Medici",
+   "emoji": "💰",
+   "year": 1434,
+   "yearLabel": "1389–1464",
+   "clue": "le banquier qui dirige Florence dans l'ombre et protège les artistes",
+   "text": "Banquier le plus riche d'Europe, Côme l'Ancien gouverne Florence à partir de 1434 sans titre officiel. Il finance Brunelleschi et Donatello.",
+   "it": "I Medici erano una famiglia di banchieri.",
+   "fr": "Les Médicis étaient une famille de banquiers.",
+   "bonus": {
+    "res": "gems",
+    "pct": 20
+   }
+  },
+  {
+   "id": "lorenzo",
+   "kind": "leader",
+   "era": 2,
+   "name": "Lorenzo il Magnifico",
+   "emoji": "🌹",
+   "year": 1469,
+   "yearLabel": "1449–1492",
+   "clue": "le Médicis poète, mécène de Botticelli et du jeune Michel-Ange",
+   "text": "Petit-fils de Côme, Laurent dirige Florence de 1469 à 1492. Diplomate et poète, il accueille le jeune Michel-Ange dans son palais.",
+   "it": "Lorenzo de' Medici era chiamato il Magnifico.",
+   "fr": "Laurent de Médicis était appelé le Magnifique.",
+   "bonus": {
+    "res": "culture",
+    "pct": 20
+   }
+  },
+  {
+   "id": "ludovico",
+   "kind": "leader",
+   "era": 2,
+   "name": "Ludovico il Moro",
+   "emoji": "🖤",
+   "year": 1494,
+   "yearLabel": "1452–1508",
+   "clue": "le duc de Milan qui emploie Léonard de Vinci pendant près de vingt ans",
+   "text": "Duc de Milan, Ludovic Sforza fait de sa cour l'une des plus brillantes d'Europe. Il commande à Léonard de Vinci La Cène et un immense cheval de bronze, jamais fondu.",
+   "it": "Leonardo ha lavorato a Milano per Ludovico il Moro.",
+   "fr": "Léonard a travaillé à Milan pour Ludovic le More.",
+   "bonus": {
+    "res": "science",
+    "pct": 20
+   }
+  },
+  {
+   "id": "giulio2",
+   "kind": "leader",
+   "era": 2,
+   "name": "Papa Giulio II",
+   "emoji": "🗝️",
+   "year": 1503,
+   "yearLabel": "pape 1503–1513",
+   "clue": "le « pape guerrier » qui lance la nouvelle basilique Saint-Pierre",
+   "text": "Pape de 1503 à 1513, Jules II mène lui-même ses armées. Grand mécène, il commande la voûte de la Sixtine à Michel-Ange et les Chambres du Vatican à Raphaël.",
+   "it": "Giulio II era chiamato il papa guerriero.",
+   "fr": "Jules II était surnommé le pape guerrier.",
+   "bonus": {
+    "res": "culture",
+    "pct": 20
+   }
+  },
+  {
+   "id": "urbino",
+   "kind": "city",
+   "era": 2,
+   "name": "Urbino",
+   "emoji": "🏯",
+   "year": 1444,
+   "yearLabel": "XVe s.",
+   "clue": "la cour humaniste idéale du duc Federico da Montefeltro",
+   "text": "Sous le duc Federico da Montefeltro (1444–1482), Urbino devient un modèle de cour humaniste. Raphaël y naît en 1483.",
+   "it": "Raffaello è nato a Urbino.",
+   "fr": "Raphaël est né à Urbino.",
+   "hex": [
+    16,
+    19
+   ]
+  },
+  {
+   "id": "ferrara",
+   "kind": "city",
+   "era": 2,
+   "name": "Ferrara",
+   "emoji": "🌳",
+   "year": 1492,
+   "yearLabel": "XVe s.",
+   "clue": "la cité des Este, au plan d'urbanisme considéré comme le premier moderne d'Europe",
+   "text": "Les ducs d'Este agrandissent Ferrare selon un plan géométrique, l'« Addizione Erculea » (1492), souvent cité comme le premier urbanisme moderne d'Europe.",
+   "it": "Ferrara era la città degli Estensi.",
+   "fr": "Ferrare était la ville des Este.",
+   "hex": [
+    11,
+    15
+   ]
+  },
+  {
+   "id": "mantova",
+   "kind": "city",
+   "era": 2,
+   "name": "Mantova",
+   "emoji": "🦢",
+   "year": 1460,
+   "yearLabel": "XVe s.",
+   "clue": "la cité des Gonzague, entourée de lacs",
+   "text": "Les Gonzague y règnent près de quatre siècles. Mantegna peint pour eux la Chambre des Époux, et Monteverdi y crée en 1607 l'un des premiers opéras.",
+   "it": "Mantova è circondata da laghi.",
+   "fr": "Mantoue est entourée de lacs.",
+   "hex": [
+    10,
+    13
+   ]
+  },
+  {
+   "id": "prospettiva",
+   "kind": "tech",
+   "era": 2,
+   "name": "Perspective",
+   "emoji": "📐",
+   "year": 1415,
+   "yearLabel": "vers 1415",
+   "clue": "la technique de dessin, démontrée par Brunelleschi, qui donne l'illusion de la profondeur",
+   "text": "Vers 1415, Brunelleschi démontre à Florence les règles de la perspective linéaire. Alberti les explique dans De pictura (1435) : le tableau devient une « fenêtre ouverte ».",
+   "it": "La prospettiva dà profondità al disegno.",
+   "fr": "La perspective donne de la profondeur au dessin."
+  },
+  {
+   "id": "banca",
+   "kind": "tech",
+   "era": 2,
+   "name": "Banque moderne",
+   "emoji": "🏦",
+   "year": 1397,
+   "yearLabel": "1397",
+   "clue": "le réseau de filiales créé par la banque des Médicis",
+   "text": "Fondée en 1397, la banque des Médicis ouvre des filiales à Rome, Venise, Genève, Bruges ou Londres. Le mot « banque » vient de l'italien banco, le comptoir du changeur.",
+   "it": "La parola « banca » viene dall'italiano.",
+   "fr": "Le mot « banque » vient de l'italien.",
+   "requires": [
+    "lettera_cambio"
+   ]
+  },
+  {
+   "id": "stampa",
+   "kind": "tech",
+   "era": 2,
+   "name": "Imprimerie",
+   "emoji": "🖨️",
+   "year": 1465,
+   "yearLabel": "1465",
+   "clue": "la technique qui fait de Venise, avec Alde Manuce, la capitale du livre",
+   "text": "Les premiers livres imprimés en Italie sortent en 1465 de l'abbaye de Subiaco. À Venise, Alde Manuce lance vers 1500 les livres de petit format et les caractères italiques.",
+   "it": "Aldo Manuzio stampava libri a Venezia.",
+   "fr": "Alde Manuce imprimait des livres à Venise.",
+   "requires": [
+    "universita"
+   ]
+  },
+  {
+   "id": "partita_doppia",
+   "kind": "tech",
+   "era": 2,
+   "name": "Comptabilité en partie double",
+   "emoji": "📒",
+   "year": 1494,
+   "yearLabel": "1494",
+   "clue": "la méthode décrite par Luca Pacioli, toujours utilisée aujourd'hui",
+   "text": "En 1494, le moine mathématicien Luca Pacioli décrit la méthode des marchands vénitiens : chaque opération est inscrite deux fois, au débit et au crédit.",
+   "it": "Luca Pacioli era amico di Leonardo.",
+   "fr": "Luca Pacioli était l'ami de Léonard.",
+   "requires": [
+    "banca"
+   ]
+  },
+  {
+   "id": "navigazione",
+   "kind": "tech",
+   "era": 2,
+   "name": "Grandes découvertes",
+   "emoji": "🌎",
+   "year": 1492,
+   "yearLabel": "1492",
+   "clue": "les voyages de Colomb et de Vespucci vers un « Nouveau Monde »",
+   "text": "Le Génois Christophe Colomb atteint les Amériques en 1492 pour l'Espagne. Le Florentin Amerigo Vespucci comprend qu'il s'agit d'un nouveau continent, qui portera son prénom.",
+   "it": "L'America prende il nome da Amerigo Vespucci.",
+   "fr": "L'Amérique tire son nom d'Amerigo Vespucci.",
+   "requires": [
+    "bussola"
+   ]
+  },
+  {
+   "id": "palazzo_ducale",
+   "kind": "building",
+   "era": 2,
+   "name": "Palais ducal d'Urbino",
+   "emoji": "🪟",
+   "year": 1454,
+   "yearLabel": "1454–1482",
+   "clue": "le palais du duc de Montefeltro et son studiolo en marqueterie",
+   "text": "Le duc Federico fait construire un palais aux tours élancées, dont le studiolo est entièrement couvert de marqueterie en trompe-l'œil.",
+   "it": "Il palazzo ducale si trova a Urbino.",
+   "fr": "Le palais ducal se trouve à Urbino.",
+   "city": "urbino"
+  },
+  {
+   "id": "castello",
+   "kind": "building",
+   "era": 2,
+   "name": "Château des Sforza",
+   "emoji": "🏰",
+   "year": 1450,
+   "yearLabel": "1450",
+   "clue": "la forteresse des ducs de Milan",
+   "text": "Francesco Sforza fait reconstruire en 1450 la forteresse des Visconti. Léonard de Vinci en décore une salle de branchages entrelacés.",
+   "it": "Il Castello Sforzesco è a Milano.",
+   "fr": "Le château des Sforza est à Milan.",
+   "city": "milano"
+  },
+  {
+   "id": "uffizi",
+   "kind": "building",
+   "era": 2,
+   "name": "Galerie des Offices",
+   "emoji": "🗃️",
+   "year": 1581,
+   "yearLabel": "1560–1581",
+   "clue": "les bureaux des Médicis devenus l'un des grands musées du monde",
+   "text": "Vasari construit pour Côme Ier des bureaux, les « uffizi ». Les Médicis y exposent leurs collections : c'est aujourd'hui l'un des musées les plus visités au monde.",
+   "it": "Agli Uffizi ci sono molti quadri famosi.",
+   "fr": "Aux Offices, il y a beaucoup de tableaux célèbres.",
+   "city": "firenze"
+  },
+  {
+   "id": "cupola",
+   "kind": "wonder",
+   "era": 2,
+   "name": "Coupole de Brunelleschi",
+   "emoji": "🔴",
+   "year": 1436,
+   "yearLabel": "1420–1436",
+   "clue": "le dôme de la cathédrale de Florence, construit sans cintre en bois",
+   "text": "Personne ne savait couvrir l'immense croisée de Santa Maria del Fiore. Brunelleschi invente une double coupole en briques montée sans cintre : la cathédrale est consacrée le 25 mars 1436.",
+   "it": "La cupola del Duomo è di Brunelleschi.",
+   "fr": "La coupole du Duomo est de Brunelleschi.",
+   "city": "firenze",
+   "requires": [
+    "prospettiva"
+   ]
+  },
+  {
+   "id": "san_pietro",
+   "kind": "wonder",
+   "era": 2,
+   "name": "Basilique Saint-Pierre",
+   "emoji": "⛪",
+   "year": 1506,
+   "yearLabel": "1506–1626",
+   "clue": "la plus grande église du monde, dont Michel-Ange dessine la coupole",
+   "text": "Jules II pose la première pierre le 18 avril 1506. Bramante, Raphaël, Michel-Ange puis Maderno se succèdent : la basilique est consacrée en 1626.",
+   "it": "San Pietro si trova in Vaticano.",
+   "fr": "Saint-Pierre se trouve au Vatican.",
+   "city": "roma"
+  },
+  {
+   "id": "sistina",
+   "kind": "wonder",
+   "era": 2,
+   "name": "Voûte de la chapelle Sixtine",
+   "emoji": "🎨",
+   "year": 1512,
+   "yearLabel": "1508–1512",
+   "clue": "les fresques de la Création peintes par Michel-Ange au Vatican",
+   "text": "Pendant quatre ans, Michel-Ange peint plus de 500 m² de fresques : la Création d'Adam, le Déluge, les prophètes et les sibylles. Il y ajoutera le Jugement dernier (1536–1541).",
+   "it": "Michelangelo ha dipinto la Cappella Sistina.",
+   "fr": "Michel-Ange a peint la chapelle Sixtine.",
+   "city": "roma"
+  },
+  {
+   "id": "venere",
+   "kind": "art",
+   "era": 2,
+   "name": "La Naissance de Vénus",
+   "emoji": "🐚",
+   "year": 1485,
+   "yearLabel": "vers 1485",
+   "clue": "la déesse sortant des flots sur une coquille, peinte par Botticelli",
+   "text": "Peinte par Botticelli, la déesse de l'amour arrive sur le rivage portée par une conque. Le tableau est exposé aux Offices.",
+   "it": "Botticelli ha dipinto la Nascita di Venere.",
+   "fr": "Botticelli a peint La Naissance de Vénus.",
+   "city": "firenze"
+  },
+  {
+   "id": "cenacolo",
+   "kind": "art",
+   "era": 2,
+   "name": "La Cène",
+   "emoji": "🍷",
+   "year": 1498,
+   "yearLabel": "1495–1498",
+   "clue": "la fresque de Léonard dans le réfectoire de Santa Maria delle Grazie",
+   "text": "Léonard représente l'instant où Jésus annonce qu'un apôtre va le trahir. Peinte avec une technique expérimentale, l'œuvre s'est vite dégradée et a été restaurée plusieurs fois.",
+   "it": "L'Ultima Cena è a Milano.",
+   "fr": "La Cène est à Milan.",
+   "city": "milano"
+  },
+  {
+   "id": "david",
+   "kind": "art",
+   "era": 2,
+   "name": "Le David",
+   "emoji": "🗿",
+   "year": 1504,
+   "yearLabel": "1501–1504",
+   "clue": "le géant de marbre de Michel-Ange, symbole de la république florentine",
+   "text": "Taillé dans un bloc de marbre abandonné, ce géant de plus de 5 mètres est installé devant le Palazzo Vecchio le 8 septembre 1504. L'original est à la Galleria dell'Accademia.",
+   "it": "Il David è alto più di cinque metri.",
+   "fr": "Le David mesure plus de cinq mètres.",
+   "city": "firenze"
+  },
+  {
+   "id": "scuola_atene",
+   "kind": "art",
+   "era": 2,
+   "name": "L'École d'Athènes",
+   "emoji": "🧑‍🏫",
+   "year": 1511,
+   "yearLabel": "1509–1511",
+   "clue": "la fresque de Raphaël qui réunit Platon, Aristote et les philosophes",
+   "text": "Au Vatican, Raphaël réunit les grands penseurs grecs autour de Platon et Aristote. On dit qu'il a prêté à Platon les traits de Léonard et qu'il s'est peint dans un coin.",
+   "it": "Raffaello ha dipinto Platone e Aristotele.",
+   "fr": "Raphaël a peint Platon et Aristote.",
+   "city": "roma"
+  },
+  {
+   "id": "principe",
+   "kind": "art",
+   "era": 2,
+   "name": "Le Prince",
+   "emoji": "📕",
+   "year": 1513,
+   "yearLabel": "1513",
+   "clue": "le traité de Machiavel sur la conquête et la conservation du pouvoir",
+   "text": "Écarté du pouvoir, le Florentin Machiavel écrit en 1513 un petit traité très réaliste sur l'art de gouverner. Son nom a donné l'adjectif « machiavélique ».",
+   "it": "Machiavelli ha scritto Il Principe.",
+   "fr": "Machiavel a écrit Le Prince.",
+   "city": "firenze"
+  },
+  {
+   "id": "vittorio_amedeo",
+   "kind": "leader",
+   "era": 3,
+   "name": "Vittorio Amedeo II",
+   "emoji": "🏔️",
+   "year": 1713,
+   "yearLabel": "1666–1732",
+   "clue": "le duc de Savoie devenu roi de Sicile, puis de Sardaigne",
+   "text": "Grâce aux traités de 1713, le duc de Savoie obtient la couronne de Sicile, échangée en 1720 contre la Sardaigne. Sa dynastie, installée à Turin, unifiera l'Italie au XIXe siècle.",
+   "it": "I Savoia vivevano a Torino.",
+   "fr": "Les Savoie vivaient à Turin.",
+   "bonus": {
+    "res": "gems",
+    "pct": 22
+   }
+  },
+  {
+   "id": "carlo_borbone",
+   "kind": "leader",
+   "era": 3,
+   "name": "Carlo di Borbone",
+   "emoji": "🎖️",
+   "year": 1734,
+   "yearLabel": "1716–1788",
+   "clue": "le roi de Naples qui fait construire le palais de Caserte et le théâtre San Carlo",
+   "text": "Roi de Naples en 1734, Charles de Bourbon lance de grands chantiers : théâtre San Carlo, palais de Caserte, fouilles d'Herculanum et de Pompéi. Il devient roi d'Espagne en 1759.",
+   "it": "Carlo di Borbone ha fatto costruire la Reggia di Caserta.",
+   "fr": "Charles de Bourbon a fait construire le palais de Caserte.",
+   "bonus": {
+    "res": "culture",
+    "pct": 22
+   }
+  },
+  {
+   "id": "napoleone",
+   "kind": "leader",
+   "era": 3,
+   "name": "Napoleone",
+   "emoji": "🐎",
+   "year": 1805,
+   "yearLabel": "roi d'Italie 1805–1814",
+   "clue": "l'empereur des Français couronné roi d'Italie à Milan",
+   "text": "Le 26 mai 1805, Napoléon se couronne roi d'Italie dans la cathédrale de Milan. Son royaume reprend le drapeau vert-blanc-rouge né en 1797, futur drapeau de l'Italie unie.",
+   "it": "Il tricolore italiano è verde, bianco e rosso.",
+   "fr": "Le drapeau italien est vert, blanc et rouge.",
+   "bonus": {
+    "res": "science",
+    "pct": 22
+   }
+  },
+  {
+   "id": "torino",
+   "kind": "city",
+   "era": 3,
+   "name": "Torino",
+   "emoji": "🐂",
+   "year": 1563,
+   "yearLabel": "1563",
+   "clue": "la capitale des ducs de Savoie à partir de 1563",
+   "text": "En 1563, Emmanuel-Philibert de Savoie fait de Turin sa capitale. Places à arcades et palais baroques en font une capitale élégante, puis la première capitale de l'Italie unie (1861).",
+   "it": "Torino è stata la prima capitale d'Italia.",
+   "fr": "Turin a été la première capitale de l'Italie.",
+   "hex": [
+    10,
+    4
+   ]
+  },
+  {
+   "id": "livorno",
+   "kind": "city",
+   "era": 3,
+   "name": "Livorno",
+   "emoji": "🛳️",
+   "year": 1593,
+   "yearLabel": "1593",
+   "clue": "le port franc toscan ouvert aux marchands de toutes religions",
+   "text": "Les grands-ducs de Toscane font de Livourne un port franc : les « Livornine » de 1593 accueillent marchands et réfugiés de toutes religions. La ville devient très cosmopolite.",
+   "it": "Livorno è un porto della Toscana.",
+   "fr": "Livourne est un port de Toscane.",
+   "hex": [
+    17,
+    12
+   ]
+  },
+  {
+   "id": "cagliari",
+   "kind": "city",
+   "era": 3,
+   "name": "Cagliari",
+   "emoji": "🦩",
+   "year": 1720,
+   "yearLabel": "1720",
+   "clue": "la capitale de la Sardaigne, île passée aux Savoie en 1720",
+   "text": "Ancienne cité phénicienne, Cagliari est la capitale de la Sardaigne. En 1720, l'île passe aux Savoie, qui prennent le titre de rois de Sardaigne.",
+   "it": "In Sardegna ci sono i fenicotteri rosa.",
+   "fr": "En Sardaigne, il y a des flamants roses.",
+   "hex": [
+    38,
+    8
+   ]
+  },
+  {
+   "id": "lecce",
+   "kind": "city",
+   "era": 3,
+   "name": "Lecce",
+   "emoji": "🌼",
+   "year": 1650,
+   "yearLabel": "XVIIe s.",
+   "clue": "la « Florence du Sud », capitale du baroque des Pouilles",
+   "text": "Grâce à une pierre calcaire tendre et dorée, facile à sculpter, les artisans couvrent églises et palais de décors exubérants : c'est le « baroque de Lecce ».",
+   "it": "Lecce è chiamata la Firenze del Sud.",
+   "fr": "Lecce est surnommée la Florence du Sud.",
+   "hex": [
+    33,
+    35
+   ]
+  },
+  {
+   "id": "telescopio",
+   "kind": "tech",
+   "era": 3,
+   "name": "Lunette astronomique",
+   "emoji": "🔭",
+   "year": 1609,
+   "yearLabel": "1609",
+   "clue": "l'instrument que Galilée tourne vers le ciel en 1609",
+   "text": "En 1609, Galilée perfectionne une lunette venue des Pays-Bas et la braque vers le ciel. Il découvre les reliefs de la Lune et quatre satellites de Jupiter.",
+   "it": "Galileo ha guardato il cielo con il cannocchiale.",
+   "fr": "Galilée a regardé le ciel avec la lunette.",
+   "requires": [
+    "stampa"
+   ]
+  },
+  {
+   "id": "metodo",
+   "kind": "tech",
+   "era": 3,
+   "name": "Méthode scientifique",
+   "emoji": "🔬",
+   "year": 1632,
+   "yearLabel": "1610–1632",
+   "clue": "l'idée de Galilée : observer, mesurer et expérimenter",
+   "text": "Galilée défend l'idée que la nature est écrite en langage mathématique et qu'il faut la vérifier par l'expérience. Son Dialogue (1632) en faveur de Copernic lui vaut un procès en 1633.",
+   "it": "Galileo ha difeso le idee di Copernico.",
+   "fr": "Galilée a défendu les idées de Copernic.",
+   "requires": [
+    "telescopio"
+   ]
+  },
+  {
+   "id": "opera",
+   "kind": "tech",
+   "era": 3,
+   "name": "L'opéra",
+   "emoji": "🎶",
+   "year": 1607,
+   "yearLabel": "1607",
+   "clue": "le spectacle chanté né en Italie, avec L'Orfeo de Monteverdi",
+   "text": "Vers 1600, des Florentins veulent retrouver la tragédie grecque chantée. En 1607, Monteverdi crée L'Orfeo à Mantoue, premier chef-d'œuvre du genre.",
+   "it": "L'opera è nata in Italia.",
+   "fr": "L'opéra est né en Italie."
+  },
+  {
+   "id": "barometro",
+   "kind": "tech",
+   "era": 3,
+   "name": "Baromètre",
+   "emoji": "🌡️",
+   "year": 1643,
+   "yearLabel": "1643",
+   "clue": "l'instrument d'Evangelista Torricelli qui mesure la pression de l'air",
+   "text": "En 1643, Torricelli, élève de Galilée, remplit un tube de mercure et montre que l'air a un poids : c'est le premier baromètre.",
+   "it": "Torricelli era allievo di Galileo.",
+   "fr": "Torricelli était l'élève de Galilée.",
+   "requires": [
+    "metodo"
+   ]
+  },
+  {
+   "id": "violino",
+   "kind": "tech",
+   "era": 3,
+   "name": "Lutherie de Crémone",
+   "emoji": "🎻",
+   "year": 1700,
+   "yearLabel": "vers 1700",
+   "clue": "l'art de fabriquer les violons, porté à la perfection par Stradivari",
+   "text": "À Crémone, les familles Amati, Guarneri et surtout Antonio Stradivari fabriquent des violons d'une qualité inégalée. Un Stradivarius vaut aujourd'hui des millions d'euros.",
+   "it": "Stradivari costruiva violini a Cremona.",
+   "fr": "Stradivari fabriquait des violons à Crémone.",
+   "requires": [
+    "opera"
+   ]
+  },
+  {
+   "id": "beccaria",
+   "kind": "tech",
+   "era": 3,
+   "name": "Droit pénal moderne",
+   "emoji": "📗",
+   "year": 1764,
+   "yearLabel": "1764",
+   "clue": "le livre de Cesare Beccaria contre la torture et la peine de mort",
+   "text": "Dans Des délits et des peines (1764), le Milanais Cesare Beccaria réclame des peines proportionnées et l'abolition de la torture et de la peine de mort. La Toscane abolit la peine de mort en 1786.",
+   "it": "Beccaria era contro la pena di morte.",
+   "fr": "Beccaria était contre la peine de mort.",
+   "requires": [
+    "diritto"
+   ]
+  },
+  {
+   "id": "pila",
+   "kind": "tech",
+   "era": 3,
+   "name": "Pile électrique",
+   "emoji": "🔋",
+   "year": 1800,
+   "yearLabel": "1800",
+   "clue": "l'invention d'Alessandro Volta qui produit un courant continu",
+   "text": "En 1800, Volta empile des disques de zinc et de cuivre séparés par du carton mouillé : il obtient le premier courant électrique continu. Le volt lui rend hommage.",
+   "it": "Il volt prende il nome da Alessandro Volta.",
+   "fr": "Le volt tire son nom d'Alessandro Volta.",
+   "requires": [
+    "barometro"
+   ]
+  },
+  {
+   "id": "san_carlo",
+   "kind": "building",
+   "era": 3,
+   "name": "Théâtre San Carlo",
+   "emoji": "🎟️",
+   "year": 1737,
+   "yearLabel": "1737",
+   "clue": "le plus ancien opéra d'Europe encore en activité",
+   "text": "Inauguré le 4 novembre 1737, le San Carlo de Naples est le plus ancien théâtre d'opéra d'Europe encore en activité, quarante ans avant la Scala.",
+   "it": "Il San Carlo è un teatro d'opera a Napoli.",
+   "fr": "Le San Carlo est un opéra à Naples.",
+   "city": "napoli",
+   "requires": [
+    "opera"
+   ]
+  },
+  {
+   "id": "scala",
+   "kind": "building",
+   "era": 3,
+   "name": "Teatro alla Scala",
+   "emoji": "🎤",
+   "year": 1778,
+   "yearLabel": "1778",
+   "clue": "le temple de l'opéra milanais, inauguré en 1778",
+   "text": "Inaugurée le 3 août 1778, la Scala devient le temple de l'opéra italien : Rossini, Bellini, Verdi et Puccini y créent des chefs-d'œuvre.",
+   "it": "La Scala è il teatro più famoso di Milano.",
+   "fr": "La Scala est le théâtre le plus célèbre de Milan.",
+   "city": "milano",
+   "requires": [
+    "opera"
+   ]
+  },
+  {
+   "id": "superga",
+   "kind": "building",
+   "era": 3,
+   "name": "Basilique de Superga",
+   "emoji": "🛕",
+   "year": 1731,
+   "yearLabel": "1717–1731",
+   "clue": "la basilique bâtie sur une colline de Turin pour remercier d'une victoire",
+   "text": "Victor-Amédée II fait le vœu de bâtir une église si Turin, assiégée par les Français en 1706, est délivrée. Juvarra construit la basilique de Superga, qui domine la ville.",
+   "it": "Superga è una collina vicino a Torino.",
+   "fr": "Superga est une colline près de Turin.",
+   "city": "torino"
+  },
+  {
+   "id": "caserta",
+   "kind": "building",
+   "era": 3,
+   "name": "Palais royal de Caserte",
+   "emoji": "🏡",
+   "year": 1752,
+   "yearLabel": "1752–1845",
+   "clue": "l'immense palais des Bourbons de Naples, rival de Versailles",
+   "text": "Commencé en 1752 sur les plans de Vanvitelli, le palais compte environ 1 200 pièces et un parc de trois kilomètres de cascades et de fontaines.",
+   "it": "La Reggia di Caserta ha più di mille stanze.",
+   "fr": "Le palais de Caserte a plus de mille pièces.",
+   "city": "napoli"
+  },
+  {
+   "id": "trevi",
+   "kind": "wonder",
+   "era": 3,
+   "name": "Fontaine de Trevi",
+   "emoji": "⛲",
+   "year": 1762,
+   "yearLabel": "1732–1762",
+   "clue": "la fontaine baroque où l'on jette une pièce pour revenir à Rome",
+   "text": "Achevée en 1762 d'après les plans de Nicola Salvi, la fontaine met en scène Océan sur un char. La tradition veut qu'on y lance une pièce par-dessus l'épaule pour revenir à Rome.",
+   "it": "Si lancia una moneta nella Fontana di Trevi.",
+   "fr": "On lance une pièce dans la fontaine de Trevi.",
+   "city": "roma",
+   "requires": [
+    "acquedotti"
+   ]
+  },
+  {
+   "id": "colonnato",
+   "kind": "wonder",
+   "era": 3,
+   "name": "Colonnade du Bernin",
+   "emoji": "🫂",
+   "year": 1667,
+   "yearLabel": "1656–1667",
+   "clue": "les deux bras de colonnes qui « embrassent » la place Saint-Pierre",
+   "text": "Le Bernin entoure la place Saint-Pierre de 284 colonnes disposées en deux bras courbes, comme l'Église qui embrasse les fidèles.",
+   "it": "Il colonnato abbraccia la piazza.",
+   "fr": "La colonnade embrasse la place.",
+   "city": "roma",
+   "requires": [
+    "san_pietro"
+   ]
+  },
+  {
+   "id": "estasi",
+   "kind": "art",
+   "era": 3,
+   "name": "Extase de sainte Thérèse",
+   "emoji": "💫",
+   "year": 1652,
+   "yearLabel": "1647–1652",
+   "clue": "la sculpture du Bernin où le marbre devient draperies et nuages",
+   "text": "Dans l'église Santa Maria della Vittoria, le Bernin transforme le marbre en draperies et en nuages : un sommet du baroque, mis en scène comme au théâtre.",
+   "it": "Bernini era uno scultore barocco.",
+   "fr": "Le Bernin était un sculpteur baroque.",
+   "city": "roma"
+  },
+  {
+   "id": "stagioni",
+   "kind": "art",
+   "era": 3,
+   "name": "Les Quatre Saisons",
+   "emoji": "🍂",
+   "year": 1725,
+   "yearLabel": "1725",
+   "clue": "les quatre concertos pour violon de Vivaldi",
+   "text": "Publiés en 1725, ces concertos évoquent le chant des oiseaux, l'orage d'été, les vendanges et la glace de l'hiver. Vivaldi les accompagne de poèmes.",
+   "it": "Vivaldi era un prete veneziano.",
+   "fr": "Vivaldi était un prêtre vénitien.",
+   "city": "venezia",
+   "requires": [
+    "violino"
+   ]
+  },
+  {
+   "id": "goldoni",
+   "kind": "art",
+   "era": 3,
+   "name": "Comédies de Goldoni",
+   "emoji": "🤡",
+   "year": 1753,
+   "yearLabel": "1748–1762",
+   "clue": "le dramaturge vénitien qui remplace les masques par des personnages vrais",
+   "text": "Carlo Goldoni réforme la commedia dell'arte : au lieu d'improviser derrière des masques, ses acteurs jouent des personnages réalistes, comme dans La Locandiera (1753).",
+   "it": "Goldoni scriveva commedie a Venezia.",
+   "fr": "Goldoni écrivait des comédies à Venise.",
+   "city": "venezia"
+  },
+  {
+   "id": "mazzini",
+   "kind": "leader",
+   "era": 4,
+   "name": "Giuseppe Mazzini",
+   "emoji": "✒️",
+   "year": 1831,
+   "yearLabel": "1805–1872",
+   "clue": "le révolutionnaire génois fondateur de la Jeune Italie",
+   "text": "Exilé presque toute sa vie, Mazzini fonde en 1831 la Giovine Italia, qui rêve d'une Italie unie, libre et républicaine.",
+   "it": "Mazzini voleva un'Italia unita e repubblicana.",
+   "fr": "Mazzini voulait une Italie unie et républicaine.",
+   "bonus": {
+    "res": "culture",
+    "pct": 25
+   }
+  },
+  {
+   "id": "cavour",
+   "kind": "leader",
+   "era": 4,
+   "name": "Camillo Cavour",
+   "emoji": "🎩",
+   "year": 1852,
+   "yearLabel": "1810–1861",
+   "clue": "le Premier ministre piémontais, cerveau diplomatique de l'unité",
+   "text": "Président du Conseil du royaume de Sardaigne à partir de 1852, Cavour modernise le Piémont et s'allie à Napoléon III contre l'Autriche (1859). Il meurt en 1861, quelques mois après l'unité.",
+   "it": "Cavour era il primo ministro del Piemonte.",
+   "fr": "Cavour était le Premier ministre du Piémont.",
+   "bonus": {
+    "res": "gems",
+    "pct": 25
+   }
+  },
+  {
+   "id": "vittorio_emanuele",
+   "kind": "leader",
+   "era": 4,
+   "name": "Vittorio Emanuele II",
+   "emoji": "👑",
+   "year": 1861,
+   "yearLabel": "1820–1878",
+   "clue": "le premier roi de l'Italie unie, proclamé en 1861",
+   "text": "Roi de Sardaigne, il rencontre Garibaldi à Teano le 26 octobre 1860. Le 17 mars 1861, il est proclamé roi d'Italie ; on le surnomme le « père de la patrie ».",
+   "it": "Vittorio Emanuele II è stato il primo re d'Italia.",
+   "fr": "Victor-Emmanuel II a été le premier roi d'Italie.",
+   "bonus": {
+    "res": "science",
+    "pct": 25
+   }
+  },
+  {
+   "id": "marsala",
+   "kind": "city",
+   "era": 4,
+   "name": "Marsala",
+   "emoji": "🔴",
+   "year": 1860,
+   "yearLabel": "1860",
+   "clue": "le port sicilien où débarquent les Mille de Garibaldi",
+   "text": "Le 11 mai 1860, Garibaldi et ses mille volontaires en chemise rouge débarquent à Marsala. En quelques mois, ils conquièrent la Sicile et le royaume de Naples.",
+   "it": "I Mille sono sbarcati a Marsala.",
+   "fr": "Les Mille ont débarqué à Marsala.",
+   "hex": [
+    44,
+    19
+   ]
+  },
+  {
+   "id": "reggio",
+   "kind": "city",
+   "era": 4,
+   "name": "Reggio Calabria",
+   "emoji": "🌊",
+   "year": 1860,
+   "yearLabel": "1860",
+   "clue": "la ville du détroit de Messine, porte de la Calabre",
+   "text": "En août 1860, Garibaldi franchit le détroit de Messine et prend Reggio avant de remonter vers Naples. Le musée de la ville expose les célèbres bronzes de Riace.",
+   "it": "Lo stretto di Messina separa la Sicilia dalla Calabria.",
+   "fr": "Le détroit de Messine sépare la Sicile de la Calabre.",
+   "hex": [
+    43,
+    28
+   ]
+  },
+  {
+   "id": "recanati",
+   "kind": "city",
+   "era": 4,
+   "name": "Recanati",
+   "emoji": "🌙",
+   "year": 1819,
+   "yearLabel": "1819",
+   "clue": "la petite ville des Marches où le poète Leopardi rêvait de l'infini",
+   "text": "Giacomo Leopardi (1798–1837) grandit dans la bibliothèque familiale de Recanati, où il écrit certains des plus beaux poèmes de la langue italienne.",
+   "it": "Leopardi è nato a Recanati.",
+   "fr": "Leopardi est né à Recanati.",
+   "hex": [
+    18,
+    21
+   ]
+  },
+  {
+   "id": "ferrovia",
+   "kind": "tech",
+   "era": 4,
+   "name": "Chemin de fer",
+   "emoji": "🚂",
+   "year": 1839,
+   "yearLabel": "1839",
+   "clue": "la ligne Naples–Portici, première voie ferrée de la péninsule",
+   "text": "Le 3 octobre 1839, le roi des Deux-Siciles inaugure la ligne Naples–Portici, longue d'environ 7 km. Le train accompagne ensuite l'unification du pays.",
+   "it": "Il primo treno italiano andava da Napoli a Portici.",
+   "fr": "Le premier train italien allait de Naples à Portici.",
+   "requires": [
+    "pila"
+   ]
+  },
+  {
+   "id": "statuto",
+   "kind": "tech",
+   "era": 4,
+   "name": "Statut albertin",
+   "emoji": "📄",
+   "year": 1848,
+   "yearLabel": "1848",
+   "clue": "la constitution accordée par le roi Charles-Albert, future loi fondamentale de l'Italie",
+   "text": "Accordé en 1848 par Charles-Albert de Sardaigne, ce statut crée un Parlement. Il reste la constitution du royaume d'Italie jusqu'en 1946.",
+   "it": "Lo Statuto Albertino è del 1848.",
+   "fr": "Le Statut albertin date de 1848.",
+   "requires": [
+    "beccaria"
+   ]
+  },
+  {
+   "id": "unita",
+   "kind": "tech",
+   "era": 4,
+   "name": "Unité italienne",
+   "emoji": "🇮🇹",
+   "year": 1861,
+   "yearLabel": "17 mars 1861",
+   "clue": "la proclamation du royaume d'Italie par le Parlement de Turin",
+   "text": "Après les guerres contre l'Autriche et l'expédition des Mille, le Parlement de Turin proclame le royaume d'Italie le 17 mars 1861. Venise est rattachée en 1866, Rome en 1870.",
+   "it": "L'Italia è unita dal 1861.",
+   "fr": "L'Italie est unie depuis 1861.",
+   "requires": [
+    "statuto"
+   ]
+  },
+  {
+   "id": "telefono",
+   "kind": "tech",
+   "era": 4,
+   "name": "Téléphone de Meucci",
+   "emoji": "☎️",
+   "year": 1871,
+   "yearLabel": "1856–1871",
+   "clue": "l'appareil de l'inventeur florentin qui transmet la voix par un fil",
+   "text": "Émigré à New York, Antonio Meucci met au point un « télétrophone » et dépose une demande de brevet provisoire en 1871, avant Bell. Faute d'argent, il ne peut pas la renouveler.",
+   "it": "Meucci non aveva i soldi per il brevetto.",
+   "fr": "Meucci n'avait pas l'argent pour le brevet.",
+   "requires": [
+    "pila"
+   ]
+  },
+  {
+   "id": "galleria",
+   "kind": "building",
+   "era": 4,
+   "name": "Galerie Victor-Emmanuel II",
+   "emoji": "🛍️",
+   "year": 1877,
+   "yearLabel": "1865–1877",
+   "clue": "le passage couvert de verre et de fer au cœur de Milan",
+   "text": "Reliant le Duomo à la Scala, cette galerie couverte d'une verrière est l'un des premiers grands passages commerciaux d'Europe. La tradition veut qu'on tourne sur le taureau de la mosaïque.",
+   "it": "La Galleria si trova vicino al Duomo.",
+   "fr": "La galerie se trouve près du Duomo.",
+   "city": "milano"
+  },
+  {
+   "id": "mole",
+   "kind": "building",
+   "era": 4,
+   "name": "Mole Antonelliana",
+   "emoji": "🎬",
+   "year": 1889,
+   "yearLabel": "1863–1889",
+   "clue": "la très haute tour de Turin, aujourd'hui musée du cinéma",
+   "text": "Conçue au départ comme une synagogue, la Mole d'Alessandro Antonelli devient le symbole de Turin. Elle abrite aujourd'hui le Musée national du cinéma.",
+   "it": "Nella Mole c'è il museo del cinema.",
+   "fr": "Dans la Mole, il y a le musée du cinéma.",
+   "city": "torino"
+  },
+  {
+   "id": "nabucco",
+   "kind": "art",
+   "era": 4,
+   "name": "Nabucco",
+   "emoji": "🎼",
+   "year": 1842,
+   "yearLabel": "1842",
+   "clue": "l'opéra de Verdi dont le chœur « Va, pensiero » devient un chant patriotique",
+   "text": "Créé à la Scala le 9 mars 1842, Nabucco fait la gloire de Verdi. Le chœur des esclaves hébreux, « Va, pensiero », sera entendu comme un symbole de l'Italie opprimée.",
+   "it": "« Va, pensiero » è un coro di Verdi.",
+   "fr": "« Va, pensiero » est un chœur de Verdi.",
+   "city": "milano",
+   "requires": [
+    "scala"
+   ]
+  },
+  {
+   "id": "promessi",
+   "kind": "art",
+   "era": 4,
+   "name": "Les Fiancés",
+   "emoji": "💍",
+   "year": 1840,
+   "yearLabel": "1827–1840",
+   "clue": "le roman de Manzoni qui fixe la langue italienne moderne",
+   "text": "Manzoni raconte l'amour contrarié de Renzo et Lucia dans la Lombardie du XVIIe siècle. Pour la version de 1840, il réécrit tout en florentin : il dit être allé « rincer son linge dans l'Arno ».",
+   "it": "Renzo e Lucia sono i promessi sposi.",
+   "fr": "Renzo et Lucia sont les fiancés.",
+   "city": "milano"
+  },
+  {
+   "id": "infinito",
+   "kind": "art",
+   "era": 4,
+   "name": "L'Infini",
+   "emoji": "♾️",
+   "year": 1819,
+   "yearLabel": "1819",
+   "clue": "le court poème de Leopardi sur la haie qui cache l'horizon",
+   "text": "En quinze vers, Leopardi décrit une haie qui lui cache l'horizon et laisse son imagination se perdre dans l'infini. C'est l'un des poèmes les plus aimés des Italiens.",
+   "it": "Sempre caro mi fu quest'ermo colle.",
+   "fr": "Toujours chère me fut cette colline solitaire.",
+   "city": "recanati"
+  },
+  {
+   "id": "traviata",
+   "kind": "art",
+   "era": 4,
+   "name": "La Traviata",
+   "emoji": "🥂",
+   "year": 1853,
+   "yearLabel": "1853",
+   "clue": "l'opéra de Verdi créé à la Fenice, d'après La Dame aux camélias",
+   "text": "Créée à la Fenice de Venise le 6 mars 1853, La Traviata s'inspire du roman d'Alexandre Dumas fils. C'est aujourd'hui l'un des opéras les plus joués au monde.",
+   "it": "La Traviata è un'opera di Verdi.",
+   "fr": "La Traviata est un opéra de Verdi.",
+   "city": "venezia",
+   "requires": [
+    "opera"
+   ]
+  },
+  {
+   "id": "giolitti",
+   "kind": "leader",
+   "era": 5,
+   "name": "Giovanni Giolitti",
+   "emoji": "📊",
+   "year": 1903,
+   "yearLabel": "1842–1928",
+   "clue": "le chef de gouvernement qui étend le droit de vote à presque tous les hommes",
+   "text": "Cinq fois président du Conseil entre 1892 et 1921, Giolitti modernise le pays : lois sociales, nationalisation des chemins de fer et suffrage presque universel masculin en 1912.",
+   "it": "Giolitti è stato presidente del Consiglio cinque volte.",
+   "fr": "Giolitti a été cinq fois président du Conseil.",
+   "bonus": {
+    "res": "gems",
+    "pct": 30
+   }
+  },
+  {
+   "id": "de_gasperi",
+   "kind": "leader",
+   "era": 5,
+   "name": "Alcide De Gasperi",
+   "emoji": "🤝",
+   "year": 1948,
+   "yearLabel": "1881–1954",
+   "clue": "le chef du gouvernement de l'après-guerre, l'un des pères de l'Europe",
+   "text": "Président du Conseil de 1945 à 1953, De Gasperi reconstruit le pays après la guerre et engage l'Italie dans la construction européenne.",
+   "it": "De Gasperi è uno dei padri dell'Europa.",
+   "fr": "De Gasperi est l'un des pères de l'Europe.",
+   "bonus": {
+    "res": "science",
+    "pct": 30
+   }
+  },
+  {
+   "id": "pertini",
+   "kind": "leader",
+   "era": 5,
+   "name": "Sandro Pertini",
+   "emoji": "💬",
+   "year": 1978,
+   "yearLabel": "1896–1990",
+   "clue": "le président de la République très populaire, ancien résistant",
+   "text": "Antifasciste emprisonné sous Mussolini puis résistant, il est président de la République de 1978 à 1985. Sa joie lors de la victoire en Coupe du monde 1982 reste dans les mémoires.",
+   "it": "Pertini è stato un presidente molto amato.",
+   "fr": "Pertini a été un président très aimé.",
+   "bonus": {
+    "res": "culture",
+    "pct": 30
+   }
+  },
+  {
+   "id": "trento",
+   "kind": "city",
+   "era": 5,
+   "name": "Trento",
+   "emoji": "🏔",
+   "year": 1918,
+   "yearLabel": "1918",
+   "clue": "la ville des Alpes rattachée à l'Italie après la Première Guerre mondiale",
+   "text": "Autrichienne jusqu'en 1918, Trente rejoint l'Italie à la fin de la Grande Guerre. Elle avait accueilli au XVIe siècle le grand concile de Trente.",
+   "it": "Il Concilio di Trento è del Cinquecento.",
+   "fr": "Le concile de Trente date du XVIe siècle.",
+   "hex": [
+    5,
+    14
+   ]
+  },
+  {
+   "id": "trieste",
+   "kind": "city",
+   "era": 5,
+   "name": "Trieste",
+   "emoji": "🌬️",
+   "year": 1918,
+   "yearLabel": "1918",
+   "clue": "le grand port de l'Adriatique, autrichien jusqu'en 1918",
+   "text": "Principal port de l'empire d'Autriche, Trieste est une ville de cafés et d'écrivains (Svevo ; Joyce y a vécu). Elle rejoint l'Italie après 1918, puis définitivement en 1954.",
+   "it": "A Trieste ci sono molti caffè storici.",
+   "fr": "À Trieste, il y a beaucoup de cafés historiques.",
+   "hex": [
+    7,
+    21
+   ]
+  },
+  {
+   "id": "matera",
+   "kind": "city",
+   "era": 5,
+   "name": "Matera",
+   "emoji": "🪨",
+   "year": 1993,
+   "yearLabel": "1993",
+   "clue": "la ville des Sassi, maisons creusées dans la roche",
+   "text": "Ses habitations creusées dans le tuf, les Sassi, symbolisaient la misère du Sud dans les années 1950. Inscrite à l'UNESCO en 1993, Matera est capitale européenne de la culture en 2019.",
+   "it": "I Sassi di Matera sono case nella roccia.",
+   "fr": "Les Sassi de Matera sont des maisons dans la roche.",
+   "hex": [
+    31,
+    31
+   ]
+  },
+  {
+   "id": "radio",
+   "kind": "tech",
+   "era": 5,
+   "name": "Radio",
+   "emoji": "📻",
+   "year": 1895,
+   "yearLabel": "1895",
+   "clue": "la transmission sans fil mise au point par Guglielmo Marconi",
+   "text": "En 1895, le jeune Marconi envoie un signal sans fil à plus d'un kilomètre. En 1901, il traverse l'Atlantique ; il reçoit le prix Nobel de physique en 1909.",
+   "it": "Marconi ha inventato la radio.",
+   "fr": "Marconi a inventé la radio.",
+   "requires": [
+    "telefono"
+   ]
+  },
+  {
+   "id": "automobile",
+   "kind": "tech",
+   "era": 5,
+   "name": "Automobile",
+   "emoji": "🚗",
+   "year": 1899,
+   "yearLabel": "1899",
+   "clue": "l'industrie lancée à Turin par la Fiat en 1899",
+   "text": "La Fiat (Fabbrica Italiana Automobili Torino) est fondée en 1899. Suivront Alfa Romeo, Lancia, Ferrari et, en 1957, la Fiat 500, voiture populaire devenue culte.",
+   "it": "La Fiat 500 è una piccola macchina.",
+   "fr": "La Fiat 500 est une petite voiture.",
+   "requires": [
+    "ferrovia"
+   ]
+  },
+  {
+   "id": "atomo",
+   "kind": "tech",
+   "era": 5,
+   "name": "Pile atomique",
+   "emoji": "⚛️",
+   "year": 1942,
+   "yearLabel": "1942",
+   "clue": "la première réaction nucléaire en chaîne contrôlée, réalisée par Enrico Fermi",
+   "text": "Prix Nobel 1938, Fermi quitte l'Italie fasciste, dont les lois raciales menacent sa femme juive. Le 2 décembre 1942 à Chicago, il réalise la première réaction nucléaire en chaîne contrôlée.",
+   "it": "Fermi ha lasciato l'Italia nel 1938.",
+   "fr": "Fermi a quitté l'Italie en 1938.",
+   "requires": [
+    "radio"
+   ]
+  },
+  {
+   "id": "repubblica",
+   "kind": "tech",
+   "era": 5,
+   "name": "République",
+   "emoji": "🗳️",
+   "year": 1946,
+   "yearLabel": "2 juin 1946",
+   "clue": "le référendum qui abolit la monarchie, premier vote national des femmes",
+   "text": "Le 2 juin 1946, avec pour la première fois le vote des femmes à l'échelle nationale, les Italiens choisissent la République par référendum. La Constitution entre en vigueur le 1er janvier 1948.",
+   "it": "Il 2 giugno è la Festa della Repubblica.",
+   "fr": "Le 2 juin est la fête de la République.",
+   "requires": [
+    "unita"
+   ]
+  },
+  {
+   "id": "europa",
+   "kind": "tech",
+   "era": 5,
+   "name": "Traités de Rome",
+   "emoji": "🇪🇺",
+   "year": 1957,
+   "yearLabel": "25 mars 1957",
+   "clue": "les traités qui fondent la Communauté économique européenne",
+   "text": "Le 25 mars 1957, au Capitole de Rome, six pays dont l'Italie et la France signent les traités qui créent la Communauté économique européenne, ancêtre de l'Union européenne.",
+   "it": "I Trattati di Roma sono del 1957.",
+   "fr": "Les traités de Rome datent de 1957.",
+   "requires": [
+    "repubblica"
+   ]
+  },
+  {
+   "id": "espresso",
+   "kind": "tech",
+   "era": 5,
+   "name": "Machine à espresso",
+   "emoji": "☕",
+   "year": 1938,
+   "yearLabel": "1884–1938",
+   "clue": "la machine à piston d'Achille Gaggia qui crée la crema",
+   "text": "Dès 1884, Angelo Moriondo brevette à Turin une machine à café à vapeur. En 1938, Achille Gaggia invente le piston qui produit la fameuse crema : l'espresso moderne est né.",
+   "it": "Un espresso, per favore!",
+   "fr": "Un espresso, s'il vous plaît !"
+  },
+  {
+   "id": "vespa",
+   "kind": "tech",
+   "era": 5,
+   "name": "Vespa",
+   "emoji": "🛵",
+   "year": 1946,
+   "yearLabel": "1946",
+   "clue": "le scooter de Piaggio qui motorise l'Italie de l'après-guerre",
+   "text": "Conçue par l'ingénieur Corradino D'Ascanio, la Vespa sort en 1946. Économique et élégante, elle devient l'emblème de la « dolce vita ».",
+   "it": "La Vespa è uno scooter italiano.",
+   "fr": "La Vespa est un scooter italien.",
+   "requires": [
+    "automobile"
+   ]
+  },
+  {
+   "id": "lingotto",
+   "kind": "building",
+   "era": 5,
+   "name": "Usine du Lingotto",
+   "emoji": "🏭",
+   "year": 1923,
+   "yearLabel": "1923",
+   "clue": "l'usine Fiat avec une piste d'essai sur le toit",
+   "text": "Inaugurée en 1923, cette usine de cinq étages fait monter les voitures en construction d'étage en étage jusqu'à la piste d'essai installée sur le toit.",
+   "it": "Sul tetto del Lingotto c'è una pista.",
+   "fr": "Sur le toit du Lingotto, il y a une piste.",
+   "city": "torino",
+   "requires": [
+    "automobile"
+   ]
+  },
+  {
+   "id": "autostrada",
+   "kind": "building",
+   "era": 5,
+   "name": "Autoroute du Soleil",
+   "emoji": "🌅",
+   "year": 1964,
+   "yearLabel": "1956–1964",
+   "clue": "l'autoroute qui relie Milan à Naples, symbole du miracle économique",
+   "text": "Ouverte entre 1956 et 1964, l'Autostrada del Sole relie Milan à Naples sur environ 760 km et symbolise le « miracle économique » italien.",
+   "it": "L'Autostrada del Sole va da Milano a Napoli.",
+   "fr": "L'autoroute du Soleil va de Milan à Naples.",
+   "city": "bologna",
+   "requires": [
+    "automobile"
+   ]
+  },
+  {
+   "id": "pirellone",
+   "kind": "building",
+   "era": 5,
+   "name": "Tour Pirelli",
+   "emoji": "🏢",
+   "year": 1958,
+   "yearLabel": "1956–1960",
+   "clue": "le gratte-ciel élancé de Gio Ponti, symbole du Milan moderne",
+   "text": "Haute de 127 mètres, la tour dessinée par Gio Ponti est longtemps l'un des plus hauts gratte-ciel d'Europe. Les Milanais l'appellent le « Pirellone ».",
+   "it": "Il Pirellone è un grattacielo di Milano.",
+   "fr": "Le Pirellone est un gratte-ciel de Milan.",
+   "city": "milano"
+  },
+  {
+   "id": "vittoriano",
+   "kind": "wonder",
+   "era": 5,
+   "name": "Vittoriano",
+   "emoji": "🎗️",
+   "year": 1911,
+   "yearLabel": "1885–1935",
+   "clue": "le monument de marbre blanc dédié à Victor-Emmanuel II, qui abrite le Soldat inconnu",
+   "text": "Inauguré en 1911 pour les 50 ans de l'unité, ce monument de marbre blanc honore Victor-Emmanuel II. Depuis 1921, il abrite la tombe du Soldat inconnu : c'est l'« Autel de la patrie ».",
+   "it": "Il Vittoriano si trova a Piazza Venezia.",
+   "fr": "Le Vittoriano se trouve place de Venise.",
+   "city": "roma",
+   "requires": [
+    "unita"
+   ]
+  },
+  {
+   "id": "pinocchio",
+   "kind": "art",
+   "era": 5,
+   "name": "Pinocchio",
+   "emoji": "🤥",
+   "year": 1883,
+   "yearLabel": "1881–1883",
+   "clue": "le pantin de bois dont le nez s'allonge quand il ment, créé par Collodi",
+   "text": "Le Florentin Carlo Collodi publie les aventures du pantin Pinocchio en feuilleton à partir de 1881. C'est l'un des livres les plus traduits au monde.",
+   "it": "A Pinocchio cresce il naso quando dice una bugia.",
+   "fr": "Le nez de Pinocchio grandit quand il ment.",
+   "city": "firenze"
+  },
+  {
+   "id": "dolce_vita",
+   "kind": "art",
+   "era": 5,
+   "name": "La Dolce Vita",
+   "emoji": "🎞️",
+   "year": 1960,
+   "yearLabel": "1960",
+   "clue": "le film de Fellini avec la célèbre scène de la fontaine de Trevi",
+   "text": "Palme d'or à Cannes en 1960, le film de Federico Fellini suit un journaliste dans les nuits romaines. La baignade d'Anita Ekberg dans la fontaine de Trevi est entrée dans l'histoire.",
+   "it": "Fellini ha girato La dolce vita a Roma.",
+   "fr": "Fellini a tourné La Dolce Vita à Rome.",
+   "city": "roma",
+   "requires": [
+    "trevi"
+   ]
+  },
+  {
+   "id": "gattopardo",
+   "kind": "art",
+   "era": 5,
+   "name": "Le Guépard",
+   "emoji": "🐆",
+   "year": 1958,
+   "yearLabel": "1958",
+   "clue": "le roman de Tomasi di Lampedusa sur la fin de l'aristocratie sicilienne",
+   "text": "Publié après la mort de son auteur, ce roman raconte l'unification vue par un prince sicilien. Son idée la plus célèbre : tout doit changer pour que rien ne change.",
+   "it": "Il Gattopardo è un romanzo siciliano.",
+   "fr": "Le Guépard est un roman sicilien.",
+   "city": "palermo"
+  },
+  {
+   "id": "nome_rosa",
+   "kind": "art",
+   "era": 5,
+   "name": "Le Nom de la rose",
+   "emoji": "📚",
+   "year": 1980,
+   "yearLabel": "1980",
+   "clue": "le roman policier médiéval d'Umberto Eco, professeur à Bologne",
+   "text": "Sémiologue enseignant à Bologne, Umberto Eco publie en 1980 une enquête dans une abbaye du XIVe siècle. Le roman se vend à des dizaines de millions d'exemplaires.",
+   "it": "Umberto Eco insegnava all'Università di Bologna.",
+   "fr": "Umberto Eco enseignait à l'université de Bologne.",
+   "city": "bologna",
+   "requires": [
+    "universita"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "d": 21,
+   "m": 4,
+   "year": "753 av. J.-C.",
+   "text": "Fondation légendaire de Rome par Romulus : c'est le « Natale di Roma »."
+  },
+  {
+   "d": 15,
+   "m": 3,
+   "year": "44 av. J.-C.",
+   "text": "Assassinat de Jules César aux ides de mars."
+  },
+  {
+   "d": 24,
+   "m": 8,
+   "year": "79",
+   "text": "Date traditionnelle de l'éruption du Vésuve qui ensevelit Pompéi."
+  },
+  {
+   "d": 4,
+   "m": 9,
+   "year": "476",
+   "text": "Déposition de Romulus Augustule, dernier empereur romain d'Occident."
+  },
+  {
+   "d": 25,
+   "m": 12,
+   "year": "800",
+   "text": "Charlemagne est couronné empereur à Saint-Pierre de Rome."
+  },
+  {
+   "d": 9,
+   "m": 8,
+   "year": "1173",
+   "text": "Début de la construction de la tour de Pise."
+  },
+  {
+   "d": 4,
+   "m": 10,
+   "year": "1226",
+   "text": "Fête de saint François d'Assise, mort la veille au soir."
+  },
+  {
+   "d": 14,
+   "m": 9,
+   "year": "1321",
+   "text": "Mort de Dante Alighieri en exil à Ravenne."
+  },
+  {
+   "d": 8,
+   "m": 1,
+   "year": "1324",
+   "text": "Mort de Marco Polo à Venise."
+  },
+  {
+   "d": 25,
+   "m": 3,
+   "year": "1436",
+   "text": "Consécration de la cathédrale de Florence, couverte par la coupole de Brunelleschi."
+  },
+  {
+   "d": 15,
+   "m": 4,
+   "year": "1452",
+   "text": "Naissance de Léonard de Vinci à Vinci, en Toscane."
+  },
+  {
+   "d": 6,
+   "m": 3,
+   "year": "1475",
+   "text": "Naissance de Michel-Ange à Caprese."
+  },
+  {
+   "d": 12,
+   "m": 10,
+   "year": "1492",
+   "text": "Christophe Colomb atteint les Amériques."
+  },
+  {
+   "d": 8,
+   "m": 9,
+   "year": "1504",
+   "text": "Le David de Michel-Ange est installé devant le Palazzo Vecchio."
+  },
+  {
+   "d": 18,
+   "m": 4,
+   "year": "1506",
+   "text": "Première pierre de la nouvelle basilique Saint-Pierre."
+  },
+  {
+   "d": 31,
+   "m": 10,
+   "year": "1512",
+   "text": "La voûte de la chapelle Sixtine est dévoilée."
+  },
+  {
+   "d": 2,
+   "m": 5,
+   "year": "1519",
+   "text": "Mort de Léonard de Vinci à Amboise."
+  },
+  {
+   "d": 6,
+   "m": 4,
+   "year": "1520",
+   "text": "Mort de Raphaël à Rome, à 37 ans."
+  },
+  {
+   "d": 15,
+   "m": 2,
+   "year": "1564",
+   "text": "Naissance de Galilée à Pise."
+  },
+  {
+   "d": 22,
+   "m": 6,
+   "year": "1633",
+   "text": "Galilée est contraint d'abjurer devant l'Inquisition."
+  },
+  {
+   "d": 4,
+   "m": 3,
+   "year": "1678",
+   "text": "Naissance d'Antonio Vivaldi à Venise."
+  },
+  {
+   "d": 4,
+   "m": 11,
+   "year": "1737",
+   "text": "Inauguration du théâtre San Carlo de Naples."
+  },
+  {
+   "d": 18,
+   "m": 2,
+   "year": "1745",
+   "text": "Naissance d'Alessandro Volta à Côme."
+  },
+  {
+   "d": 3,
+   "m": 8,
+   "year": "1778",
+   "text": "Inauguration de la Scala de Milan."
+  },
+  {
+   "d": 26,
+   "m": 5,
+   "year": "1805",
+   "text": "Napoléon est couronné roi d'Italie à Milan."
+  },
+  {
+   "d": 4,
+   "m": 7,
+   "year": "1807",
+   "text": "Naissance de Giuseppe Garibaldi à Nice."
+  },
+  {
+   "d": 10,
+   "m": 10,
+   "year": "1813",
+   "text": "Naissance de Giuseppe Verdi."
+  },
+  {
+   "d": 3,
+   "m": 10,
+   "year": "1839",
+   "text": "Inauguration du premier chemin de fer italien, Naples–Portici."
+  },
+  {
+   "d": 9,
+   "m": 3,
+   "year": "1842",
+   "text": "Première de Nabucco de Verdi à la Scala."
+  },
+  {
+   "d": 6,
+   "m": 3,
+   "year": "1853",
+   "text": "Première de La Traviata à la Fenice de Venise."
+  },
+  {
+   "d": 22,
+   "m": 12,
+   "year": "1858",
+   "text": "Naissance de Giacomo Puccini à Lucques."
+  },
+  {
+   "d": 5,
+   "m": 5,
+   "year": "1860",
+   "text": "Les Mille de Garibaldi partent de Quarto, près de Gênes."
+  },
+  {
+   "d": 11,
+   "m": 5,
+   "year": "1860",
+   "text": "Les Mille débarquent à Marsala."
+  },
+  {
+   "d": 26,
+   "m": 10,
+   "year": "1860",
+   "text": "Rencontre de Garibaldi et de Victor-Emmanuel II à Teano."
+  },
+  {
+   "d": 17,
+   "m": 3,
+   "year": "1861",
+   "text": "Proclamation du royaume d'Italie."
+  },
+  {
+   "d": 20,
+   "m": 9,
+   "year": "1870",
+   "text": "Les troupes italiennes entrent dans Rome par la brèche de Porta Pia."
+  },
+  {
+   "d": 31,
+   "m": 8,
+   "year": "1870",
+   "text": "Naissance de Maria Montessori."
+  },
+  {
+   "d": 25,
+   "m": 4,
+   "year": "1874",
+   "text": "Naissance de Guglielmo Marconi à Bologne."
+  },
+  {
+   "d": 29,
+   "m": 9,
+   "year": "1901",
+   "text": "Naissance d'Enrico Fermi à Rome."
+  },
+  {
+   "d": 12,
+   "m": 12,
+   "year": "1901",
+   "text": "Marconi reçoit le premier signal radio transatlantique."
+  },
+  {
+   "d": 4,
+   "m": 11,
+   "year": "1918",
+   "text": "Armistice de Villa Giusti : fin de la Grande Guerre pour l'Italie."
+  },
+  {
+   "d": 29,
+   "m": 11,
+   "year": "1924",
+   "text": "Mort de Giacomo Puccini à Bruxelles, laissant Turandot inachevé."
+  },
+  {
+   "d": 25,
+   "m": 4,
+   "year": "1945",
+   "text": "Fête de la Libération : l'insurrection générale contre l'occupation nazie et le fascisme."
+  },
+  {
+   "d": 2,
+   "m": 6,
+   "year": "1946",
+   "text": "Référendum : les Italiens choisissent la République."
+  },
+  {
+   "d": 1,
+   "m": 1,
+   "year": "1948",
+   "text": "Entrée en vigueur de la Constitution de la République italienne."
+  },
+  {
+   "d": 25,
+   "m": 3,
+   "year": "1957",
+   "text": "Signature des traités de Rome qui fondent la Communauté économique européenne."
+  }
+ ],
+ "rivers": [
+  {
+   "name": "Po",
+   "points": [
+    [
+     4.193,
+     18.571
+    ],
+    [
+     6.104,
+     16.786
+    ],
+    [
+     7.378,
+     15.929
+    ],
+    [
+     8.44,
+     15.071
+    ],
+    [
+     11.413,
+     15.5
+    ],
+    [
+     13.801,
+     15.571
+    ],
+    [
+     15.394,
+     15.429
+    ],
+    [
+     17.995,
+     16.071
+    ],
+    [
+     19.746,
+     15.5
+    ],
+    [
+     21.87,
+     16.5
+    ],
+    [
+     23.621,
+     16.071
+    ],
+    [
+     25.638,
+     15.929
+    ],
+    [
+     28.133,
+     17.214
+    ],
+    [
+     30.257,
+     16.786
+    ],
+    [
+     32.38,
+     16.786
+    ]
+   ]
+  },
+  {
+   "name": "Tevere",
+   "points": [
+    [
+     30.257,
+     25.143
+    ],
+    [
+     30.947,
+     26.643
+    ],
+    [
+     31.531,
+     27.429
+    ],
+    [
+     32.221,
+     30.143
+    ],
+    [
+     32.38,
+     32.286
+    ],
+    [
+     32.327,
+     34.571
+    ],
+    [
+     33.176,
+     36.429
+    ],
+    [
+     32.751,
+     38.571
+    ],
+    [
+     31.584,
+     39.714
+    ]
+   ]
+  },
+  {
+   "name": "Arno",
+   "points": [
+    [
+     28.664,
+     24.5
+    ],
+    [
+     29.354,
+     26.071
+    ],
+    [
+     29.46,
+     27.143
+    ],
+    [
+     28.24,
+     26.286
+    ],
+    [
+     27.072,
+     25.571
+    ],
+    [
+     26.275,
+     25.214
+    ],
+    [
+     24.683,
+     25.571
+    ],
+    [
+     22.825,
+     25.714
+    ],
+    [
+     21.764,
+     25.643
+    ],
+    [
+     21.073,
+     25.857
+    ]
+   ]
+  },
+  {
+   "name": "Adige",
+   "points": [
+    [
+     22.294,
+     3.571
+    ],
+    [
+     25.798,
+     4.5
+    ],
+    [
+     26.806,
+     5.714
+    ],
+    [
+     25.585,
+     8.786
+    ],
+    [
+     25.161,
+     10.071
+    ],
+    [
+     24.895,
+     13.286
+    ],
+    [
+     26.594,
+     15.071
+    ],
+    [
+     29.195,
+     15.357
+    ],
+    [
+     31.849,
+     15.357
+    ]
+   ]
+  }
+ ]
+}

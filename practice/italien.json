@@ -1,0 +1,5766 @@
+{
+"sentences": [
+{
+"id": "s000",
+"u": "saluti",
+"it": "Ciao, come stai?",
+"fr": "Salut, comment vas-tu ?"
+},
+{
+"id": "s001",
+"u": "saluti",
+"it": "Buongiorno! Benvenuto in Italia.",
+"fr": "Bonjour ! Bienvenue en Italie."
+},
+{
+"id": "s002",
+"u": "saluti",
+"it": "Buonasera, signora. Come va?",
+"fr": "Bonsoir, madame. Comment ça va ?"
+},
+{
+"id": "s003",
+"u": "saluti",
+"it": "Buonanotte e a presto!",
+"fr": "Bonne nuit et à bientôt !"
+},
+{
+"id": "s004",
+"u": "saluti",
+"it": "Grazie mille! — Prego.",
+"fr": "Merci beaucoup ! — Je vous en prie."
+},
+{
+"id": "s005",
+"u": "saluti",
+"it": "Mi scusi, parla francese?",
+"fr": "Excusez-moi, parlez-vous français ?"
+},
+{
+"id": "s006",
+"u": "saluti",
+"it": "Sì, va bene. Grazie!",
+"fr": "Oui, d'accord. Merci !"
+},
+{
+"id": "s007",
+"u": "saluti",
+"it": "Scusa, non capisco.",
+"fr": "Pardon, je ne comprends pas."
+},
+{
+"id": "s008",
+"u": "saluti",
+"it": "Arrivederci e grazie di tutto!",
+"fr": "Au revoir et merci pour tout !"
+},
+{
+"id": "s009",
+"u": "saluti",
+"it": "Per favore, un caffè.",
+"fr": "Un café, s'il vous plaît."
+},
+{
+"id": "s010",
+"u": "saluti",
+"it": "Grazie! — Di niente.",
+"fr": "Merci ! — De rien."
+},
+{
+"id": "s011",
+"u": "saluti",
+"it": "Piacere, mi chiamo Luca.",
+"fr": "Enchanté, je m'appelle Luca."
+},
+{
+"id": "s012",
+"u": "numeri",
+"it": "Ho due fratelli e una sorella.",
+"fr": "J'ai deux frères et une sœur."
+},
+{
+"id": "s013",
+"u": "numeri",
+"it": "Una settimana ha sette giorni.",
+"fr": "Une semaine a sept jours."
+},
+{
+"id": "s014",
+"u": "numeri",
+"it": "Il biglietto costa dieci euro.",
+"fr": "Le billet coûte dix euros."
+},
+{
+"id": "s015",
+"u": "numeri",
+"it": "Siamo in quattro a tavola.",
+"fr": "Nous sommes quatre à table."
+},
+{
+"id": "s016",
+"u": "numeri",
+"it": "Ho tre amici a Roma.",
+"fr": "J'ai trois amis à Rome."
+},
+{
+"id": "s017",
+"u": "numeri",
+"it": "Il mio numero è sei, otto, nove.",
+"fr": "Mon numéro est six, huit, neuf."
+},
+{
+"id": "s018",
+"u": "numeri",
+"it": "Un anno ha dodici mesi.",
+"fr": "Une année a douze mois."
+},
+{
+"id": "s019",
+"u": "numeri",
+"it": "Questo libro costa venti euro.",
+"fr": "Ce livre coûte vingt euros."
+},
+{
+"id": "s020",
+"u": "numeri",
+"it": "Sono le otto e mezzo.",
+"fr": "Il est huit heures et demie."
+},
+{
+"id": "s021",
+"u": "numeri",
+"it": "Il cinque è il mio numero preferito.",
+"fr": "Le cinq est mon numéro préféré."
+},
+{
+"id": "s022",
+"u": "c_presente1",
+"it": "Io sono francese e tu sei italiano.",
+"fr": "Je suis français et tu es italien."
+},
+{
+"id": "s023",
+"u": "c_presente1",
+"it": "Noi abbiamo una casa grande.",
+"fr": "Nous avons une grande maison."
+},
+{
+"id": "s024",
+"u": "c_presente1",
+"it": "Che cosa fai oggi?",
+"fr": "Qu'est-ce que tu fais aujourd'hui ?"
+},
+{
+"id": "s025",
+"u": "c_presente1",
+"it": "Vado a casa adesso.",
+"fr": "Je rentre à la maison maintenant."
+},
+{
+"id": "s026",
+"u": "c_presente1",
+"it": "Lei è molto gentile.",
+"fr": "Elle est très gentille."
+},
+{
+"id": "s027",
+"u": "c_presente1",
+"it": "Loro vanno al mercato.",
+"fr": "Ils vont au marché."
+},
+{
+"id": "s028",
+"u": "c_presente1",
+"it": "Hai fame o hai sete?",
+"fr": "Tu as faim ou tu as soif ?"
+},
+{
+"id": "s029",
+"u": "c_presente1",
+"it": "Facciamo una passeggiata?",
+"fr": "On fait une promenade ?"
+},
+{
+"id": "s030",
+"u": "famiglia",
+"it": "Mia madre e mio padre sono a casa.",
+"fr": "Ma mère et mon père sont à la maison."
+},
+{
+"id": "s031",
+"u": "famiglia",
+"it": "Mio fratello ha due figli.",
+"fr": "Mon frère a deux enfants."
+},
+{
+"id": "s032",
+"u": "famiglia",
+"it": "Mia sorella ha una figlia.",
+"fr": "Ma sœur a une fille."
+},
+{
+"id": "s033",
+"u": "famiglia",
+"it": "Il nonno parla con il bambino.",
+"fr": "Le grand-père parle avec l'enfant."
+},
+{
+"id": "s034",
+"u": "famiglia",
+"it": "La nonna cucina per la famiglia.",
+"fr": "La grand-mère cuisine pour la famille."
+},
+{
+"id": "s035",
+"u": "famiglia",
+"it": "Mio zio e mia zia abitano a Napoli.",
+"fr": "Mon oncle et ma tante habitent à Naples."
+},
+{
+"id": "s036",
+"u": "famiglia",
+"it": "Il cugino di Marco è molto simpatico.",
+"fr": "Le cousin de Marco est très sympathique."
+},
+{
+"id": "s037",
+"u": "famiglia",
+"it": "I genitori di Anna lavorano oggi.",
+"fr": "Les parents d'Anna travaillent aujourd'hui."
+},
+{
+"id": "s038",
+"u": "famiglia",
+"it": "Il marito e la moglie mangiano insieme.",
+"fr": "Le mari et sa femme mangent ensemble."
+},
+{
+"id": "s039",
+"u": "famiglia",
+"it": "L'amico di mio figlio è un bravo ragazzo.",
+"fr": "L'ami de mon fils est un gentil garçon."
+},
+{
+"id": "s040",
+"u": "famiglia",
+"it": "La ragazza ha un fratello piccolo.",
+"fr": "La jeune fille a un petit frère."
+},
+{
+"id": "s041",
+"u": "famiglia",
+"it": "Il nipote gioca con il nonno.",
+"fr": "Le petit-fils joue avec son grand-père."
+},
+{
+"id": "s042",
+"u": "cibo",
+"it": "Mangio il pane con il formaggio.",
+"fr": "Je mange du pain avec du fromage."
+},
+{
+"id": "s043",
+"u": "cibo",
+"it": "Bevo l'acqua e il vino a cena.",
+"fr": "Je bois de l'eau et du vin au dîner."
+},
+{
+"id": "s044",
+"u": "cibo",
+"it": "A colazione prendo il latte e il pane con il burro.",
+"fr": "Au petit-déjeuner, je prends du lait et du pain avec du beurre."
+},
+{
+"id": "s045",
+"u": "cibo",
+"it": "Il pesce e la verdura sono buoni.",
+"fr": "Le poisson et les légumes sont bons."
+},
+{
+"id": "s046",
+"u": "cibo",
+"it": "Vorrei il pollo con il riso.",
+"fr": "Je voudrais du poulet avec du riz."
+},
+{
+"id": "s047",
+"u": "cibo",
+"it": "Metto lo zucchero nel caffè e il sale nella carne.",
+"fr": "Je mets du sucre dans le café et du sel dans la viande."
+},
+{
+"id": "s048",
+"u": "cibo",
+"it": "La frutta è fresca: mangio una mela.",
+"fr": "Les fruits sont frais : je mange une pomme."
+},
+{
+"id": "s049",
+"u": "cibo",
+"it": "Per il pranzo mangiamo la carne.",
+"fr": "Pour le déjeuner, nous mangeons de la viande."
+},
+{
+"id": "s050",
+"u": "cibo",
+"it": "Il conto, per favore!",
+"fr": "L'addition, s'il vous plaît !"
+},
+{
+"id": "s051",
+"u": "cibo",
+"it": "La cena è alle otto.",
+"fr": "Le dîner est à huit heures."
+},
+{
+"id": "s052",
+"u": "cibo",
+"it": "Nella torta c'è un uovo e c'è il latte.",
+"fr": "Dans le gâteau, il y a un œuf et du lait."
+},
+{
+"id": "s053",
+"u": "c_presente2",
+"it": "Parlo italiano e lavoro in un ufficio.",
+"fr": "Je parle italien et je travaille dans un bureau."
+},
+{
+"id": "s054",
+"u": "c_presente2",
+"it": "Capisci quello che dico?",
+"fr": "Tu comprends ce que je dis ?"
+},
+{
+"id": "s055",
+"u": "c_presente2",
+"it": "Lui dorme e lei legge.",
+"fr": "Lui dort et elle lit."
+},
+{
+"id": "s056",
+"u": "c_presente2",
+"it": "Noi amiamo la musica italiana.",
+"fr": "Nous aimons la musique italienne."
+},
+{
+"id": "s057",
+"u": "c_presente2",
+"it": "Voi scrivete una lettera?",
+"fr": "Vous écrivez une lettre ?"
+},
+{
+"id": "s058",
+"u": "c_presente2",
+"it": "Loro prendono il treno ogni giorno.",
+"fr": "Ils prennent le train chaque jour."
+},
+{
+"id": "s059",
+"u": "g_plurale",
+"it": "I ragazzi mangiano le mele.",
+"fr": "Les garçons mangent les pommes."
+},
+{
+"id": "s060",
+"u": "g_plurale",
+"it": "Le amiche di Anna sono simpatiche.",
+"fr": "Les amies d'Anna sont sympathiques."
+},
+{
+"id": "s061",
+"u": "g_plurale",
+"it": "Ci sono due libri sul tavolo.",
+"fr": "Il y a deux livres sur la table."
+},
+{
+"id": "s062",
+"u": "casa",
+"it": "La mia casa ha due camere e una cucina.",
+"fr": "Ma maison a deux chambres et une cuisine."
+},
+{
+"id": "s063",
+"u": "casa",
+"it": "Il bagno è a sinistra della camera.",
+"fr": "La salle de bain est à gauche de la chambre."
+},
+{
+"id": "s064",
+"u": "casa",
+"it": "Apro la finestra e chiudo la porta.",
+"fr": "J'ouvre la fenêtre et je ferme la porte."
+},
+{
+"id": "s065",
+"u": "casa",
+"it": "Il tavolo e le sedie sono nuovi.",
+"fr": "La table et les chaises sont neuves."
+},
+{
+"id": "s066",
+"u": "casa",
+"it": "Dove sono le chiavi di casa?",
+"fr": "Où sont les clés de la maison ?"
+},
+{
+"id": "s067",
+"u": "casa",
+"it": "Nel giardino c'è un albero grande.",
+"fr": "Dans le jardin, il y a un grand arbre."
+},
+{
+"id": "s068",
+"u": "casa",
+"it": "Salgo la scala fino al piano di sopra.",
+"fr": "Je monte l'escalier jusqu'à l'étage."
+},
+{
+"id": "s069",
+"u": "casa",
+"it": "Il divano è nel salotto, la lampada è vicino al letto.",
+"fr": "Le canapé est dans le salon, la lampe est près du lit."
+},
+{
+"id": "s070",
+"u": "casa",
+"it": "Lo specchio è sul muro del bagno.",
+"fr": "Le miroir est sur le mur de la salle de bain."
+},
+{
+"id": "s071",
+"u": "casa",
+"it": "Nell'armadio ci sono i vestiti.",
+"fr": "Dans l'armoire, il y a les vêtements."
+},
+{
+"id": "s072",
+"u": "casa",
+"it": "Il tetto è rosso e il pavimento è bianco.",
+"fr": "Le toit est rouge et le sol est blanc."
+},
+{
+"id": "s073",
+"u": "colori",
+"it": "La casa è bianca e il tetto è rosso.",
+"fr": "La maison est blanche et le toit est rouge."
+},
+{
+"id": "s074",
+"u": "colori",
+"it": "Il mare è blu e l'erba è verde.",
+"fr": "La mer est bleue et l'herbe est verte."
+},
+{
+"id": "s075",
+"u": "colori",
+"it": "Il gatto nero dorme sul divano grigio.",
+"fr": "Le chat noir dort sur le canapé gris."
+},
+{
+"id": "s076",
+"u": "colori",
+"it": "Il sole è giallo e la luna è bianca.",
+"fr": "Le soleil est jaune et la lune est blanche."
+},
+{
+"id": "s077",
+"u": "colori",
+"it": "Questo vestito è bello ma troppo grande.",
+"fr": "Cette robe est belle mais trop grande."
+},
+{
+"id": "s078",
+"u": "colori",
+"it": "Il caffè è caldo, la birra è fredda.",
+"fr": "Le café est chaud, la bière est froide."
+},
+{
+"id": "s079",
+"u": "colori",
+"it": "La casa è piccola, ma è nuova.",
+"fr": "La maison est petite, mais elle est neuve."
+},
+{
+"id": "s080",
+"u": "colori",
+"it": "Il mio cane è vecchio, ma è molto bello.",
+"fr": "Mon chien est vieux, mais il est très beau."
+},
+{
+"id": "s081",
+"u": "colori",
+"it": "Questo esercizio è facile.",
+"fr": "Cet exercice est facile."
+},
+{
+"id": "s082",
+"u": "colori",
+"it": "Ho una borsa marrone e una sciarpa rosa.",
+"fr": "J'ai un sac marron et une écharpe rose."
+},
+{
+"id": "s083",
+"u": "colori",
+"it": "Il fiore viola e il fiore arancione sono belli.",
+"fr": "La fleur violette et la fleur orange sont belles."
+},
+{
+"id": "s084",
+"u": "g_possessivi",
+"it": "La mia famiglia è grande.",
+"fr": "Ma famille est grande."
+},
+{
+"id": "s085",
+"u": "g_possessivi",
+"it": "Tuo fratello abita a Milano?",
+"fr": "Ton frère habite à Milan ?"
+},
+{
+"id": "s086",
+"u": "g_possessivi",
+"it": "Questa è la nostra casa.",
+"fr": "Voici notre maison."
+},
+{
+"id": "s087",
+"u": "g_possessivi",
+"it": "I miei genitori sono in vacanza.",
+"fr": "Mes parents sont en vacances."
+},
+{
+"id": "s088",
+"u": "verbi",
+"it": "Voglio mangiare una pizza stasera.",
+"fr": "Je veux manger une pizza ce soir."
+},
+{
+"id": "s089",
+"u": "verbi",
+"it": "Devo lavorare fino alle sei.",
+"fr": "Je dois travailler jusqu'à six heures."
+},
+{
+"id": "s090",
+"u": "verbi",
+"it": "Non posso venire domani.",
+"fr": "Je ne peux pas venir demain."
+},
+{
+"id": "s091",
+"u": "verbi",
+"it": "Vuoi bere un caffè o un tè?",
+"fr": "Tu veux boire un café ou un thé ?"
+},
+{
+"id": "s092",
+"u": "verbi",
+"it": "Non so scrivere questa parola.",
+"fr": "Je ne sais pas écrire ce mot."
+},
+{
+"id": "s093",
+"u": "verbi",
+"it": "Vedo un gatto sul tetto.",
+"fr": "Je vois un chat sur le toit."
+},
+{
+"id": "s094",
+"u": "verbi",
+"it": "Amo leggere un libro la sera.",
+"fr": "J'aime lire un livre le soir."
+},
+{
+"id": "s095",
+"u": "verbi",
+"it": "Sai parlare tre lingue?",
+"fr": "Tu sais parler trois langues ?"
+},
+{
+"id": "s096",
+"u": "verbi",
+"it": "Devo dormire: sono stanco.",
+"fr": "Je dois dormir : je suis fatigué."
+},
+{
+"id": "s097",
+"u": "verbi",
+"it": "Voglio capire l'italiano.",
+"fr": "Je veux comprendre l'italien."
+},
+{
+"id": "s098",
+"u": "verbi",
+"it": "Posso prendere il tuo libro?",
+"fr": "Je peux prendre ton livre ?"
+},
+{
+"id": "s099",
+"u": "verbi",
+"it": "Dobbiamo andare a casa presto.",
+"fr": "Nous devons rentrer tôt."
+},
+{
+"id": "s100",
+"u": "c_passato",
+"it": "Ieri ho mangiato il pesce.",
+"fr": "Hier, j'ai mangé du poisson."
+},
+{
+"id": "s101",
+"u": "c_passato",
+"it": "Abbiamo parlato con il capo.",
+"fr": "Nous avons parlé avec le chef."
+},
+{
+"id": "s102",
+"u": "c_passato",
+"it": "Ho letto un libro bellissimo.",
+"fr": "J'ai lu un livre magnifique."
+},
+{
+"id": "s103",
+"u": "c_passato",
+"it": "Hai capito la lezione?",
+"fr": "Tu as compris la leçon ?"
+},
+{
+"id": "s104",
+"u": "c_passato",
+"it": "Ho preso il treno delle otto.",
+"fr": "J'ai pris le train de huit heures."
+},
+{
+"id": "s105",
+"u": "g_ausiliari",
+"it": "Sono andato al mercato stamattina.",
+"fr": "Je suis allé au marché ce matin."
+},
+{
+"id": "s106",
+"u": "g_ausiliari",
+"it": "Lei è arrivata tardi ieri.",
+"fr": "Elle est arrivée tard hier."
+},
+{
+"id": "s107",
+"u": "g_ausiliari",
+"it": "Siamo stati a casa tutto il giorno.",
+"fr": "Nous sommes restés à la maison toute la journée."
+},
+{
+"id": "s108",
+"u": "tempo",
+"it": "Oggi è lunedì e domani è martedì.",
+"fr": "Aujourd'hui, c'est lundi et demain, c'est mardi."
+},
+{
+"id": "s109",
+"u": "tempo",
+"it": "Ieri era domenica: non lavoro mai di domenica.",
+"fr": "Hier, c'était dimanche : je ne travaille jamais le dimanche."
+},
+{
+"id": "s110",
+"u": "tempo",
+"it": "Il sabato mi alzo tardi e il venerdì presto.",
+"fr": "Le samedi, je me lève tard et le vendredi tôt."
+},
+{
+"id": "s111",
+"u": "tempo",
+"it": "Una settimana ha sette giorni e un mese ha quattro settimane.",
+"fr": "Une semaine a sept jours et un mois a quatre semaines."
+},
+{
+"id": "s112",
+"u": "tempo",
+"it": "Che ore sono adesso?",
+"fr": "Quelle heure est-il maintenant ?"
+},
+{
+"id": "s113",
+"u": "tempo",
+"it": "Mercoledì e giovedì lavoro sempre.",
+"fr": "Le mercredi et le jeudi, je travaille toujours."
+},
+{
+"id": "s114",
+"u": "tempo",
+"it": "L'anno prossimo vado in Italia.",
+"fr": "L'année prochaine, je vais en Italie."
+},
+{
+"id": "s115",
+"u": "tempo",
+"it": "Non mangio mai la carne la sera.",
+"fr": "Je ne mange jamais de viande le soir."
+},
+{
+"id": "s116",
+"u": "tempo",
+"it": "Domani è un altro giorno.",
+"fr": "Demain est un autre jour."
+},
+{
+"id": "s117",
+"u": "tempo",
+"it": "Adesso ho l'ora libera.",
+"fr": "Maintenant, j'ai une heure libre."
+},
+{
+"id": "s118",
+"u": "citta",
+"it": "La stazione è a destra, la banca è a sinistra.",
+"fr": "La gare est à droite, la banque est à gauche."
+},
+{
+"id": "s119",
+"u": "citta",
+"it": "Vai dritto fino alla piazza.",
+"fr": "Tu vas tout droit jusqu'à la place."
+},
+{
+"id": "s120",
+"u": "citta",
+"it": "Il treno parte dalla stazione alle nove.",
+"fr": "Le train part de la gare à neuf heures."
+},
+{
+"id": "s121",
+"u": "citta",
+"it": "Compro il biglietto per l'autobus.",
+"fr": "J'achète le billet de bus."
+},
+{
+"id": "s122",
+"u": "citta",
+"it": "La farmacia è vicino all'ospedale.",
+"fr": "La pharmacie est près de l'hôpital."
+},
+{
+"id": "s123",
+"u": "citta",
+"it": "La chiesa è nella piazza, vicino al ponte.",
+"fr": "L'église est sur la place, près du pont."
+},
+{
+"id": "s124",
+"u": "citta",
+"it": "Il negozio e il mercato sono nella stessa strada.",
+"fr": "Le magasin et le marché sont dans la même rue."
+},
+{
+"id": "s125",
+"u": "citta",
+"it": "Prendo la macchina, non l'aereo.",
+"fr": "Je prends la voiture, pas l'avion."
+},
+{
+"id": "s126",
+"u": "citta",
+"it": "L'albergo è in centro città.",
+"fr": "L'hôtel est au centre-ville."
+},
+{
+"id": "s127",
+"u": "g_preposizioni",
+"it": "Vado al mercato con la mia amica.",
+"fr": "Je vais au marché avec mon amie."
+},
+{
+"id": "s128",
+"u": "g_preposizioni",
+"it": "Il libro è sul tavolo, nella borsa.",
+"fr": "Le livre est sur la table, dans le sac."
+},
+{
+"id": "s129",
+"u": "g_preposizioni",
+"it": "Torno dal lavoro alle sei.",
+"fr": "Je rentre du travail à six heures."
+},
+{
+"id": "s130",
+"u": "c_imperfetto",
+"it": "Da bambino giocavo nel giardino della nonna.",
+"fr": "Enfant, je jouais dans le jardin de ma grand-mère."
+},
+{
+"id": "s131",
+"u": "c_imperfetto",
+"it": "Quando ero piccolo, mangiavo sempre il riso.",
+"fr": "Quand j'étais petit, je mangeais toujours du riz."
+},
+{
+"id": "s132",
+"u": "c_imperfetto",
+"it": "Mia madre cucinava il pesce ogni venerdì.",
+"fr": "Ma mère cuisinait du poisson chaque vendredi."
+},
+{
+"id": "s133",
+"u": "corpo",
+"it": "Ho mal di testa e mal di schiena.",
+"fr": "J'ai mal à la tête et au dos."
+},
+{
+"id": "s134",
+"u": "corpo",
+"it": "Lavo le mani e la faccia.",
+"fr": "Je me lave les mains et le visage."
+},
+{
+"id": "s135",
+"u": "corpo",
+"it": "Ha gli occhi verdi e i capelli neri.",
+"fr": "Elle a les yeux verts et les cheveux noirs."
+},
+{
+"id": "s136",
+"u": "corpo",
+"it": "Mi fa male il piede destro.",
+"fr": "J'ai mal au pied droit."
+},
+{
+"id": "s137",
+"u": "corpo",
+"it": "Il cuore batte forte.",
+"fr": "Le cœur bat fort."
+},
+{
+"id": "s138",
+"u": "corpo",
+"it": "Ho male al braccio e alla gamba.",
+"fr": "J'ai mal au bras et à la jambe."
+},
+{
+"id": "s139",
+"u": "corpo",
+"it": "Ho male al ginocchio e alla spalla.",
+"fr": "J'ai mal au genou et à l'épaule."
+},
+{
+"id": "s140",
+"u": "corpo",
+"it": "Il naso e la bocca sono sul viso.",
+"fr": "Le nez et la bouche sont sur le visage."
+},
+{
+"id": "s141",
+"u": "corpo",
+"it": "La pelle è fredda e il collo è rosso.",
+"fr": "La peau est froide et le cou est rouge."
+},
+{
+"id": "s142",
+"u": "corpo",
+"it": "Mi lavo i denti dopo la colazione.",
+"fr": "Je me brosse les dents après le petit-déjeuner."
+},
+{
+"id": "s143",
+"u": "natura",
+"it": "Il sole è caldo e il cielo è blu.",
+"fr": "Le soleil est chaud et le ciel est bleu."
+},
+{
+"id": "s144",
+"u": "natura",
+"it": "La luna e le stelle brillano sul mare.",
+"fr": "La lune et les étoiles brillent sur la mer."
+},
+{
+"id": "s145",
+"u": "natura",
+"it": "Oggi c'è il vento e domani c'è la pioggia.",
+"fr": "Aujourd'hui il y a du vent et demain de la pluie."
+},
+{
+"id": "s146",
+"u": "natura",
+"it": "In montagna c'è la neve.",
+"fr": "En montagne, il y a de la neige."
+},
+{
+"id": "s147",
+"u": "natura",
+"it": "Il fiume e il lago sono vicini al bosco.",
+"fr": "Le fleuve et le lac sont près du bois."
+},
+{
+"id": "s148",
+"u": "natura",
+"it": "Il cane corre nell'erba.",
+"fr": "Le chien court dans l'herbe."
+},
+{
+"id": "s149",
+"u": "natura",
+"it": "Il gatto guarda l'uccello sull'albero.",
+"fr": "Le chat regarde l'oiseau sur l'arbre."
+},
+{
+"id": "s150",
+"u": "natura",
+"it": "Il cavallo mangia l'erba.",
+"fr": "Le cheval mange l'herbe."
+},
+{
+"id": "s151",
+"u": "natura",
+"it": "Questo fiore cresce sulla terra.",
+"fr": "Cette fleur pousse dans la terre."
+},
+{
+"id": "s152",
+"u": "g_pronomi",
+"it": "Lo vedo e lo chiamo.",
+"fr": "Je le vois et je l'appelle."
+},
+{
+"id": "s153",
+"u": "g_pronomi",
+"it": "Le scrivo una lettera.",
+"fr": "Je lui écris une lettre."
+},
+{
+"id": "s154",
+"u": "g_pronomi",
+"it": "Mi dai il libro, per favore?",
+"fr": "Tu me donnes le livre, s'il te plaît ?"
+},
+{
+"id": "s155",
+"u": "c_futuro",
+"it": "Domani andrò al mare.",
+"fr": "Demain, j'irai à la mer."
+},
+{
+"id": "s156",
+"u": "c_futuro",
+"it": "L'anno prossimo studierò a Roma.",
+"fr": "L'année prochaine, j'étudierai à Rome."
+},
+{
+"id": "s157",
+"u": "c_futuro",
+"it": "Mangeremo il pesce stasera.",
+"fr": "Nous mangerons du poisson ce soir."
+},
+{
+"id": "s158",
+"u": "espressioni",
+"it": "Quanto costa questo vestito?",
+"fr": "Combien coûte cette robe ?"
+},
+{
+"id": "s159",
+"u": "espressioni",
+"it": "Non capisco: parla francese?",
+"fr": "Je ne comprends pas : parlez-vous français ?"
+},
+{
+"id": "s160",
+"u": "espressioni",
+"it": "Ho fame e ho sete, andiamo!",
+"fr": "J'ai faim et j'ai soif, allons-y !"
+},
+{
+"id": "s161",
+"u": "espressioni",
+"it": "Che ore sono? Sono stanco.",
+"fr": "Quelle heure est-il ? Je suis fatigué."
+},
+{
+"id": "s162",
+"u": "espressioni",
+"it": "Mi piace il mare. Che bello!",
+"fr": "J'aime la mer. Que c'est beau !"
+},
+{
+"id": "s163",
+"u": "espressioni",
+"it": "Non lo so, forse domani.",
+"fr": "Je ne sais pas, peut-être demain."
+},
+{
+"id": "s164",
+"u": "espressioni",
+"it": "Certo, allora andiamo!",
+"fr": "Bien sûr, alors allons-y !"
+},
+{
+"id": "s165",
+"u": "espressioni",
+"it": "Basta! Non voglio più parlare.",
+"fr": "Ça suffit ! Je ne veux plus parler."
+},
+{
+"id": "s166",
+"u": "espressioni",
+"it": "Aiuto! Dov'è la stazione?",
+"fr": "Au secours ! Où est la gare ?"
+},
+{
+"id": "s167",
+"u": "espressioni",
+"it": "Tutto bene? — Sì, tutto bene.",
+"fr": "Tout va bien ? — Oui, tout va bien."
+},
+{
+"id": "s168",
+"u": "lavoro",
+"it": "Il mio lavoro è interessante.",
+"fr": "Mon travail est intéressant."
+},
+{
+"id": "s169",
+"u": "lavoro",
+"it": "Il capo è in ufficio con il collega.",
+"fr": "Le chef est au bureau avec le collègue."
+},
+{
+"id": "s170",
+"u": "lavoro",
+"it": "Domani c'è una riunione importante.",
+"fr": "Demain, il y a une réunion importante."
+},
+{
+"id": "s171",
+"u": "lavoro",
+"it": "Il cliente firma il contratto oggi.",
+"fr": "Le client signe le contrat aujourd'hui."
+},
+{
+"id": "s172",
+"u": "lavoro",
+"it": "Lo stipendio arriva alla fine del mese.",
+"fr": "Le salaire arrive à la fin du mois."
+},
+{
+"id": "s173",
+"u": "lavoro",
+"it": "Ho un colloquio per un nuovo lavoro.",
+"fr": "J'ai un entretien pour un nouveau travail."
+},
+{
+"id": "s174",
+"u": "lavoro",
+"it": "Studio all'università e faccio l'esame a giugno.",
+"fr": "J'étudie à l'université et je passe l'examen en juin."
+},
+{
+"id": "s175",
+"u": "lavoro",
+"it": "Questa azienda vuole assumere un dipendente.",
+"fr": "Cette entreprise veut embaucher un salarié."
+},
+{
+"id": "s176",
+"u": "lavoro",
+"it": "Il compito è difficile, ma la scadenza è lontana.",
+"fr": "La tâche est difficile, mais l'échéance est loin."
+},
+{
+"id": "s177",
+"u": "lavoro",
+"it": "Ho due settimane di ferie in estate.",
+"fr": "J'ai deux semaines de congés en été."
+},
+{
+"id": "s178",
+"u": "c_condizionale",
+"it": "Vorrei un caffè, per favore.",
+"fr": "Je voudrais un café, s'il vous plaît."
+},
+{
+"id": "s179",
+"u": "c_condizionale",
+"it": "Mi piacerebbe vivere in Italia.",
+"fr": "J'aimerais vivre en Italie."
+},
+{
+"id": "s180",
+"u": "c_condizionale",
+"it": "Potresti aiutarmi, per favore?",
+"fr": "Pourrais-tu m'aider, s'il te plaît ?"
+},
+{
+"id": "s181",
+"u": "emozioni",
+"it": "Sono felice, ma mia sorella è triste.",
+"fr": "Je suis heureux, mais ma sœur est triste."
+},
+{
+"id": "s182",
+"u": "emozioni",
+"it": "Il mio capo è arrabbiato e preoccupato.",
+"fr": "Mon chef est en colère et inquiet."
+},
+{
+"id": "s183",
+"u": "emozioni",
+"it": "Sono contento e orgoglioso di te.",
+"fr": "Je suis content et fier de toi."
+},
+{
+"id": "s184",
+"u": "emozioni",
+"it": "Marco è timido, ma è molto gentile.",
+"fr": "Marco est timide, mais il est très gentil."
+},
+{
+"id": "s185",
+"u": "emozioni",
+"it": "Anna è simpatica; il suo collega è antipatico.",
+"fr": "Anna est sympathique ; son collègue est antipathique."
+},
+{
+"id": "s186",
+"u": "emozioni",
+"it": "Ha paura del cane, ma io non ho paura.",
+"fr": "Il a peur du chien, mais moi, je n'ai pas peur."
+},
+{
+"id": "s187",
+"u": "emozioni",
+"it": "Sono deluso: ero molto innamorato.",
+"fr": "Je suis déçu : j'étais très amoureux."
+},
+{
+"id": "s188",
+"u": "emozioni",
+"it": "Il bambino è geloso e un po' pigro.",
+"fr": "L'enfant est jaloux et un peu paresseux."
+},
+{
+"id": "s189",
+"u": "emozioni",
+"it": "Siamo sorpresi dalla gioia di tutti.",
+"fr": "Nous sommes surpris par la joie de tous."
+},
+{
+"id": "s190",
+"u": "emozioni",
+"it": "Provo vergogna e rabbia insieme.",
+"fr": "J'éprouve de la honte et de la colère en même temps."
+},
+{
+"id": "s191",
+"u": "emozioni",
+"it": "Luca è coraggioso e Paolo è pigro.",
+"fr": "Luca est courageux et Paolo est paresseux."
+},
+{
+"id": "s192",
+"u": "societa",
+"it": "Il governo vuole cambiare la legge.",
+"fr": "Le gouvernement veut changer la loi."
+},
+{
+"id": "s193",
+"u": "societa",
+"it": "Il sindaco parla con i cittadini.",
+"fr": "Le maire parle avec les citoyens."
+},
+{
+"id": "s194",
+"u": "societa",
+"it": "Leggo il giornale ogni mattina.",
+"fr": "Je lis le journal chaque matin."
+},
+{
+"id": "s195",
+"u": "societa",
+"it": "Domani c'è uno sciopero nella città.",
+"fr": "Demain, il y a une grève dans la ville."
+},
+{
+"id": "s196",
+"u": "societa",
+"it": "Dopo la guerra viene la pace.",
+"fr": "Après la guerre vient la paix."
+},
+{
+"id": "s197",
+"u": "societa",
+"it": "Le elezioni sono importanti per il paese.",
+"fr": "Les élections sont importantes pour le pays."
+},
+{
+"id": "s198",
+"u": "societa",
+"it": "Ho una notizia importante da darti.",
+"fr": "J'ai une nouvelle importante à te donner."
+},
+{
+"id": "s199",
+"u": "societa",
+"it": "La disoccupazione è un problema grave.",
+"fr": "Le chômage est un problème grave."
+},
+{
+"id": "s200",
+"u": "societa",
+"it": "Tutti hanno diritto alla sanità pubblica.",
+"fr": "Tout le monde a droit à la santé publique."
+},
+{
+"id": "s201",
+"u": "societa",
+"it": "La crisi è finita; adesso c'è lo sviluppo.",
+"fr": "La crise est finie ; maintenant, il y a le développement."
+},
+{
+"id": "s202",
+"u": "connettori",
+"it": "Sono stanco, però voglio uscire.",
+"fr": "Je suis fatigué, mais je veux sortir."
+},
+{
+"id": "s203",
+"u": "connettori",
+"it": "Piove, quindi resto a casa.",
+"fr": "Il pleut, donc je reste à la maison."
+},
+{
+"id": "s204",
+"u": "connettori",
+"it": "Non esco perché sono malato.",
+"fr": "Je ne sors pas parce que je suis malade."
+},
+{
+"id": "s205",
+"u": "connettori",
+"it": "Lei lavora mentre io dormo.",
+"fr": "Elle travaille pendant que je dors."
+},
+{
+"id": "s206",
+"u": "connettori",
+"it": "Ho già mangiato e ho anche bevuto.",
+"fr": "J'ai déjà mangé et j'ai aussi bu."
+},
+{
+"id": "s207",
+"u": "connettori",
+"it": "Purtroppo non posso venire.",
+"fr": "Malheureusement, je ne peux pas venir."
+},
+{
+"id": "s208",
+"u": "connettori",
+"it": "Sono finalmente arrivato!",
+"fr": "Je suis enfin arrivé !"
+},
+{
+"id": "s209",
+"u": "connettori",
+"it": "È abbastanza tardi, ormai.",
+"fr": "Il est assez tard, désormais."
+},
+{
+"id": "s210",
+"u": "connettori",
+"it": "Infatti ho ragione, comunque.",
+"fr": "En effet, j'ai raison, de toute façon."
+},
+{
+"id": "s211",
+"u": "connettori",
+"it": "Voglio almeno un po' di pace.",
+"fr": "Je veux au moins un peu de paix."
+},
+{
+"id": "s212",
+"u": "connettori",
+"it": "È stanco, tuttavia continua a lavorare.",
+"fr": "Il est fatigué ; toutefois, il continue à travailler."
+},
+{
+"id": "s213",
+"u": "connettori",
+"it": "Lui mangia, invece io non ho fame.",
+"fr": "Lui mange, tandis que moi, je n'ai pas faim."
+},
+{
+"id": "s214",
+"u": "verbi2",
+"it": "Mi sveglio alle sette e mi alzo subito.",
+"fr": "Je me réveille à sept heures et je me lève tout de suite."
+},
+{
+"id": "s215",
+"u": "verbi2",
+"it": "Mi vesto e poi esco di casa.",
+"fr": "Je m'habille puis je sors de la maison."
+},
+{
+"id": "s216",
+"u": "verbi2",
+"it": "Aspetto l'autobus e cerco il biglietto.",
+"fr": "J'attends le bus et je cherche le billet."
+},
+{
+"id": "s217",
+"u": "g_congiuntivo",
+"it": "Penso che sia un errore.",
+"fr": "Je pense que c'est une erreur."
+},
+{
+"id": "s218",
+"u": "verbi2",
+"it": "Ho trovato le chiavi dopo un'ora.",
+"fr": "J'ai trouvé les clés au bout d'une heure."
+},
+{
+"id": "s219",
+"u": "verbi2",
+"it": "Torno a casa e apro la porta.",
+"fr": "Je rentre à la maison et j'ouvre la porte."
+},
+{
+"id": "s220",
+"u": "verbi2",
+"it": "Chiedo la strada e lui risponde subito.",
+"fr": "Je demande le chemin et il répond tout de suite."
+},
+{
+"id": "s221",
+"u": "verbi2",
+"it": "Non dimenticare di chiudere la finestra.",
+"fr": "N'oublie pas de fermer la fenêtre."
+},
+{
+"id": "s222",
+"u": "verbi2",
+"it": "Vogliamo vincere ma non vogliamo perdere.",
+"fr": "Nous voulons gagner mais nous ne voulons pas perdre."
+},
+{
+"id": "s223",
+"u": "verbi2",
+"it": "Devi scegliere: questo o quello?",
+"fr": "Tu dois choisir : celui-ci ou celui-là ?"
+},
+{
+"id": "s224",
+"u": "g_congiuntivo",
+"it": "Credo che tu abbia ragione.",
+"fr": "Je crois que tu as raison."
+},
+{
+"id": "s225",
+"u": "verbi2",
+"it": "Non ricordo il suo nome.",
+"fr": "Je ne me souviens pas de son nom."
+},
+{
+"id": "s226",
+"u": "modi",
+"it": "In bocca al lupo per l'esame!",
+"fr": "Bonne chance pour l'examen !"
+},
+{
+"id": "s227",
+"u": "modi",
+"it": "Non vedo l'ora di partire!",
+"fr": "J'ai hâte de partir !"
+},
+{
+"id": "s228",
+"u": "modi",
+"it": "Dopo cena facciamo due passi.",
+"fr": "Après le dîner, nous allons faire un petit tour."
+},
+{
+"id": "s229",
+"u": "modi",
+"it": "Oggi faccio la spesa al mercato.",
+"fr": "Aujourd'hui, je fais les courses au marché."
+},
+{
+"id": "s230",
+"u": "modi",
+"it": "Ho fretta: il treno parte presto.",
+"fr": "Je suis pressé : le train part bientôt."
+},
+{
+"id": "s231",
+"u": "modi",
+"it": "Sono al verde fino a fine mese.",
+"fr": "Je suis fauché jusqu'à la fin du mois."
+},
+{
+"id": "s232",
+"u": "modi",
+"it": "Stai zitto e ascolta!",
+"fr": "Tais-toi et écoute !"
+},
+{
+"id": "s233",
+"u": "modi",
+"it": "Mi raccomando, non dimenticare!",
+"fr": "Je compte sur toi, n'oublie pas !"
+},
+{
+"id": "s234",
+"u": "modi",
+"it": "Dai, andiamo, siamo in ritardo!",
+"fr": "Allez, on y va, nous sommes en retard !"
+},
+{
+"id": "s235",
+"u": "modi",
+"it": "Boh, non so che cosa fare.",
+"fr": "Aucune idée, je ne sais pas quoi faire."
+},
+{
+"id": "s236",
+"u": "modi",
+"it": "Ci vuole pazienza con i bambini.",
+"fr": "Il faut de la patience avec les enfants."
+},
+{
+"id": "s237",
+"u": "verbi_avanzati",
+"it": "Mi rendo conto del problema.",
+"fr": "Je me rends compte du problème."
+},
+{
+"id": "s238",
+"u": "verbi_avanzati",
+"it": "Riesco a finire il lavoro oggi.",
+"fr": "J'arrive à finir le travail aujourd'hui."
+},
+{
+"id": "s239",
+"u": "verbi_avanzati",
+"it": "Non mi arrendo mai.",
+"fr": "Je n'abandonne jamais."
+},
+{
+"id": "s240",
+"u": "verbi_avanzati",
+"it": "Sbrigati, il treno parte!",
+"fr": "Dépêche-toi, le train part !"
+},
+{
+"id": "s241",
+"u": "verbi_avanzati",
+"it": "Dobbiamo affrontare questa sfida.",
+"fr": "Nous devons affronter ce défi."
+},
+{
+"id": "s242",
+"u": "verbi_avanzati",
+"it": "Non sopporto il rumore.",
+"fr": "Je ne supporte pas le bruit."
+},
+{
+"id": "s243",
+"u": "verbi_avanzati",
+"it": "Voglio ottenere un buon risultato.",
+"fr": "Je veux obtenir un bon résultat."
+},
+{
+"id": "s244",
+"u": "verbi_avanzati",
+"it": "Smetto di fumare domani.",
+"fr": "J'arrête de fumer demain."
+},
+{
+"id": "s245",
+"u": "verbi_avanzati",
+"it": "Mi annoio quando piove.",
+"fr": "Je m'ennuie quand il pleut."
+},
+{
+"id": "s246",
+"u": "verbi_avanzati",
+"it": "Non lamentarti sempre!",
+"fr": "Ne te plains pas tout le temps !"
+},
+{
+"id": "s247",
+"u": "verbi_avanzati",
+"it": "Ho rimandato la riunione a venerdì.",
+"fr": "J'ai reporté la réunion à vendredi."
+},
+{
+"id": "s248",
+"u": "verbi_avanzati",
+"it": "Raggiungiamo la cima prima di sera.",
+"fr": "Nous atteignons le sommet avant le soir."
+},
+{
+"id": "s249",
+"u": "aggettivi",
+"it": "Il film è noioso e il finale è deludente.",
+"fr": "Le film est ennuyeux et la fin est décevante."
+},
+{
+"id": "s250",
+"u": "aggettivi",
+"it": "Questa città è affascinante.",
+"fr": "Cette ville est fascinante."
+},
+{
+"id": "s251",
+"u": "aggettivi",
+"it": "Il mio vicino è un uomo testardo.",
+"fr": "Mon voisin est un homme têtu."
+},
+{
+"id": "s252",
+"u": "aggettivi",
+"it": "L'albergo è accogliente e l'ospite è spiritoso.",
+"fr": "L'hôtel est accueillant et l'hôte est plein d'esprit."
+},
+{
+"id": "s253",
+"u": "aggettivi",
+"it": "Questo lavoro è faticoso ma affidabile.",
+"fr": "Ce travail est fatigant mais fiable."
+},
+{
+"id": "s254",
+"u": "aggettivi",
+"it": "La strada di montagna è pericolosa.",
+"fr": "La route de montagne est dangereuse."
+},
+{
+"id": "s255",
+"u": "aggettivi",
+"it": "Sei un po' permaloso, e anche pignolo.",
+"fr": "Tu es un peu susceptible, et aussi pointilleux."
+},
+{
+"id": "s256",
+"u": "aggettivi",
+"it": "Il gatto è furbo, il cane è goffo.",
+"fr": "Le chat est rusé, le chien est maladroit."
+},
+{
+"id": "s257",
+"u": "aggettivi",
+"it": "Sono stufo di aspettare.",
+"fr": "J'en ai marre d'attendre."
+},
+{
+"id": "s258",
+"u": "economia",
+"it": "Ogni mese pago l'affitto e la bolletta.",
+"fr": "Chaque mois, je paie le loyer et la facture."
+},
+{
+"id": "s259",
+"u": "economia",
+"it": "Con lo sconto risparmio dieci euro.",
+"fr": "Avec la remise, j'économise dix euros."
+},
+{
+"id": "s260",
+"u": "economia",
+"it": "Il prestito è un debito da restituire.",
+"fr": "Le prêt est une dette à rembourser."
+},
+{
+"id": "s261",
+"u": "economia",
+"it": "Il commercialista prepara il bilancio.",
+"fr": "L'expert-comptable prépare le bilan."
+},
+{
+"id": "s262",
+"u": "economia",
+"it": "Il mio reddito è basso e le spese sono alte.",
+"fr": "Mon revenu est bas et les dépenses sont élevées."
+},
+{
+"id": "s263",
+"u": "economia",
+"it": "Chiedo un preventivo per il lavoro.",
+"fr": "Je demande un devis pour les travaux."
+},
+{
+"id": "s264",
+"u": "economia",
+"it": "Dopo l'inflazione, ogni risparmio è importante.",
+"fr": "Avec l'inflation, chaque économie compte."
+},
+{
+"id": "s265",
+"u": "economia",
+"it": "Il negozio ha fatto fallimento.",
+"fr": "Le magasin a fait faillite."
+},
+{
+"id": "s266",
+"u": "salute",
+"it": "Ho la febbre, la tosse e il raffreddore.",
+"fr": "J'ai de la fièvre, de la toux et un rhume."
+},
+{
+"id": "s267",
+"u": "salute",
+"it": "Il medico mi dà una ricetta.",
+"fr": "Le médecin me donne une ordonnance."
+},
+{
+"id": "s268",
+"u": "salute",
+"it": "Sono allergico al latte.",
+"fr": "Je suis allergique au lait."
+},
+{
+"id": "s269",
+"u": "salute",
+"it": "Vado al pronto soccorso: ho un forte dolore.",
+"fr": "Je vais aux urgences : j'ai une forte douleur."
+},
+{
+"id": "s270",
+"u": "salute",
+"it": "Metto un cerotto sulla ferita.",
+"fr": "Je mets un pansement sur la blessure."
+},
+{
+"id": "s271",
+"u": "salute",
+"it": "La visita dura venti minuti.",
+"fr": "La consultation dure vingt minutes."
+},
+{
+"id": "s272",
+"u": "salute",
+"it": "Questa cura aiuta a guarire.",
+"fr": "Ce traitement aide à guérir."
+},
+{
+"id": "s273",
+"u": "salute",
+"it": "La pressione è troppo alta.",
+"fr": "La tension est trop élevée."
+},
+{
+"id": "s274",
+"u": "cucina",
+"it": "Metto l'aglio e la cipolla nella padella.",
+"fr": "Je mets l'ail et l'oignon dans la poêle."
+},
+{
+"id": "s275",
+"u": "cucina",
+"it": "Faccio bollire l'acqua nella pentola.",
+"fr": "Je fais bouillir l'eau dans la casserole."
+},
+{
+"id": "s276",
+"u": "cucina",
+"it": "Assaggio il sugo prima di servire.",
+"fr": "Je goûte la sauce avant de servir."
+},
+{
+"id": "s277",
+"u": "cucina",
+"it": "Mescolo il sugo con il mestolo.",
+"fr": "Je mélange la sauce avec la louche."
+},
+{
+"id": "s278",
+"u": "cucina",
+"it": "Grattugio il formaggio sulla pasta.",
+"fr": "Je râpe du fromage sur les pâtes."
+},
+{
+"id": "s279",
+"u": "cucina",
+"it": "Al ristorante il coperto costa due euro.",
+"fr": "Au restaurant, le couvert coûte deux euros."
+},
+{
+"id": "s280",
+"u": "cucina",
+"it": "Lascio la mancia al cameriere.",
+"fr": "Je laisse un pourboire au serveur."
+},
+{
+"id": "s281",
+"u": "cucina",
+"it": "Con gli avanzi faccio uno spuntino.",
+"fr": "Avec les restes, je me fais un en-cas."
+},
+{
+"id": "s282",
+"u": "casa2",
+"it": "Il trasloco è domani: il proprietario ha le chiavi.",
+"fr": "Le déménagement est demain : le propriétaire a les clés."
+},
+{
+"id": "s283",
+"u": "casa2",
+"it": "L'inquilino chiama per il rubinetto rotto.",
+"fr": "Le locataire appelle pour le robinet cassé."
+},
+{
+"id": "s284",
+"u": "casa2",
+"it": "Nella cucina c'è il forno e la lavastoviglie.",
+"fr": "Dans la cuisine, il y a le four et le lave-vaisselle."
+},
+{
+"id": "s285",
+"u": "casa2",
+"it": "Metto i vestiti nel cassetto.",
+"fr": "Je range les vêtements dans le tiroir."
+},
+{
+"id": "s286",
+"u": "casa2",
+"it": "Il riscaldamento è acceso in tutto il condominio.",
+"fr": "Le chauffage est allumé dans tout l'immeuble."
+},
+{
+"id": "s287",
+"u": "casa2",
+"it": "Passo l'aspirapolvere e poi la scopa.",
+"fr": "Je passe l'aspirateur puis le balai."
+},
+{
+"id": "s288",
+"u": "ambiente",
+"it": "L'inquinamento è un problema per l'ambiente.",
+"fr": "La pollution est un problème pour l'environnement."
+},
+{
+"id": "s289",
+"u": "ambiente",
+"it": "Dopo la siccità è arrivata l'alluvione.",
+"fr": "Après la sécheresse est venue l'inondation."
+},
+{
+"id": "s290",
+"u": "ambiente",
+"it": "Facciamo la raccolta differenziata dei rifiuti.",
+"fr": "Nous faisons le tri sélectif des déchets."
+},
+{
+"id": "s291",
+"u": "ambiente",
+"it": "Il tramonto sul mare è bellissimo.",
+"fr": "Le coucher de soleil sur la mer est magnifique."
+},
+{
+"id": "s292",
+"u": "ambiente",
+"it": "L'alba e il tramonto sono i momenti migliori.",
+"fr": "L'aube et le coucher du soleil sont les meilleurs moments."
+},
+{
+"id": "s293",
+"u": "ambiente",
+"it": "C'è nebbia e la tempesta arriva.",
+"fr": "Il y a du brouillard et la tempête arrive."
+},
+{
+"id": "s294",
+"u": "ambiente",
+"it": "Il paesaggio della costa è bellissimo.",
+"fr": "Le paysage de la côte est magnifique."
+},
+{
+"id": "s295",
+"u": "astratto",
+"it": "Ogni scelta ha vantaggi e svantaggi.",
+"fr": "Chaque choix a des avantages et des inconvénients."
+},
+{
+"id": "s296",
+"u": "astratto",
+"it": "Hai fiducia in te stesso?",
+"fr": "As-tu confiance en toi ?"
+},
+{
+"id": "s297",
+"u": "astratto",
+"it": "Il successo viene dopo l'impegno.",
+"fr": "Le succès vient après l'engagement."
+},
+{
+"id": "s298",
+"u": "astratto",
+"it": "Ogni ostacolo è anche una sfida.",
+"fr": "Chaque obstacle est aussi un défi."
+},
+{
+"id": "s299",
+"u": "astratto",
+"it": "Ho un dubbio sul tuo punto di vista.",
+"fr": "J'ai un doute sur ton point de vue."
+},
+{
+"id": "s300",
+"u": "connettori2",
+"it": "Nonostante la pioggia, usciamo.",
+"fr": "Malgré la pluie, nous sortons."
+},
+{
+"id": "s301",
+"u": "connettori2",
+"it": "Studio molto, altrimenti non passo l'esame.",
+"fr": "J'étudie beaucoup, sinon je ne réussis pas l'examen."
+},
+{
+"id": "s302",
+"u": "connettori2",
+"it": "Inoltre il lavoro è ben pagato.",
+"fr": "De plus, le travail est bien payé."
+},
+{
+"id": "s303",
+"u": "connettori2",
+"it": "Resto qui finché non arrivi.",
+"fr": "Je reste ici jusqu'à ce que tu arrives."
+},
+{
+"id": "s304",
+"u": "connettori2",
+"it": "Vuoi un tè oppure un caffè?",
+"fr": "Tu veux un thé ou bien un café ?"
+},
+{
+"id": "s305",
+"u": "connettori2",
+"it": "Insomma, non è andata male.",
+"fr": "Bref, ça ne s'est pas trop mal passé."
+},
+{
+"id": "s306",
+"u": "falsi_amici",
+"it": "La fermata dell'autobus è dopo la banca.",
+"fr": "L'arrêt de bus est après la banque."
+},
+{
+"id": "s307",
+"u": "falsi_amici",
+"it": "Metto le chiavi nella tasca.",
+"fr": "Je mets les clés dans la poche."
+},
+{
+"id": "s308",
+"u": "falsi_amici",
+"it": "Compro un libro nella libreria.",
+"fr": "J'achète un livre à la librairie."
+},
+{
+"id": "s309",
+"u": "falsi_amici",
+"it": "Guardo la televisione ogni sera.",
+"fr": "Je regarde la télévision chaque soir."
+},
+{
+"id": "s310",
+"u": "falsi_amici",
+"it": "Il bambino è molto bravo a scuola.",
+"fr": "L'enfant est très doué à l'école."
+},
+{
+"id": "s311",
+"u": "falsi_amici",
+"it": "Il gabinetto è a destra.",
+"fr": "Les toilettes sont à droite."
+},
+{
+"id": "s312",
+"u": "viaggio",
+"it": "Il treno ha un ritardo di venti minuti.",
+"fr": "Le train a vingt minutes de retard."
+},
+{
+"id": "s313",
+"u": "viaggio",
+"it": "Il binario due è a destra.",
+"fr": "Le quai deux est à droite."
+},
+{
+"id": "s314",
+"u": "viaggio",
+"it": "Ho la valigia e il passaporto.",
+"fr": "J'ai la valise et le passeport."
+},
+{
+"id": "s315",
+"u": "viaggio",
+"it": "Prenoto una camera doppia in albergo.",
+"fr": "Je réserve une chambre double à l'hôtel."
+},
+{
+"id": "s316",
+"u": "viaggio",
+"it": "L'aereo parte dall'aeroporto alle sette.",
+"fr": "L'avion part de l'aéroport à sept heures."
+},
+{
+"id": "s317",
+"u": "viaggio",
+"it": "Devo noleggiare una macchina a Roma.",
+"fr": "Je dois louer une voiture à Rome."
+},
+{
+"id": "s318",
+"u": "viaggio",
+"it": "Alla dogana mostro il passaporto.",
+"fr": "À la douane, je montre mon passeport."
+},
+{
+"id": "s319",
+"u": "viaggio",
+"it": "Il volo ha un'ora di ritardo.",
+"fr": "Le vol a une heure de retard."
+},
+{
+"id": "s320",
+"u": "al_bar",
+"it": "Un cornetto e un cappuccino, per favore.",
+"fr": "Un croissant et un cappuccino, s'il vous plaît."
+},
+{
+"id": "s321",
+"u": "al_bar",
+"it": "Il cameriere porta il piatto del giorno.",
+"fr": "Le serveur apporte le plat du jour."
+},
+{
+"id": "s322",
+"u": "al_bar",
+"it": "Per primo prendo la pasta, per dolce il tiramisù.",
+"fr": "En premier plat, je prends des pâtes, en dessert le tiramisu."
+},
+{
+"id": "s323",
+"u": "al_bar",
+"it": "Vorrei prenotare un tavolo per due.",
+"fr": "Je voudrais réserver une table pour deux."
+},
+{
+"id": "s324",
+"u": "al_bar",
+"it": "Per bere, acqua frizzante, grazie.",
+"fr": "Pour boire, de l'eau pétillante, merci."
+},
+{
+"id": "s325",
+"u": "al_bar",
+"it": "La carne al sangue, per favore.",
+"fr": "La viande saignante, s'il vous plaît."
+},
+{
+"id": "s326",
+"u": "al_bar",
+"it": "Buon appetito a tutti!",
+"fr": "Bon appétit à tous !"
+},
+{
+"id": "s327",
+"u": "shopping",
+"it": "Posso provare questa giacca?",
+"fr": "Je peux essayer cette veste ?"
+},
+{
+"id": "s328",
+"u": "shopping",
+"it": "Che taglia porta? Questa gonna è stretta.",
+"fr": "Quelle taille faites-vous ? Cette jupe est serrée."
+},
+{
+"id": "s329",
+"u": "shopping",
+"it": "Ci sono i saldi in tutti i negozi.",
+"fr": "Il y a les soldes dans tous les magasins."
+},
+{
+"id": "s330",
+"u": "shopping",
+"it": "Il cartellino dice cento euro: costa troppo.",
+"fr": "L'étiquette indique cent euros : c'est trop cher."
+},
+{
+"id": "s331",
+"u": "shopping",
+"it": "Pago alla cassa con la carta.",
+"fr": "Je paie à la caisse par carte."
+},
+{
+"id": "s332",
+"u": "shopping",
+"it": "Questo cappotto è largo ma bello.",
+"fr": "Ce manteau est large mais beau."
+},
+{
+"id": "s333",
+"u": "shopping",
+"it": "La scarpa è piccola: che numero è?",
+"fr": "La chaussure est petite : quelle pointure est-ce ?"
+},
+{
+"id": "s334",
+"u": "opinioni",
+"it": "Secondo me hai ragione.",
+"fr": "Selon moi, tu as raison."
+},
+{
+"id": "s335",
+"u": "opinioni",
+"it": "A mio parere è una buona idea.",
+"fr": "À mon avis, c'est une bonne idée."
+},
+{
+"id": "s336",
+"u": "opinioni",
+"it": "Sono d'accordo, ovviamente.",
+"fr": "Je suis d'accord, évidemment."
+},
+{
+"id": "s337",
+"u": "opinioni",
+"it": "A dire il vero, non sono sicuro.",
+"fr": "À vrai dire, je n'en suis pas sûr."
+},
+{
+"id": "s338",
+"u": "opinioni",
+"it": "In fin dei conti, la scelta è tua.",
+"fr": "En fin de compte, le choix est le tien."
+},
+{
+"id": "s339",
+"u": "opinioni",
+"it": "Non ho nessuna prova, però ho un dubbio.",
+"fr": "Je n'ai aucune preuve, mais j'ai un doute."
+},
+{
+"id": "s340",
+"u": "tecnologia",
+"it": "Il mio cellulare ha la batteria scarica.",
+"fr": "Mon portable a la batterie à plat."
+},
+{
+"id": "s341",
+"u": "tecnologia",
+"it": "Cerco il caricabatterie.",
+"fr": "Je cherche le chargeur."
+},
+{
+"id": "s342",
+"u": "tecnologia",
+"it": "Scarico un file e lo salvo sul portatile.",
+"fr": "Je télécharge un fichier et je l'enregistre sur l'ordinateur portable."
+},
+{
+"id": "s343",
+"u": "tecnologia",
+"it": "Il sito non funziona senza la rete.",
+"fr": "Le site ne fonctionne pas sans réseau."
+},
+{
+"id": "s344",
+"u": "tecnologia",
+"it": "Devo aggiornare il telefono.",
+"fr": "Je dois mettre à jour le téléphone."
+},
+{
+"id": "s345",
+"u": "tecnologia",
+"it": "Ho cancellato il messaggio per errore.",
+"fr": "J'ai effacé le message par erreur."
+},
+{
+"id": "s346",
+"u": "tecnologia",
+"it": "La stampante non funziona.",
+"fr": "L'imprimante ne fonctionne pas."
+},
+{
+"id": "s347",
+"u": "proverbi",
+"it": "Chi trova un amico trova un tesoro.",
+"fr": "Qui trouve un ami trouve un trésor."
+},
+{
+"id": "s348",
+"u": "proverbi",
+"it": "Tutte le strade portano a Roma.",
+"fr": "Tous les chemins mènent à Rome."
+},
+{
+"id": "s349",
+"u": "proverbi",
+"it": "Volere è potere.",
+"fr": "Vouloir, c'est pouvoir."
+},
+{
+"id": "s350",
+"u": "sport",
+"it": "Lo sport mi piace, ma il mio passatempo preferito è la lettura.",
+"fr": "J'aime le sport, mais mon passe-temps préféré est la lecture."
+},
+{
+"id": "s351",
+"u": "sport",
+"it": "La partita comincia alle otto: la squadra è già allo stadio.",
+"fr": "Le match commence à huit heures : l'équipe est déjà au stade."
+},
+{
+"id": "s352",
+"u": "sport",
+"it": "Il tifoso canta per tutta la partita.",
+"fr": "Le supporter chante pendant tout le match."
+},
+{
+"id": "s353",
+"u": "sport",
+"it": "L'allenamento è duro, ma devo allenarsi ogni giorno.",
+"fr": "L'entraînement est dur, mais il faut s'entraîner tous les jours."
+},
+{
+"id": "s354",
+"u": "sport",
+"it": "L'arbitro fischia: è fallo!",
+"fr": "L'arbitre siffle : c'est une faute !"
+},
+{
+"id": "s355",
+"u": "sport",
+"it": "Il giocatore corre veloce con il pallone.",
+"fr": "Le joueur court vite avec le ballon."
+},
+{
+"id": "s356",
+"u": "sport",
+"it": "Le due squadre hanno deciso di pareggiare uno a uno.",
+"fr": "Les deux équipes ont fait match nul un à un."
+},
+{
+"id": "s357",
+"u": "sport",
+"it": "Vado in palestra tre volte alla settimana.",
+"fr": "Je vais à la salle de sport trois fois par semaine."
+},
+{
+"id": "s358",
+"u": "sport",
+"it": "La corsa di domenica è lunga dieci chilometri.",
+"fr": "La course de dimanche fait dix kilomètres."
+},
+{
+"id": "s359",
+"u": "sport",
+"it": "Mi piace correre al mattino e nuotare in estate.",
+"fr": "J'aime courir le matin et nager en été."
+},
+{
+"id": "s360",
+"u": "sport",
+"it": "Il campione ha vinto la gara con un minuto di vantaggio.",
+"fr": "Le champion a gagné la compétition avec une minute d'avance."
+},
+{
+"id": "s361",
+"u": "sport",
+"it": "Nel mio tempo libero faccio una passeggiata nel parco.",
+"fr": "Pendant mon temps libre, je fais une promenade dans le parc."
+},
+{
+"id": "s362",
+"u": "relazioni",
+"it": "La nostra amicizia dura da molti anni.",
+"fr": "Notre amitié dure depuis de nombreuses années."
+},
+{
+"id": "s363",
+"u": "relazioni",
+"it": "L'amore non ha età.",
+"fr": "L'amour n'a pas d'âge."
+},
+{
+"id": "s364",
+"u": "relazioni",
+"it": "Mi ha dato un bacio e un abbraccio.",
+"fr": "Il m'a donné un baiser et une étreinte."
+},
+{
+"id": "s365",
+"u": "relazioni",
+"it": "Il mio fidanzato e io ci sposiamo a giugno: sarà un bel matrimonio.",
+"fr": "Mon petit ami et moi, nous nous marions en juin : ce sera un beau mariage."
+},
+{
+"id": "s366",
+"u": "relazioni",
+"it": "Hanno deciso di sposarsi in primavera.",
+"fr": "Ils ont décidé de se marier au printemps."
+},
+{
+"id": "s367",
+"u": "relazioni",
+"it": "Dopo il divorzio, i due sono rimasti amici.",
+"fr": "Après le divorce, les deux sont restés amis."
+},
+{
+"id": "s368",
+"u": "relazioni",
+"it": "Una coppia felice litiga poco.",
+"fr": "Un couple heureux se dispute peu."
+},
+{
+"id": "s369",
+"u": "relazioni",
+"it": "Il litigio è finito con un sorriso.",
+"fr": "La dispute s'est terminée par un sourire."
+},
+{
+"id": "s370",
+"u": "relazioni",
+"it": "Non voglio litigare con te.",
+"fr": "Je ne veux pas me disputer avec toi."
+},
+{
+"id": "s371",
+"u": "relazioni",
+"it": "Posso fidarmi di te? La lealtà è molto importante.",
+"fr": "Puis-je te faire confiance ? La loyauté est très importante."
+},
+{
+"id": "s372",
+"u": "relazioni",
+"it": "La gelosia rovina le relazioni.",
+"fr": "La jalousie abîme les relations."
+},
+{
+"id": "s373",
+"u": "relazioni",
+"it": "Mi manchi tanto: quando torni?",
+"fr": "Tu me manques beaucoup : quand reviens-tu ?"
+},
+{
+"id": "s374",
+"u": "relazioni",
+"it": "Ho un appuntamento con un'amica alle cinque.",
+"fr": "J'ai un rendez-vous avec une amie à cinq heures."
+},
+{
+"id": "s375",
+"u": "relazioni",
+"it": "Il vicino è un conoscente, non un vero amico.",
+"fr": "Le voisin est une connaissance, pas un vrai ami."
+},
+{
+"id": "s376",
+"u": "relazioni",
+"it": "Mi piace la compagnia di persone allegre: con loro posso scherzare.",
+"fr": "J'aime la compagnie de personnes joyeuses : avec elles, je peux plaisanter."
+},
+{
+"id": "s377",
+"u": "arte",
+"it": "L'arte italiana è famosa in tutto il mondo.",
+"fr": "L'art italien est célèbre dans le monde entier."
+},
+{
+"id": "s378",
+"u": "arte",
+"it": "Il quadro più bello del museo è questo dipinto di un pittore veneziano.",
+"fr": "Le plus beau tableau du musée est cette peinture d'un peintre vénitien."
+},
+{
+"id": "s379",
+"u": "arte",
+"it": "La scultura in marmo è un capolavoro.",
+"fr": "La sculpture en marbre est un chef-d'œuvre."
+},
+{
+"id": "s380",
+"u": "arte",
+"it": "La mostra dell'artista apre domani.",
+"fr": "L'exposition de l'artiste ouvre demain."
+},
+{
+"id": "s381",
+"u": "arte",
+"it": "Lo scrittore ha pubblicato un nuovo romanzo.",
+"fr": "L'écrivain a publié un nouveau roman."
+},
+{
+"id": "s382",
+"u": "arte",
+"it": "Mi piace leggere una poesia prima di dormire.",
+"fr": "J'aime lire un poème avant de dormir."
+},
+{
+"id": "s383",
+"u": "arte",
+"it": "Questa sera andiamo a teatro: lo spettacolo comincia alle nove.",
+"fr": "Ce soir, nous allons au théâtre : le spectacle commence à neuf heures."
+},
+{
+"id": "s384",
+"u": "arte",
+"it": "Il regista ha scelto un attore giovane per il film.",
+"fr": "Le réalisateur a choisi un jeune acteur pour le film."
+},
+{
+"id": "s385",
+"u": "arte",
+"it": "Il cantante ha scritto una canzone sul mare.",
+"fr": "Le chanteur a écrit une chanson sur la mer."
+},
+{
+"id": "s386",
+"u": "arte",
+"it": "Questa chiesa è stata costruita nel secolo quindicesimo.",
+"fr": "Cette église a été construite au quinzième siècle."
+},
+{
+"id": "s387",
+"u": "scuola",
+"it": "La scuola comincia a settembre.",
+"fr": "L'école commence en septembre."
+},
+{
+"id": "s388",
+"u": "scuola",
+"it": "Ho dimenticato il quaderno a casa.",
+"fr": "J'ai oublié mon cahier à la maison."
+},
+{
+"id": "s389",
+"u": "scuola",
+"it": "Lo studente fa una domanda all'insegnante.",
+"fr": "L'étudiant pose une question à l'enseignant."
+},
+{
+"id": "s390",
+"u": "scuola",
+"it": "Il professore spiega la lezione alla lavagna.",
+"fr": "Le professeur explique la leçon au tableau."
+},
+{
+"id": "s391",
+"u": "scuola",
+"it": "Sulla pagella ho tutti otto: sono contento.",
+"fr": "Sur mon bulletin, j'ai que des huit : je suis content."
+},
+{
+"id": "s392",
+"u": "scuola",
+"it": "Durante l'intervallo mangio un panino.",
+"fr": "Pendant la récréation, je mange un sandwich."
+},
+{
+"id": "s393",
+"u": "scuola",
+"it": "La cattedra è vicino alla finestra.",
+"fr": "Le bureau du professeur est près de la fenêtre."
+},
+{
+"id": "s394",
+"u": "scuola",
+"it": "Per laurearsi in medicina ci vogliono sei anni.",
+"fr": "Pour obtenir un diplôme de médecine, il faut six ans."
+},
+{
+"id": "s395",
+"u": "scuola",
+"it": "L'aula è grande e luminosa.",
+"fr": "La salle de classe est grande et lumineuse."
+},
+{
+"id": "s396",
+"u": "scuola",
+"it": "Studio in biblioteca perché è silenziosa.",
+"fr": "J'étudie à la bibliothèque parce qu'elle est silencieuse."
+},
+{
+"id": "s397",
+"u": "scuola",
+"it": "La mia materia preferita è la storia.",
+"fr": "Ma matière préférée est l'histoire."
+},
+{
+"id": "s398",
+"u": "scuola",
+"it": "Ho vinto una borsa di studio per l'università.",
+"fr": "J'ai gagné une bourse d'études pour l'université."
+},
+{
+"id": "s399",
+"u": "scuola",
+"it": "Per iscriversi all'università bisogna avere la maturità.",
+"fr": "Pour s'inscrire à l'université, il faut avoir le baccalauréat."
+},
+{
+"id": "s400",
+"u": "scuola",
+"it": "Il professore può bocciare chi non studia.",
+"fr": "Le professeur peut recaler celui qui n'étudie pas."
+},
+{
+"id": "s401",
+"u": "scuola",
+"it": "Questa sera voglio ripassare la lezione.",
+"fr": "Ce soir, je veux réviser la leçon."
+},
+{
+"id": "s402",
+"u": "scuola",
+"it": "Guardo l'orario delle lezioni ogni mattina.",
+"fr": "Je regarde l'emploi du temps chaque matin."
+},
+{
+"id": "s403",
+"u": "scuola",
+"it": "Per la poesia devo imparare a memoria dodici versi.",
+"fr": "Pour le poème, je dois apprendre par cœur douze vers."
+},
+{
+"id": "s404",
+"u": "meteo",
+"it": "Dopo il diluvio è tornato il sole.",
+"fr": "Après le déluge, le soleil est revenu."
+},
+{
+"id": "s405",
+"u": "meteo",
+"it": "Oggi può piovere: porta l'ombrello.",
+"fr": "Aujourd'hui, il peut pleuvoir : prends le parapluie."
+},
+{
+"id": "s406",
+"u": "meteo",
+"it": "La nuvola nera porta un temporale.",
+"fr": "Le nuage noir apporte un orage."
+},
+{
+"id": "s407",
+"u": "meteo",
+"it": "Il cielo è nuvoloso, ma domani sarà soleggiato.",
+"fr": "Le ciel est nuageux, mais demain il sera ensoleillé."
+},
+{
+"id": "s408",
+"u": "meteo",
+"it": "Una brezza leggera viene dal mare.",
+"fr": "Une brise légère vient de la mer."
+},
+{
+"id": "s409",
+"u": "meteo",
+"it": "C'è una foschia sulle colline.",
+"fr": "Il y a de la brume sur les collines."
+},
+{
+"id": "s410",
+"u": "meteo",
+"it": "Di notte c'è il gelo: forse può nevicare.",
+"fr": "La nuit, il y a du gel : il peut peut-être neiger."
+},
+{
+"id": "s411",
+"u": "meteo",
+"it": "Prima il lampo, poi il tuono.",
+"fr": "D'abord l'éclair, puis le tonnerre."
+},
+{
+"id": "s412",
+"u": "meteo",
+"it": "La grandine ha rovinato la macchina.",
+"fr": "La grêle a abîmé la voiture."
+},
+{
+"id": "s413",
+"u": "meteo",
+"it": "Ho guardato la previsione: la temperatura scende.",
+"fr": "J'ai regardé la prévision : la température baisse."
+},
+{
+"id": "s414",
+"u": "meteo",
+"it": "In agosto fa un caldo afoso.",
+"fr": "En août, il fait une chaleur lourde."
+},
+{
+"id": "s415",
+"u": "meteo",
+"it": "D'inverno il freddo è forte in montagna.",
+"fr": "En hiver, le froid est fort en montagne."
+},
+{
+"id": "s416",
+"u": "meteo",
+"it": "Il bollettino meteo parla di pioggia per domenica.",
+"fr": "Le bulletin météo annonce de la pluie pour dimanche."
+},
+{
+"id": "s417",
+"u": "mestieri",
+"it": "L'avvocato difende il cliente in tribunale.",
+"fr": "L'avocat défend le client au tribunal."
+},
+{
+"id": "s418",
+"u": "mestieri",
+"it": "Il medico visita il paziente.",
+"fr": "Le médecin examine le patient."
+},
+{
+"id": "s419",
+"u": "mestieri",
+"it": "Il sarto cuce un vestito su misura.",
+"fr": "Le tailleur coud un vêtement sur mesure."
+},
+{
+"id": "s420",
+"u": "mestieri",
+"it": "L'ingegnere e l'architetto lavorano allo stesso progetto.",
+"fr": "L'ingénieur et l'architecte travaillent sur le même projet."
+},
+{
+"id": "s421",
+"u": "mestieri",
+"it": "Il giornalista scrive un articolo per il quotidiano.",
+"fr": "Le journaliste écrit un article pour le quotidien."
+},
+{
+"id": "s422",
+"u": "mestieri",
+"it": "Il cuoco prepara il pranzo per cinquanta persone.",
+"fr": "Le cuisinier prépare le déjeuner pour cinquante personnes."
+},
+{
+"id": "s423",
+"u": "mestieri",
+"it": "Il fabbro lavora il ferro con il fuoco.",
+"fr": "Le forgeron travaille le fer avec le feu."
+},
+{
+"id": "s424",
+"u": "mestieri",
+"it": "Il panettiere e il macellaio aprono presto.",
+"fr": "Le boulanger et le boucher ouvrent tôt."
+},
+{
+"id": "s425",
+"u": "mestieri",
+"it": "L'elettricista ripara la luce; l'idraulico ripara il rubinetto.",
+"fr": "L'électricien répare la lumière ; le plombier répare le robinet."
+},
+{
+"id": "s426",
+"u": "mestieri",
+"it": "Il falegname costruisce un tavolo; il muratore costruisce un muro.",
+"fr": "Le menuisier construit une table ; le maçon construit un mur."
+},
+{
+"id": "s427",
+"u": "mestieri",
+"it": "L'agricoltore si alza all'alba per il suo lavoro.",
+"fr": "L'agriculteur se lève à l'aube pour son travail."
+},
+{
+"id": "s428",
+"u": "mestieri",
+"it": "Il parrucchiere taglia i capelli a mia sorella.",
+"fr": "Le coiffeur coupe les cheveux de ma sœur."
+},
+{
+"id": "s429",
+"u": "mestieri",
+"it": "Il giudice ascolta tutti prima di decidere.",
+"fr": "Le juge écoute tout le monde avant de décider."
+},
+{
+"id": "s430",
+"u": "mestieri",
+"it": "Il poliziotto ferma la macchina; il pompiere spegne l'incendio.",
+"fr": "Le policier arrête la voiture ; le pompier éteint l'incendie."
+},
+{
+"id": "s431",
+"u": "mestieri",
+"it": "Qual è il tuo mestiere?",
+"fr": "Quel est ton métier ?"
+},
+{
+"id": "s432",
+"u": "feste",
+"it": "La festa del paese è sabato.",
+"fr": "La fête du village est samedi."
+},
+{
+"id": "s433",
+"u": "feste",
+"it": "A Natale e a Pasqua la famiglia si riunisce.",
+"fr": "À Noël et à Pâques, la famille se réunit."
+},
+{
+"id": "s434",
+"u": "feste",
+"it": "A Capodanno e a Ferragosto molti negozi chiudono.",
+"fr": "Au Nouvel An et le 15 août, beaucoup de magasins ferment."
+},
+{
+"id": "s435",
+"u": "feste",
+"it": "Per il compleanno ho ricevuto tanti auguri.",
+"fr": "Pour mon anniversaire, j'ai reçu beaucoup de vœux."
+},
+{
+"id": "s436",
+"u": "feste",
+"it": "La torta ha dieci candele.",
+"fr": "Le gâteau a dix bougies."
+},
+{
+"id": "s437",
+"u": "feste",
+"it": "Questo regalo è per te: apri!",
+"fr": "Ce cadeau est pour toi : ouvre !"
+},
+{
+"id": "s438",
+"u": "feste",
+"it": "I fuochi d'artificio durano un quarto d'ora.",
+"fr": "Les feux d'artifice durent un quart d'heure."
+},
+{
+"id": "s439",
+"u": "feste",
+"it": "La sfilata del carnevale è piena di maschere.",
+"fr": "Le défilé du carnaval est plein de masques."
+},
+{
+"id": "s440",
+"u": "feste",
+"it": "Questa tradizione è molto antica.",
+"fr": "Cette tradition est très ancienne."
+},
+{
+"id": "s441",
+"u": "feste",
+"it": "Il presepe e l'albero di Natale sono in salotto.",
+"fr": "La crèche et le sapin de Noël sont dans le salon."
+},
+{
+"id": "s442",
+"u": "feste",
+"it": "Il panettone è il dolce di Natale.",
+"fr": "Le panettone est le dessert de Noël."
+},
+{
+"id": "s443",
+"u": "feste",
+"it": "Facciamo un brindisi: è ora di festeggiare!",
+"fr": "Portons un toast : il est temps de fêter ça !"
+},
+{
+"id": "s444",
+"u": "politica",
+"it": "Il senatore e il deputato parlano in parlamento.",
+"fr": "Le sénateur et le député parlent au parlement."
+},
+{
+"id": "s445",
+"u": "politica",
+"it": "Il presidente incontra il ministro.",
+"fr": "Le président rencontre le ministre."
+},
+{
+"id": "s446",
+"u": "politica",
+"it": "Domenica c'è un referendum: tutti devono votare.",
+"fr": "Dimanche, il y a un référendum : tout le monde doit voter."
+},
+{
+"id": "s447",
+"u": "politica",
+"it": "Il partito ha cominciato la campagna elettorale.",
+"fr": "Le parti a commencé la campagne électorale."
+},
+{
+"id": "s448",
+"u": "politica",
+"it": "La Costituzione italiana è del 1948.",
+"fr": "La Constitution italienne date de 1948."
+},
+{
+"id": "s449",
+"u": "politica",
+"it": "Il comune organizza una festa in piazza.",
+"fr": "La commune organise une fête sur la place."
+},
+{
+"id": "s450",
+"u": "politica",
+"it": "La sovranità appartiene al popolo.",
+"fr": "La souveraineté appartient au peuple."
+},
+{
+"id": "s451",
+"u": "politica",
+"it": "La maggioranza vota la legge; l'opposizione dice no.",
+"fr": "La majorité vote la loi ; l'opposition dit non."
+},
+{
+"id": "s452",
+"u": "politica",
+"it": "Votare è un dovere e un diritto.",
+"fr": "Voter est un devoir et un droit."
+},
+{
+"id": "s453",
+"u": "politica",
+"it": "La democrazia ha bisogno di cittadini informati.",
+"fr": "La démocratie a besoin de citoyens informés."
+},
+{
+"id": "s454",
+"u": "politica",
+"it": "C'è una manifestazione contro le tasse.",
+"fr": "Il y a une manifestation contre les impôts."
+},
+{
+"id": "s455",
+"u": "politica",
+"it": "Il governo prepara una riforma della scuola.",
+"fr": "Le gouvernement prépare une réforme de l'école."
+},
+{
+"id": "s456",
+"u": "politica",
+"it": "Il candidato parla alla radio.",
+"fr": "Le candidat parle à la radio."
+},
+{
+"id": "s457",
+"u": "servizi",
+"it": "Vado alla posta per un pacco.",
+"fr": "Je vais à la poste pour un colis."
+},
+{
+"id": "s458",
+"u": "servizi",
+"it": "Ho scritto una lettera e comprato un francobollo.",
+"fr": "J'ai écrit une lettre et acheté un timbre."
+},
+{
+"id": "s459",
+"u": "servizi",
+"it": "Devo spedire questo pacco domani.",
+"fr": "Je dois expédier ce colis demain."
+},
+{
+"id": "s460",
+"u": "servizi",
+"it": "La filiale è aperta fino alle quattro.",
+"fr": "L'agence est ouverte jusqu'à quatre heures."
+},
+{
+"id": "s461",
+"u": "servizi",
+"it": "Ho un conto corrente e una carta di credito.",
+"fr": "J'ai un compte courant et une carte de crédit."
+},
+{
+"id": "s462",
+"u": "servizi",
+"it": "Vorrei prelevare cento euro e versare un assegno.",
+"fr": "Je voudrais retirer cent euros et déposer un chèque."
+},
+{
+"id": "s463",
+"u": "servizi",
+"it": "Faccio un bonifico per l'affitto.",
+"fr": "Je fais un virement pour le loyer."
+},
+{
+"id": "s464",
+"u": "servizi",
+"it": "Devo compilare un modulo e portare un documento.",
+"fr": "Je dois remplir un formulaire et apporter un document."
+},
+{
+"id": "s465",
+"u": "servizi",
+"it": "La carta d'identità è scaduta.",
+"fr": "La carte d'identité est périmée."
+},
+{
+"id": "s466",
+"u": "servizi",
+"it": "Ti serve un permesso speciale.",
+"fr": "Il te faut une autorisation spéciale."
+},
+{
+"id": "s467",
+"u": "servizi",
+"it": "L'impiegato allo sportello è gentile.",
+"fr": "L'employé au guichet est gentil."
+},
+{
+"id": "s468",
+"u": "servizi",
+"it": "C'è una fila lunga: aspettiamo la ricevuta.",
+"fr": "Il y a une longue file : attendons le reçu."
+},
+{
+"id": "s469",
+"u": "servizi",
+"it": "Mi serve il codice fiscale per iscrivermi.",
+"fr": "Il me faut le code fiscal pour m'inscrire."
+},
+{
+"id": "s470",
+"u": "feste",
+"it": "Soffia sulla candela e esprimi un desiderio!",
+"fr": "Souffle sur la bougie et fais un vœu !"
+},
+{
+"id": "s471",
+"u": "feste",
+"it": "A carnevale i bambini mettono una maschera.",
+"fr": "À carnaval, les enfants mettent un masque."
+},
+{
+"id": "s472",
+"u": "relazioni",
+"it": "Non è facile fidarsi di tutti.",
+"fr": "Il n'est pas facile de faire confiance à tout le monde."
+},
+{
+"id": "s473",
+"u": "relazioni",
+"it": "Mi dispiace mancare alla tua festa.",
+"fr": "Je suis désolé de manquer ta fête."
+},
+{
+"id": "s474",
+"u": "numeri",
+"it": "Zero più uno fa uno.",
+"fr": "Zéro plus un fait un."
+},
+{
+"id": "s475",
+"u": "numeri",
+"it": "Il mio gatto ha undici anni; mio nonno ne ha trenta più di me.",
+"fr": "Mon chat a onze ans ; mon grand-père a trente ans de plus que moi."
+},
+{
+"id": "s476",
+"u": "casa",
+"it": "La sedia è accanto al tavolo.",
+"fr": "La chaise est à côté de la table."
+},
+{
+"id": "s477",
+"u": "casa",
+"it": "Dov'è la chiave di casa?",
+"fr": "Où est la clé de la maison ?"
+},
+{
+"id": "s478",
+"u": "colori",
+"it": "Che brutto tempo oggi!",
+"fr": "Quel sale temps aujourd'hui !"
+},
+{
+"id": "s479",
+"u": "verbi",
+"it": "Voglio essere felice.",
+"fr": "Je veux être heureux."
+},
+{
+"id": "s480",
+"u": "verbi",
+"it": "Mi piace vedere il mare.",
+"fr": "J'aime voir la mer."
+},
+{
+"id": "s481",
+"u": "verbi",
+"it": "Non so se posso sapere la verità.",
+"fr": "Je ne sais pas si je peux savoir la vérité."
+},
+{
+"id": "s482",
+"u": "verbi",
+"it": "Amare è più bello che odiare.",
+"fr": "Aimer est plus beau que haïr."
+},
+{
+"id": "s483",
+"u": "corpo",
+"it": "Mi fa male l'occhio destro.",
+"fr": "J'ai mal à l'œil droit."
+},
+{
+"id": "s484",
+"u": "corpo",
+"it": "Con l'orecchio sinistro non sento bene.",
+"fr": "De l'oreille gauche, je n'entends pas bien."
+},
+{
+"id": "s485",
+"u": "corpo",
+"it": "Dammi la mano!",
+"fr": "Donne-moi la main !"
+},
+{
+"id": "s486",
+"u": "corpo",
+"it": "Mi sono tagliato il dito.",
+"fr": "Je me suis coupé le doigt."
+},
+{
+"id": "s487",
+"u": "corpo",
+"it": "Ho mal di dente da due giorni.",
+"fr": "J'ai mal aux dents depuis deux jours."
+},
+{
+"id": "s488",
+"u": "corpo",
+"it": "Dopo la cena mi fa male lo stomaco.",
+"fr": "Après le dîner, j'ai mal à l'estomac."
+},
+{
+"id": "s489",
+"u": "natura",
+"it": "Stasera si vede ogni stella.",
+"fr": "Ce soir, on voit chaque étoile."
+},
+{
+"id": "s490",
+"u": "lavoro",
+"it": "L'azienda deve licenziare dieci persone.",
+"fr": "L'entreprise doit licencier dix personnes."
+},
+{
+"id": "s491",
+"u": "lavoro",
+"it": "Sogno una carriera da ingegnere.",
+"fr": "Je rêve d'une carrière d'ingénieur."
+},
+{
+"id": "s492",
+"u": "lavoro",
+"it": "Dopo la laurea ha trovato subito lavoro.",
+"fr": "Après son diplôme, il a tout de suite trouvé du travail."
+},
+{
+"id": "s493",
+"u": "emozioni",
+"it": "Sono sorpreso: non me l'aspettavo!",
+"fr": "Je suis surpris : je ne m'y attendais pas !"
+},
+{
+"id": "s494",
+"u": "societa",
+"it": "Ogni cittadino ha dei diritti.",
+"fr": "Chaque citoyen a des droits."
+},
+{
+"id": "s495",
+"u": "societa",
+"it": "La ricerca scientifica ha bisogno di fondi.",
+"fr": "La recherche scientifique a besoin de fonds."
+},
+{
+"id": "s496",
+"u": "societa",
+"it": "La tassa sui rifiuti è aumentata.",
+"fr": "La taxe sur les déchets a augmenté."
+},
+{
+"id": "s497",
+"u": "societa",
+"it": "Il voto di domenica è importante.",
+"fr": "Le vote de dimanche est important."
+},
+{
+"id": "s498",
+"u": "connettori",
+"it": "Hai ancora fame?",
+"fr": "Tu as encore faim ?"
+},
+{
+"id": "s499",
+"u": "connettori",
+"it": "Sono appena arrivato.",
+"fr": "Je viens d'arriver."
+},
+{
+"id": "s500",
+"u": "connettori",
+"it": "Magari domani piove.",
+"fr": "Peut-être qu'il pleuvra demain."
+},
+{
+"id": "s501",
+"u": "connettori",
+"it": "Piuttosto che aspettare, meglio partire.",
+"fr": "Plutôt que d'attendre, mieux vaut partir."
+},
+{
+"id": "s502",
+"u": "connettori",
+"it": "È davvero una bella città.",
+"fr": "C'est vraiment une belle ville."
+},
+{
+"id": "s503",
+"u": "verbi2",
+"it": "Domani voglio svegliarsi presto.",
+"fr": "Demain je veux me réveiller tôt."
+},
+{
+"id": "s504",
+"u": "verbi2",
+"it": "Non riesco ad alzarsi dal letto.",
+"fr": "Je n'arrive pas à me lever du lit."
+},
+{
+"id": "s505",
+"u": "verbi2",
+"it": "Ho bisogno di vestirsi in fretta.",
+"fr": "J'ai besoin de m'habiller vite."
+},
+{
+"id": "s506",
+"u": "verbi2",
+"it": "Alle sei devo tornare a casa.",
+"fr": "À six heures, je dois rentrer à la maison."
+},
+{
+"id": "s507",
+"u": "verbi2",
+"it": "Sto per cercare un nuovo appartamento.",
+"fr": "Je suis sur le point de chercher un nouvel appartement."
+},
+{
+"id": "s508",
+"u": "verbi2",
+"it": "Spero di trovare una soluzione.",
+"fr": "J'espère trouver une solution."
+},
+{
+"id": "s509",
+"u": "verbi2",
+"it": "Mi piace pensare al futuro.",
+"fr": "J'aime penser à l'avenir."
+},
+{
+"id": "s510",
+"u": "verbi2",
+"it": "È difficile credere a questa storia.",
+"fr": "Il est difficile de croire cette histoire."
+},
+{
+"id": "s511",
+"u": "verbi2",
+"it": "Mi piace sentire la musica.",
+"fr": "J'aime écouter la musique."
+},
+{
+"id": "s512",
+"u": "verbi2",
+"it": "Posso chiedere un favore?",
+"fr": "Puis-je demander un service ?"
+},
+{
+"id": "s513",
+"u": "verbi2",
+"it": "Non voglio rispondere adesso.",
+"fr": "Je ne veux pas répondre maintenant."
+},
+{
+"id": "s514",
+"u": "verbi2",
+"it": "Per aprire la porta serve la chiave.",
+"fr": "Pour ouvrir la porte, il faut la clé."
+},
+{
+"id": "s515",
+"u": "verbi2",
+"it": "Non riesco a ricordare il suo nome.",
+"fr": "Je n'arrive pas à me rappeler son nom."
+},
+{
+"id": "s516",
+"u": "modi",
+"it": "In bocca al lupo! — Crepi!",
+"fr": "Bonne chance ! — Merci !"
+},
+{
+"id": "s517",
+"u": "modi",
+"it": "Dopo cena vado a fare due passi.",
+"fr": "Après le dîner, je vais faire quelques pas."
+},
+{
+"id": "s518",
+"u": "modi",
+"it": "Oggi ho un diavolo per capello.",
+"fr": "Aujourd'hui, je suis d'une humeur de chien."
+},
+{
+"id": "s519",
+"u": "modi",
+"it": "Quella borsa costa un occhio della testa.",
+"fr": "Ce sac coûte les yeux de la tête."
+},
+{
+"id": "s520",
+"u": "modi",
+"it": "A fine mese sono sempre al verde.",
+"fr": "En fin de mois, je suis toujours fauché."
+},
+{
+"id": "s521",
+"u": "modi",
+"it": "Smettila di prendere in giro tuo fratello!",
+"fr": "Arrête de te moquer de ton frère !"
+},
+{
+"id": "s522",
+"u": "modi",
+"it": "Non fare finta di non capire.",
+"fr": "Ne fais pas semblant de ne pas comprendre."
+},
+{
+"id": "s523",
+"u": "modi",
+"it": "Ha cominciato tardi, ma meglio tardi che mai.",
+"fr": "Il a commencé tard, mais mieux vaut tard que jamais."
+},
+{
+"id": "s524",
+"u": "modi",
+"it": "Chi va piano va sano e lontano: non correre.",
+"fr": "Qui va doucement va sûrement : ne cours pas."
+},
+{
+"id": "s525",
+"u": "modi",
+"it": "Acqua in bocca! È un segreto.",
+"fr": "Bouche cousue ! C'est un secret."
+},
+{
+"id": "s526",
+"u": "modi",
+"it": "Che figata! Questo concerto è fantastico.",
+"fr": "Trop bien ! Ce concert est fantastique."
+},
+{
+"id": "s527",
+"u": "modi",
+"it": "Domani devo fare la spesa.",
+"fr": "Demain, je dois faire les courses."
+},
+{
+"id": "s528",
+"u": "modi",
+"it": "Scusa, non posso parlare: devo avere fretta oggi.",
+"fr": "Excuse-moi, je ne peux pas parler : je dois me dépêcher aujourd'hui."
+},
+{
+"id": "s529",
+"u": "modi",
+"it": "Voglio stare zitto: il bambino dorme.",
+"fr": "Je veux rester silencieux : le bébé dort."
+},
+{
+"id": "s530",
+"u": "verbi2",
+"it": "La mattina è difficile svegliarsi presto.",
+"fr": "Le matin, il est difficile de se réveiller tôt."
+},
+{
+"id": "s531",
+"u": "verbi2",
+"it": "Non è facile alzarsi dal letto quando fa freddo.",
+"fr": "Il n'est pas facile de se lever du lit quand il fait froid."
+},
+{
+"id": "s532",
+"u": "verbi2",
+"it": "Ci vogliono pochi minuti per vestirsi.",
+"fr": "Il faut peu de minutes pour s'habiller."
+},
+{
+"id": "s533",
+"u": "verbi_avanzati",
+"it": "Non riesco a rendersi conto di quanto sia tardi.",
+"fr": "Je n'arrive pas à me rendre compte de l'heure qu'il est."
+},
+{
+"id": "s534",
+"u": "verbi_avanzati",
+"it": "Spero di riuscire a finire il lavoro oggi.",
+"fr": "J'espère réussir à finir le travail aujourd'hui."
+},
+{
+"id": "s535",
+"u": "verbi_avanzati",
+"it": "Bisogna accorgersi dei propri errori.",
+"fr": "Il faut s'apercevoir de ses propres erreurs."
+},
+{
+"id": "s536",
+"u": "verbi_avanzati",
+"it": "Non è il momento di arrendersi!",
+"fr": "Ce n'est pas le moment de se rendre !"
+},
+{
+"id": "s537",
+"u": "verbi_avanzati",
+"it": "Devo sbrigarsi: il treno parte tra poco.",
+"fr": "Je dois me dépêcher : le train part bientôt."
+},
+{
+"id": "s538",
+"u": "verbi_avanzati",
+"it": "Il direttore vuole coinvolgere tutti nel progetto.",
+"fr": "Le directeur veut impliquer tout le monde dans le projet."
+},
+{
+"id": "s539",
+"u": "verbi_avanzati",
+"it": "È un peccato approfittare della gentilezza degli altri.",
+"fr": "C'est dommage de profiter de la gentillesse des autres."
+},
+{
+"id": "s540",
+"u": "verbi_avanzati",
+"it": "Non conviene rimandare una decisione importante.",
+"fr": "Il ne convient pas de reporter une décision importante."
+},
+{
+"id": "s541",
+"u": "verbi_avanzati",
+"it": "Non posso più sopportare questo rumore.",
+"fr": "Je ne peux plus supporter ce bruit."
+},
+{
+"id": "s542",
+"u": "verbi_avanzati",
+"it": "Non bisogna trascurare la salute.",
+"fr": "Il ne faut pas négliger sa santé."
+},
+{
+"id": "s543",
+"u": "verbi_avanzati",
+"it": "Vogliamo sfruttare al meglio le nostre risorse.",
+"fr": "Nous voulons exploiter au mieux nos ressources."
+},
+{
+"id": "s544",
+"u": "verbi_avanzati",
+"it": "Per raggiungere l'obiettivo ci vuole impegno.",
+"fr": "Pour atteindre l'objectif, il faut de l'engagement."
+},
+{
+"id": "s545",
+"u": "verbi_avanzati",
+"it": "Il comitato deve svolgere un compito difficile.",
+"fr": "Le comité doit accomplir une tâche difficile."
+},
+{
+"id": "s546",
+"u": "verbi_avanzati",
+"it": "È importante mantenere le promesse.",
+"fr": "Il est important de tenir ses promesses."
+},
+{
+"id": "s547",
+"u": "verbi_avanzati",
+"it": "Vorrei smettere di fumare.",
+"fr": "Je voudrais arrêter de fumer."
+},
+{
+"id": "s548",
+"u": "verbi_avanzati",
+"it": "Non serve lamentarsi: bisogna agire.",
+"fr": "Inutile de se plaindre : il faut agir."
+},
+{
+"id": "s549",
+"u": "verbi_avanzati",
+"it": "Non c'è da vergognarsi di chiedere aiuto.",
+"fr": "Il n'y a pas à avoir honte de demander de l'aide."
+},
+{
+"id": "s550",
+"u": "verbi_avanzati",
+"it": "Senza amici si rischia di annoiarsi.",
+"fr": "Sans amis, on risque de s'ennuyer."
+},
+{
+"id": "s551",
+"u": "aggettivi",
+"it": "È una persona entusiasta e piena di energia.",
+"fr": "C'est une personne enthousiaste et pleine d'énergie."
+},
+{
+"id": "s552",
+"u": "aggettivi",
+"it": "Mia sorella è molto sensibile alle critiche.",
+"fr": "Ma sœur est très sensible aux critiques."
+},
+{
+"id": "s553",
+"u": "aggettivi",
+"it": "Il vicino è scontroso: non saluta mai.",
+"fr": "Le voisin est bourru : il ne salue jamais."
+},
+{
+"id": "s554",
+"u": "aggettivi",
+"it": "La strada di montagna è pericoloso per i ciclisti.",
+"fr": "La route de montagne est dangereuse pour les cyclistes."
+},
+{
+"id": "s555",
+"u": "aggettivi",
+"it": "Che odore sgradevole!",
+"fr": "Quelle odeur désagréable !"
+},
+{
+"id": "s556",
+"u": "aggettivi",
+"it": "Da giovani si è spensierato e libero.",
+"fr": "Quand on est jeune, on est insouciant et libre."
+},
+{
+"id": "s557",
+"u": "aggettivi",
+"it": "Che ragazzo sfacciato!",
+"fr": "Quel garçon effronté !"
+},
+{
+"id": "s558",
+"u": "economia",
+"it": "Con il mutuo ho comprato casa.",
+"fr": "Avec le prêt immobilier, j'ai acheté une maison."
+},
+{
+"id": "s559",
+"u": "economia",
+"it": "È un investimento sicuro per il futuro.",
+"fr": "C'est un investissement sûr pour l'avenir."
+},
+{
+"id": "s560",
+"u": "economia",
+"it": "Il guadagno di quest'anno è più alto.",
+"fr": "Le gain de cette année est plus élevé."
+},
+{
+"id": "s561",
+"u": "economia",
+"it": "Tieni lo scontrino: ti serve per il cambio.",
+"fr": "Garde le ticket de caisse : il te faut pour l'échange."
+},
+{
+"id": "s562",
+"u": "economia",
+"it": "Pago con il bancomat, non in contanti.",
+"fr": "Je paie par carte bancaire, pas en espèces."
+},
+{
+"id": "s563",
+"u": "economia",
+"it": "Ho ricevuto la fattura dell'elettricità.",
+"fr": "J'ai reçu la facture d'électricité."
+},
+{
+"id": "s564",
+"u": "economia",
+"it": "La concorrenza tra i negozi fa scendere i prezzi.",
+"fr": "La concurrence entre les magasins fait baisser les prix."
+},
+{
+"id": "s565",
+"u": "salute",
+"it": "Ho fatto una puntura contro l'influenza.",
+"fr": "J'ai fait une piqûre contre la grippe."
+},
+{
+"id": "s566",
+"u": "salute",
+"it": "L'infermiere mi ha misurato la febbre.",
+"fr": "L'infirmier m'a pris la température."
+},
+{
+"id": "s567",
+"u": "salute",
+"it": "Ha rischiato di svenire per il caldo.",
+"fr": "Il a failli s'évanouir à cause de la chaleur."
+},
+{
+"id": "s568",
+"u": "salute",
+"it": "Durante la gravidanza si deve mangiare bene.",
+"fr": "Pendant la grossesse, il faut bien manger."
+},
+{
+"id": "s569",
+"u": "salute",
+"it": "Metti la pomata sulla ferita.",
+"fr": "Mets la pommade sur la blessure."
+},
+{
+"id": "s570",
+"u": "cucina",
+"it": "Taglia il pane sul tagliere.",
+"fr": "Coupe le pain sur la planche."
+},
+{
+"id": "s571",
+"u": "cucina",
+"it": "Per friggere le patate serve molto olio.",
+"fr": "Pour frire les pommes de terre, il faut beaucoup d'huile."
+},
+{
+"id": "s572",
+"u": "cucina",
+"it": "Devi mescolare la salsa con il cucchiaio.",
+"fr": "Tu dois mélanger la sauce avec la cuillère."
+},
+{
+"id": "s573",
+"u": "cucina",
+"it": "Basta affettare la cipolla sottile.",
+"fr": "Il suffit de trancher finement l'oignon."
+},
+{
+"id": "s574",
+"u": "cucina",
+"it": "Mi piace grattugiare il formaggio sopra la pasta.",
+"fr": "J'aime râper le fromage sur les pâtes."
+},
+{
+"id": "s575",
+"u": "cucina",
+"it": "Vuoi assaggiare la zuppa?",
+"fr": "Tu veux goûter la soupe ?"
+},
+{
+"id": "s576",
+"u": "cucina",
+"it": "Aggiungi un po' di prezzemolo fresco.",
+"fr": "Ajoute un peu de persil frais."
+},
+{
+"id": "s577",
+"u": "cucina",
+"it": "Questo sugo è piccante: c'è il peperoncino.",
+"fr": "Cette sauce est piquante : il y a du piment."
+},
+{
+"id": "s578",
+"u": "cucina",
+"it": "Come contorno prendo le verdure.",
+"fr": "Comme accompagnement, je prends des légumes."
+},
+{
+"id": "s579",
+"u": "casa2",
+"it": "Il lavandino è intasato.",
+"fr": "L'évier est bouché."
+},
+{
+"id": "s580",
+"u": "casa2",
+"it": "La lavatrice fa molto rumore.",
+"fr": "Le lave-linge fait beaucoup de bruit."
+},
+{
+"id": "s581",
+"u": "casa2",
+"it": "Metto i libri sullo scaffale.",
+"fr": "Je mets les livres sur l'étagère."
+},
+{
+"id": "s582",
+"u": "casa2",
+"it": "Non c'è una presa vicino al letto.",
+"fr": "Il n'y a pas de prise près du lit."
+},
+{
+"id": "s583",
+"u": "casa2",
+"it": "Devo cambiare la lampadina.",
+"fr": "Je dois changer l'ampoule."
+},
+{
+"id": "s584",
+"u": "casa2",
+"it": "Passami il martello e un chiodo.",
+"fr": "Passe-moi le marteau et un clou."
+},
+{
+"id": "s585",
+"u": "casa2",
+"it": "Serve una vite lunga e un trapano.",
+"fr": "Il faut une vis longue et une perceuse."
+},
+{
+"id": "s586",
+"u": "ambiente",
+"it": "Il riscaldamento globale preoccupa tutti.",
+"fr": "Le réchauffement climatique inquiète tout le monde."
+},
+{
+"id": "s587",
+"u": "ambiente",
+"it": "Ieri c'è stato un terremoto in Abruzzo.",
+"fr": "Hier, il y a eu un tremblement de terre dans les Abruzzes."
+},
+{
+"id": "s588",
+"u": "ambiente",
+"it": "Le energie rinnovabili sono il futuro.",
+"fr": "Les énergies renouvelables sont l'avenir."
+},
+{
+"id": "s589",
+"u": "ambiente",
+"it": "Questa specie è in pericolo.",
+"fr": "Cette espèce est en danger."
+},
+{
+"id": "s590",
+"u": "ambiente",
+"it": "La foresta copre metà dell'isola.",
+"fr": "La forêt couvre la moitié de l'île."
+},
+{
+"id": "s591",
+"u": "ambiente",
+"it": "Il ghiacciaio si scioglie ogni anno.",
+"fr": "Le glacier fond chaque année."
+},
+{
+"id": "s592",
+"u": "ambiente",
+"it": "Sulla riva del lago c'è una barca.",
+"fr": "Sur la rive du lac, il y a une barque."
+},
+{
+"id": "s593",
+"u": "ambiente",
+"it": "Abbiamo visitato una grotta con degli stalattiti.",
+"fr": "Nous avons visité une grotte avec des stalactites."
+},
+{
+"id": "s594",
+"u": "ambiente",
+"it": "Un fulmine ha colpito l'albero.",
+"fr": "La foudre a frappé l'arbre."
+},
+{
+"id": "s595",
+"u": "astratto",
+"it": "Il pregiudizio è il nemico della conoscenza.",
+"fr": "Le préjugé est l'ennemi de la connaissance."
+},
+{
+"id": "s596",
+"u": "astratto",
+"it": "Serve più consapevolezza dei problemi ambientali.",
+"fr": "Il faut plus de conscience des problèmes environnementaux."
+},
+{
+"id": "s597",
+"u": "astratto",
+"it": "C'è l'esigenza di cambiare metodo.",
+"fr": "Il y a un besoin de changer de méthode."
+},
+{
+"id": "s598",
+"u": "astratto",
+"it": "Ogni scelta ha un vantaggio e uno svantaggio.",
+"fr": "Chaque choix a un avantage et un inconvénient."
+},
+{
+"id": "s599",
+"u": "astratto",
+"it": "Il secondo tentativo è andato meglio.",
+"fr": "La deuxième tentative s'est mieux passée."
+},
+{
+"id": "s600",
+"u": "astratto",
+"it": "Ognuno ha un ruolo importante nel gruppo.",
+"fr": "Chacun a un rôle important dans le groupe."
+},
+{
+"id": "s601",
+"u": "astratto",
+"it": "Il suo atteggiamento mi ha sorpreso.",
+"fr": "Son attitude m'a surpris."
+},
+{
+"id": "s602",
+"u": "astratto",
+"it": "Il comportamento dei bambini è migliorato.",
+"fr": "Le comportement des enfants s'est amélioré."
+},
+{
+"id": "s603",
+"u": "astratto",
+"it": "La conoscenza è un tesoro.",
+"fr": "Le savoir est un trésor."
+},
+{
+"id": "s604",
+"u": "astratto",
+"it": "Dall'insuccesso si può imparare molto.",
+"fr": "On peut beaucoup apprendre de l'échec."
+},
+{
+"id": "s605",
+"u": "astratto",
+"it": "Quell'incontro è stata la svolta della sua vita.",
+"fr": "Cette rencontre a été le tournant de sa vie."
+},
+{
+"id": "s606",
+"u": "connettori2",
+"it": "Eppure ci avevo provato.",
+"fr": "Pourtant, j'avais essayé."
+},
+{
+"id": "s607",
+"u": "connettori2",
+"it": "Non solo non è venuto, anzi non ha telefonato.",
+"fr": "Non seulement il n'est pas venu, mais il n'a même pas téléphoné."
+},
+{
+"id": "s608",
+"u": "connettori2",
+"it": "Pertanto vi preghiamo di restare calmi.",
+"fr": "Par conséquent, nous vous prions de rester calmes."
+},
+{
+"id": "s609",
+"u": "connettori2",
+"it": "Te lo dico affinché tu capisca.",
+"fr": "Je te le dis afin que tu comprennes."
+},
+{
+"id": "s610",
+"u": "connettori2",
+"it": "Qualora tu avessi bisogno, chiamami.",
+"fr": "Au cas où tu aurais besoin, appelle-moi."
+},
+{
+"id": "s611",
+"u": "connettori2",
+"it": "Esco purché non piova.",
+"fr": "Je sors pourvu qu'il ne pleuve pas."
+},
+{
+"id": "s612",
+"u": "connettori2",
+"it": "Benché sia stanco, continua a lavorare.",
+"fr": "Bien qu'il soit fatigué, il continue à travailler."
+},
+{
+"id": "s613",
+"u": "connettori2",
+"it": "Sebbene fosse tardi, abbiamo cenato.",
+"fr": "Bien qu'il fût tard, nous avons dîné."
+},
+{
+"id": "s614",
+"u": "connettori2",
+"it": "Resto a casa dal momento che piove.",
+"fr": "Je reste à la maison puisqu'il pleut."
+},
+{
+"id": "s615",
+"u": "connettori2",
+"it": "È in ritardo in quanto ha perso il treno.",
+"fr": "Il est en retard parce qu'il a raté le train."
+},
+{
+"id": "s616",
+"u": "connettori2",
+"it": "Vengo a patto che tu venga con me.",
+"fr": "Je viens à condition que tu viennes avec moi."
+},
+{
+"id": "s617",
+"u": "connettori2",
+"it": "Invece di studiare, guarda la televisione.",
+"fr": "Au lieu d'étudier, il regarde la télévision."
+},
+{
+"id": "s618",
+"u": "connettori2",
+"it": "Man mano che il tempo passa, mi sento meglio.",
+"fr": "Au fur et à mesure que le temps passe, je me sens mieux."
+},
+{
+"id": "s619",
+"u": "connettori2",
+"it": "Maria, ovvero la mia vicina, abita qui da anni.",
+"fr": "Maria, c'est-à-dire ma voisine, habite ici depuis des années."
+},
+{
+"id": "s620",
+"u": "aggettivi",
+"it": "Questo sentiero è pericoloso per i ciclisti.",
+"fr": "Ce sentier est dangereux pour les cyclistes."
+},
+{
+"id": "s621",
+"u": "aggettivi",
+"it": "In vacanza mi sento spensierato e libero.",
+"fr": "En vacances, je me sens insouciant et libre."
+},
+{
+"id": "s622",
+"u": "modi",
+"it": "Quando perde la partita, sembra avere un diavolo per capello.",
+"fr": "Quand il perd le match, il a l'air d'être furieux."
+},
+{
+"id": "s623",
+"u": "modi",
+"it": "Quella borsa di marca può costare un occhio della testa.",
+"fr": "Ce sac de marque peut coûter les yeux de la tête."
+},
+{
+"id": "s624",
+"u": "modi",
+"it": "A fine mese finisco sempre per essere al verde.",
+"fr": "En fin de mois, je finis toujours fauché."
+},
+{
+"id": "s625",
+"u": "falsi_amici",
+"it": "Aspetto l'autobus alla fermata, con la firma sul biglietto.",
+"fr": "J'attends le bus à l'arrêt, avec la signature sur le billet."
+},
+{
+"id": "s626",
+"u": "falsi_amici",
+"it": "Il vino è in cantina, sotto la casa.",
+"fr": "Le vin est dans la cave, sous la maison."
+},
+{
+"id": "s627",
+"u": "falsi_amici",
+"it": "L'autista dell'autobus è gentile.",
+"fr": "Le chauffeur du bus est gentil."
+},
+{
+"id": "s628",
+"u": "falsi_amici",
+"it": "In estate mangio il cocomero ogni giorno.",
+"fr": "En été, je mange de la pastèque tous les jours."
+},
+{
+"id": "s629",
+"u": "falsi_amici",
+"it": "Ho una macchia sulla camicia.",
+"fr": "J'ai une tache sur ma chemise."
+},
+{
+"id": "s630",
+"u": "falsi_amici",
+"it": "Per salire al secondo piano, prendo l'ascensore.",
+"fr": "Pour monter au deuxième étage, je prends l'ascenseur."
+},
+{
+"id": "s631",
+"u": "falsi_amici",
+"it": "Questo cuscino è molto morbido.",
+"fr": "Cet oreiller est très doux."
+},
+{
+"id": "s632",
+"u": "falsi_amici",
+"it": "Mi piace guardare i film italiani.",
+"fr": "J'aime regarder les films italiens."
+},
+{
+"id": "s633",
+"u": "falsi_amici",
+"it": "Il tema di oggi è la mia famiglia.",
+"fr": "Le sujet de rédaction d'aujourd'hui est ma famille."
+},
+{
+"id": "s634",
+"u": "falsi_amici",
+"it": "La stanza è piccola, ma luminosa.",
+"fr": "La pièce est petite mais lumineuse."
+},
+{
+"id": "s635",
+"u": "falsi_amici",
+"it": "L'imposta della finestra è rotta.",
+"fr": "Le volet de la fenêtre est cassé."
+},
+{
+"id": "s636",
+"u": "falsi_amici",
+"it": "Oggi la prima tappa è lunga trenta chilometri.",
+"fr": "Aujourd'hui, la première étape fait trente kilomètres."
+},
+{
+"id": "s637",
+"u": "modi2",
+"it": "Mio fratello sembra avere le mani bucate: spende tutto.",
+"fr": "Mon frère a l'air d'être très dépensier : il dépense tout."
+},
+{
+"id": "s638",
+"u": "modi2",
+"it": "Il nuovo collega è in gamba: capisce tutto subito.",
+"fr": "Le nouveau collègue est doué : il comprend tout de suite."
+},
+{
+"id": "s639",
+"u": "modi2",
+"it": "Smettila di rompere le scatole!",
+"fr": "Arrête de casser les pieds !"
+},
+{
+"id": "s640",
+"u": "modi2",
+"it": "Il sabato mi piace fare le ore piccole con gli amici.",
+"fr": "Le samedi, j'aime me coucher très tard avec mes amis."
+},
+{
+"id": "s641",
+"u": "modi2",
+"it": "Ho preso un granchio: la riunione era ieri!",
+"fr": "Je me suis lourdement trompé : la réunion était hier !"
+},
+{
+"id": "s642",
+"u": "modi2",
+"it": "Dopo l'auto, il lavoro: piove sul bagnato.",
+"fr": "Après la voiture, le travail : un malheur n'arrive jamais seul."
+},
+{
+"id": "s643",
+"u": "modi2",
+"it": "Mia nonna non ha peli sulla lingua: dice sempre la verità.",
+"fr": "Ma grand-mère ne mâche pas ses mots : elle dit toujours la vérité."
+},
+{
+"id": "s644",
+"u": "modi2",
+"it": "Dopo la notte in bianco, sono nel pallone.",
+"fr": "Après la nuit blanche, je suis déboussolé."
+},
+{
+"id": "s645",
+"u": "modi2",
+"it": "Alle undici i ragazzi hanno deciso di tagliare la corda.",
+"fr": "À onze heures, les garçons ont décidé de filer en douce."
+},
+{
+"id": "s646",
+"u": "modi2",
+"it": "Ho rischiato di fare una figuraccia davanti a tutti.",
+"fr": "J'ai failli me ridiculiser devant tout le monde."
+},
+{
+"id": "s647",
+"u": "modi2",
+"it": "Hai la testa fra le nuvole: ti ho chiamato tre volte!",
+"fr": "Tu as la tête dans les nuages : je t'ai appelé trois fois !"
+},
+{
+"id": "s648",
+"u": "modi2",
+"it": "Non puoi stare con le mani in mano tutto il giorno.",
+"fr": "Tu ne peux pas rester les bras croisés toute la journée."
+},
+{
+"id": "s649",
+"u": "modi2",
+"it": "A occhio e croce ci sono cento persone.",
+"fr": "À vue de nez, il y a cent personnes."
+},
+{
+"id": "s650",
+"u": "modi2",
+"it": "Ha finito i compiti in quattro e quattr'otto.",
+"fr": "Il a fini ses devoirs en un clin d'œil."
+},
+{
+"id": "s651",
+"u": "modi2",
+"it": "Alzati presto: chi dorme non piglia pesci.",
+"fr": "Lève-toi tôt : le monde appartient à ceux qui se lèvent tôt."
+},
+{
+"id": "s652",
+"u": "modi2",
+"it": "Non giudicare dall'apparenza: l'abito non fa il monaco.",
+"fr": "Ne juge pas sur l'apparence : l'habit ne fait pas le moine."
+},
+{
+"id": "s653",
+"u": "modi2",
+"it": "È facile promettere, ma tra il dire e il fare c'è di mezzo il mare.",
+"fr": "C'est facile de promettre, mais c'est plus facile à dire qu'à faire."
+},
+{
+"id": "s654",
+"u": "modi2",
+"it": "Va a trovare i nonni solo ogni morte di papa.",
+"fr": "Il ne rend visite à ses grands-parents que tous les trente-six du mois."
+},
+{
+"id": "s655",
+"u": "modi2",
+"it": "Con il tuo regalo sono al settimo cielo.",
+"fr": "Avec ton cadeau, je suis aux anges."
+},
+{
+"id": "s656",
+"u": "modi2",
+"it": "Non parla d'altro: sembra avere un chiodo fisso.",
+"fr": "Il ne parle que de ça : il semble avoir une idée fixe."
+},
+{
+"id": "s657",
+"u": "viaggio",
+"it": "Il biglietto di andata e ritorno costa meno di due biglietti.",
+"fr": "Le billet aller-retour coûte moins que deux billets."
+},
+{
+"id": "s658",
+"u": "viaggio",
+"it": "Con questa coincidenza arriviamo a mezzogiorno.",
+"fr": "Avec cette correspondance, nous arrivons à midi."
+},
+{
+"id": "s659",
+"u": "viaggio",
+"it": "Ho fatto la prenotazione online.",
+"fr": "J'ai fait la réservation en ligne."
+},
+{
+"id": "s660",
+"u": "viaggio",
+"it": "Dormiamo in un ostello vicino alla stazione.",
+"fr": "Nous dormons dans une auberge de jeunesse près de la gare."
+},
+{
+"id": "s661",
+"u": "viaggio",
+"it": "Il mio bagaglio pesa venti chili.",
+"fr": "Mon bagage pèse vingt kilos."
+},
+{
+"id": "s662",
+"u": "viaggio",
+"it": "Mostro la carta d'imbarco al gate.",
+"fr": "Je montre la carte d'embarquement à la porte."
+},
+{
+"id": "s663",
+"u": "viaggio",
+"it": "Scendete al capolinea.",
+"fr": "Descendez au terminus."
+},
+{
+"id": "s664",
+"u": "viaggio",
+"it": "Il traghetto per la Sardegna parte alle nove.",
+"fr": "Le ferry pour la Sardaigne part à neuf heures."
+},
+{
+"id": "s665",
+"u": "viaggio",
+"it": "Ogni mattina il pendolare prende il treno delle sette.",
+"fr": "Chaque matin, le navetteur prend le train de sept heures."
+},
+{
+"id": "s666",
+"u": "al_bar",
+"it": "Prendo un cappuccino e un tramezzino.",
+"fr": "Je prends un cappuccino et un sandwich triangle."
+},
+{
+"id": "s667",
+"u": "al_bar",
+"it": "A Milano l'aperitivo comincia alle sette.",
+"fr": "À Milan, l'apéritif commence à sept heures."
+},
+{
+"id": "s668",
+"u": "al_bar",
+"it": "Metti la tovaglia sul tavolo.",
+"fr": "Mets la nappe sur la table."
+},
+{
+"id": "s669",
+"u": "al_bar",
+"it": "Bevo il caffè al bancone.",
+"fr": "Je bois le café au comptoir."
+},
+{
+"id": "s670",
+"u": "al_bar",
+"it": "Come antipasto prendo il prosciutto.",
+"fr": "En entrée, je prends du jambon."
+},
+{
+"id": "s671",
+"u": "al_bar",
+"it": "Posso avere l'acqua del rubinetto?",
+"fr": "Puis-je avoir de l'eau du robinet ?"
+},
+{
+"id": "s672",
+"u": "al_bar",
+"it": "Qual è la bevanda del giorno?",
+"fr": "Quelle est la boisson du jour ?"
+},
+{
+"id": "s673",
+"u": "al_bar",
+"it": "Vorrei la bistecca ben cotto, per favore.",
+"fr": "Je voudrais le steak bien cuit, s'il vous plaît."
+},
+{
+"id": "s674",
+"u": "al_bar",
+"it": "Posso ordinare adesso?",
+"fr": "Puis-je commander maintenant ?"
+},
+{
+"id": "s675",
+"u": "shopping",
+"it": "Vorrei provare questo nel camerino.",
+"fr": "Je voudrais essayer ça dans la cabine d'essayage."
+},
+{
+"id": "s676",
+"u": "shopping",
+"it": "Questa cintura è troppo corta.",
+"fr": "Cette ceinture est trop courte."
+},
+{
+"id": "s677",
+"u": "shopping",
+"it": "Compro una maglietta bianca.",
+"fr": "J'achète un tee-shirt blanc."
+},
+{
+"id": "s678",
+"u": "shopping",
+"it": "Questo pantalone è stretto in vita.",
+"fr": "Ce pantalon est serré à la taille."
+},
+{
+"id": "s679",
+"u": "shopping",
+"it": "Quanto può costare questa giacca?",
+"fr": "Combien peut coûter cette veste ?"
+},
+{
+"id": "s680",
+"u": "shopping",
+"it": "Nella vetrina c'è un cappotto rosso.",
+"fr": "Dans la vitrine, il y a un manteau rouge."
+},
+{
+"id": "s681",
+"u": "opinioni",
+"it": "Siamo d'accordo? Sì, essere d'accordo è facile qui.",
+"fr": "Sommes-nous d'accord ? Oui, être d'accord est facile ici."
+},
+{
+"id": "s682",
+"u": "opinioni",
+"it": "Devo ammettere che avevi ragione.",
+"fr": "Je dois admettre que tu avais raison."
+},
+{
+"id": "s683",
+"u": "opinioni",
+"it": "Molti studiosi continuano a sostenere questa idea.",
+"fr": "Beaucoup d'érudits continuent à soutenir cette idée."
+},
+{
+"id": "s684",
+"u": "opinioni",
+"it": "Comincio a dubitare di tutto.",
+"fr": "Je commence à douter de tout."
+},
+{
+"id": "s685",
+"u": "opinioni",
+"it": "Non è facile convincere un testardo.",
+"fr": "Il n'est pas facile de convaincre un têtu."
+},
+{
+"id": "s686",
+"u": "opinioni",
+"it": "Il tuo argomento è interessante.",
+"fr": "Ton argument est intéressant."
+},
+{
+"id": "s687",
+"u": "opinioni",
+"it": "La tesi dell'autore è chiara.",
+"fr": "La thèse de l'auteur est claire."
+},
+{
+"id": "s688",
+"u": "opinioni",
+"it": "È un'idea ragionevole.",
+"fr": "C'est une idée raisonnable."
+},
+{
+"id": "s689",
+"u": "opinioni",
+"it": "La sua scelta è discutibile.",
+"fr": "Son choix est discutable."
+},
+{
+"id": "s690",
+"u": "opinioni",
+"it": "D'altra parte, costa troppo.",
+"fr": "D'autre part, ça coûte trop cher."
+},
+{
+"id": "s691",
+"u": "opinioni",
+"it": "In effetti, hai ragione.",
+"fr": "Effectivement, tu as raison."
+},
+{
+"id": "s692",
+"u": "opinioni",
+"it": "Cioè, non so che cosa dire.",
+"fr": "C'est-à-dire, je ne sais pas quoi dire."
+},
+{
+"id": "s693",
+"u": "opinioni",
+"it": "Non c'è nessuna obiezione?",
+"fr": "Il n'y a aucune objection ?"
+},
+{
+"id": "s694",
+"u": "tecnologia",
+"it": "Lo schermo del portatile è rotto.",
+"fr": "L'écran de l'ordinateur portable est cassé."
+},
+{
+"id": "s695",
+"u": "tecnologia",
+"it": "La tastiera ha un tasto bloccato.",
+"fr": "Le clavier a une touche bloquée."
+},
+{
+"id": "s696",
+"u": "tecnologia",
+"it": "Posso scaricare questa app gratis.",
+"fr": "Je peux télécharger cette appli gratuitement."
+},
+{
+"id": "s697",
+"u": "tecnologia",
+"it": "Devo caricare il telefono: la batteria è scarica.",
+"fr": "Je dois charger le téléphone : la batterie est vide."
+},
+{
+"id": "s698",
+"u": "tecnologia",
+"it": "Clicca sul collegamento per aprire la pagina.",
+"fr": "Clique sur le lien pour ouvrir la page."
+},
+{
+"id": "s699",
+"u": "tecnologia",
+"it": "Ricordati di salvare il file.",
+"fr": "N'oublie pas de sauvegarder le fichier."
+},
+{
+"id": "s700",
+"u": "tecnologia",
+"it": "Per sbaglio ho voluto cancellare tutte le foto.",
+"fr": "Par erreur, j'ai voulu effacer toutes les photos."
+},
+{
+"id": "s701",
+"u": "tecnologia",
+"it": "Puoi inoltrare questo messaggio a Paola?",
+"fr": "Peux-tu transférer ce message à Paola ?"
+},
+{
+"id": "s702",
+"u": "tecnologia",
+"it": "Ho salvato tutto sulla chiavetta.",
+"fr": "J'ai tout sauvegardé sur la clé USB."
+},
+{
+"id": "s703",
+"u": "tecnologia",
+"it": "Ti scrivo per posta elettronica.",
+"fr": "Je t'écris par courrier électronique."
+},
+{
+"id": "s704",
+"u": "tecnologia",
+"it": "Ho cambiato lo sfondo del telefono.",
+"fr": "J'ai changé le fond d'écran du téléphone."
+},
+{
+"id": "s705",
+"u": "proverbi",
+"it": "Come dice il proverbio: Roma non fu fatta in un giorno.",
+"fr": "Comme dit le proverbe : Rome ne s'est pas faite en un jour."
+},
+{
+"id": "s706",
+"u": "proverbi",
+"it": "In viaggio ricorda: Paese che vai, usanza che trovi.",
+"fr": "En voyage, souviens-toi : À Rome, fais comme les Romains."
+},
+{
+"id": "s707",
+"u": "proverbi",
+"it": "Alzati presto: Il mattino ha l'oro in bocca.",
+"fr": "Lève-toi tôt : L'avenir appartient à ceux qui se lèvent tôt."
+},
+{
+"id": "s708",
+"u": "proverbi",
+"it": "Decidi adesso: Batti il ferro finché è caldo.",
+"fr": "Décide maintenant : il faut battre le fer tant qu'il est chaud."
+},
+{
+"id": "s709",
+"u": "proverbi",
+"it": "Anche nelle difficoltà, Non c'è rosa senza spine.",
+"fr": "Même dans les difficultés, il n'y a pas de rose sans épines."
+},
+{
+"id": "s710",
+"u": "proverbi",
+"it": "Cominciamo a mangiare: L'appetito vien mangiando.",
+"fr": "Commençons à manger : l'appétit vient en mangeant."
+},
+{
+"id": "s711",
+"u": "proverbi",
+"it": "Aspetta il risultato: Ride bene chi ride ultimo.",
+"fr": "Attends le résultat : rira bien qui rira le dernier."
+},
+{
+"id": "s712",
+"u": "proverbi",
+"it": "Non temere il cane: Can che abbaia non morde.",
+"fr": "Ne crains pas le chien : chien qui aboie ne mord pas."
+},
+{
+"id": "s713",
+"u": "proverbi",
+"it": "Se non rispondi, penso che Chi tace acconsente.",
+"fr": "Si tu ne réponds pas, je pense que qui ne dit mot consent."
+},
+{
+"id": "s714",
+"u": "proverbi",
+"it": "Dimentica tutto: Occhio non vede, cuore non duole.",
+"fr": "Oublie tout : loin des yeux, loin du cœur."
+},
+{
+"id": "s715",
+"u": "proverbi",
+"it": "Fa' attenzione: Chi la fa, l'aspetti.",
+"fr": "Fais attention : on récolte ce que l'on sème."
+},
+{
+"id": "s716",
+"u": "proverbi",
+"it": "Controlla due volte: Fidarsi è bene, non fidarsi è meglio.",
+"fr": "Vérifie deux fois : la confiance n'exclut pas le contrôle."
+},
+{
+"id": "s717",
+"u": "proverbi",
+"it": "Stasera il cielo è rosso: Rosso di sera, bel tempo si spera.",
+"fr": "Ce soir, le ciel est rouge : ciel rouge le soir, beau temps le lendemain."
+},
+{
+"id": "s718",
+"u": "proverbi",
+"it": "Riprova: Non tutte le ciambelle riescono col buco.",
+"fr": "Réessaie : on ne réussit pas tout du premier coup."
+},
+{
+"id": "s719",
+"u": "proverbi",
+"it": "Sii contento: Chi si accontenta gode.",
+"fr": "Sois content : qui se contente de peu est heureux."
+},
+{
+"id": "s720",
+"u": "proverbi",
+"it": "Parti bene: Il buongiorno si vede dal mattino.",
+"fr": "Pars du bon pied : les débuts annoncent la suite."
+},
+{
+"id": "s721",
+"u": "proverbi",
+"it": "Prendi i soldi: Meglio un uovo oggi che una gallina domani.",
+"fr": "Prends l'argent : un tiens vaut mieux que deux tu l'auras."
+},
+{
+"id": "s722",
+"u": "modi2",
+"it": "Il nuovo collega sembra essere in gamba.",
+"fr": "Le nouveau collègue a l'air d'être doué."
+},
+{
+"id": "s723",
+"u": "modi2",
+"it": "Non vorrei prendere un granchio proprio ora.",
+"fr": "Je ne voudrais pas me tromper lourdement maintenant."
+},
+{
+"id": "s724",
+"u": "modi2",
+"it": "Un vero amico sa non avere peli sulla lingua.",
+"fr": "Un vrai ami sait ne pas mâcher ses mots."
+},
+{
+"id": "s725",
+"u": "modi2",
+"it": "Dopo una notte in bianco è facile essere nel pallone.",
+"fr": "Après une nuit blanche, il est facile d'être déboussolé."
+},
+{
+"id": "s726",
+"u": "modi2",
+"it": "Quando si è distratti, si può avere la testa fra le nuvole.",
+"fr": "Quand on est distrait, on peut avoir la tête dans les nuages."
+},
+{
+"id": "s727",
+"u": "modi2",
+"it": "Dopo la promozione, mio padre dice di essere al settimo cielo.",
+"fr": "Après la promotion, mon père dit être aux anges."
+},
+{
+"id": "s728",
+"u": "citta2",
+"it": "Al semaforo rosso bisogna fermarsi, anche all'incrocio.",
+"fr": "Au feu rouge, il faut s'arrêter, même au carrefour."
+},
+{
+"id": "s729",
+"u": "citta2",
+"it": "Cammino sul marciapiede fino alla rotonda.",
+"fr": "Je marche sur le trottoir jusqu'au rond-point."
+},
+{
+"id": "s730",
+"u": "citta2",
+"it": "Questo quartiere è tranquillo, ma la periferia è più grande.",
+"fr": "Ce quartier est calme, mais la banlieue est plus grande."
+},
+{
+"id": "s731",
+"u": "citta2",
+"it": "Dal grattacielo si vede tutta la città.",
+"fr": "Du gratte-ciel, on voit toute la ville."
+},
+{
+"id": "s732",
+"u": "citta2",
+"it": "Sotto il vicolo c'è una fontana con un portico.",
+"fr": "Dans la ruelle, il y a une fontaine avec un portique."
+},
+{
+"id": "s733",
+"u": "citta2",
+"it": "A quest'ora c'è molto traffico e il parcheggio è pieno.",
+"fr": "À cette heure-ci, il y a beaucoup de circulation et le parking est plein."
+},
+{
+"id": "s734",
+"u": "citta2",
+"it": "La metropolitana è più veloce dell'autobus.",
+"fr": "Le métro est plus rapide que le bus."
+},
+{
+"id": "s735",
+"u": "citta2",
+"it": "Attraversa sul passaggio pedonale, non qui!",
+"fr": "Traverse sur le passage piéton, pas ici !"
+},
+{
+"id": "s736",
+"u": "citta2",
+"it": "Il lampione si accende alle sei.",
+"fr": "Le lampadaire s'allume à six heures."
+},
+{
+"id": "s737",
+"u": "citta2",
+"it": "Getta la carta nel cestino.",
+"fr": "Jette le papier dans la poubelle."
+},
+{
+"id": "s738",
+"u": "citta2",
+"it": "Compro il giornale all'edicola davanti al municipio.",
+"fr": "J'achète le journal au kiosque devant l'hôtel de ville."
+},
+{
+"id": "s739",
+"u": "citta2",
+"it": "Dentro il cortile c'è un piccolo giardino.",
+"fr": "Dans la cour, il y a un petit jardin."
+},
+{
+"id": "s740",
+"u": "citta2",
+"it": "Nel centro storico le strade sono strette.",
+"fr": "Dans le centre historique, les rues sont étroites."
+},
+{
+"id": "s741",
+"u": "citta2",
+"it": "Il ponte sul fiume è molto antico.",
+"fr": "Le pont sur la rivière est très ancien."
+},
+{
+"id": "s742",
+"u": "citta2",
+"it": "Ci vediamo in piazza alle otto.",
+"fr": "On se retrouve sur la place à huit heures."
+},
+{
+"id": "s743",
+"u": "campagna",
+"it": "Il contadino lavora nel campo dall'alba.",
+"fr": "Le paysan travaille dans le champ depuis l'aube."
+},
+{
+"id": "s744",
+"u": "campagna",
+"it": "Quest'anno il raccolto è buono.",
+"fr": "Cette année, la récolte est bonne."
+},
+{
+"id": "s745",
+"u": "campagna",
+"it": "Nella vigna l'uva è matura: è tempo di vendemmia.",
+"fr": "Dans la vigne, le raisin est mûr : c'est le temps des vendanges."
+},
+{
+"id": "s746",
+"u": "campagna",
+"it": "Il trattore entra nella fattoria.",
+"fr": "Le tracteur entre dans la ferme."
+},
+{
+"id": "s747",
+"u": "campagna",
+"it": "La mucca dorme nella stalla; la pecora è nel recinto.",
+"fr": "La vache dort dans l'étable ; la brebis est dans l'enclos."
+},
+{
+"id": "s748",
+"u": "campagna",
+"it": "Un gregge cammina sul sentiero.",
+"fr": "Un troupeau marche sur le sentier."
+},
+{
+"id": "s749",
+"u": "campagna",
+"it": "Il fieno profuma di estate.",
+"fr": "Le foin sent l'été."
+},
+{
+"id": "s750",
+"u": "campagna",
+"it": "Nell'uliveto si raccolgono le olive in autunno.",
+"fr": "Dans l'oliveraie, on récolte les olives en automne."
+},
+{
+"id": "s751",
+"u": "campagna",
+"it": "In primavera bisogna seminare il grano.",
+"fr": "Au printemps, il faut semer le blé."
+},
+{
+"id": "s752",
+"u": "campagna",
+"it": "In ottobre è il momento di raccogliere le mele del frutteto.",
+"fr": "En octobre, c'est le moment de récolter les pommes du verger."
+},
+{
+"id": "s753",
+"u": "campagna",
+"it": "Il pozzo è in fondo al cortile.",
+"fr": "Le puits est au fond de la cour."
+},
+{
+"id": "s754",
+"u": "mare",
+"it": "La spiaggia è piena di gente e l'ombrellone è aperto.",
+"fr": "La plage est pleine de monde et le parasol est ouvert."
+},
+{
+"id": "s755",
+"u": "mare",
+"it": "Un'onda grande arriva sulla sabbia.",
+"fr": "Une grande vague arrive sur le sable."
+},
+{
+"id": "s756",
+"u": "mare",
+"it": "Il lido ha un bagnino sempre attento.",
+"fr": "La plage aménagée a un maître nageur toujours attentif."
+},
+{
+"id": "s757",
+"u": "mare",
+"it": "La barca esce dal porto con la vela alzata.",
+"fr": "La barque sort du port avec la voile levée."
+},
+{
+"id": "s758",
+"u": "mare",
+"it": "Il faro illumina la scogliera.",
+"fr": "Le phare éclaire la falaise."
+},
+{
+"id": "s759",
+"u": "mare",
+"it": "Con un tuffo entro in acqua.",
+"fr": "D'un plongeon, j'entre dans l'eau."
+},
+{
+"id": "s760",
+"u": "mare",
+"it": "Porta il costume da bagno e la crema solare!",
+"fr": "Prends le maillot de bain et la crème solaire !"
+},
+{
+"id": "s761",
+"u": "mare",
+"it": "Ho trovato una conchiglia sulla riva.",
+"fr": "J'ai trouvé un coquillage sur la rive."
+},
+{
+"id": "s762",
+"u": "mare",
+"it": "Il pescatore controlla la marea.",
+"fr": "Le pêcheur surveille la marée."
+},
+{
+"id": "s763",
+"u": "mare",
+"it": "L'isola è raggiungibile solo in barca.",
+"fr": "L'île n'est accessible qu'en bateau."
+},
+{
+"id": "s764",
+"u": "mare",
+"it": "La corrente è forte oggi; occhio all'abbronzatura sotto il sole.",
+"fr": "Le courant est fort aujourd'hui ; attention au bronzage sous le soleil."
+},
+{
+"id": "s765",
+"u": "media",
+"it": "Leggo il quotidiano e una rivista ogni settimana.",
+"fr": "Je lis le quotidien et un magazine chaque semaine."
+},
+{
+"id": "s766",
+"u": "media",
+"it": "Guardo il telegiornale e il notiziario radio.",
+"fr": "Je regarde le journal télévisé et le bulletin d'information radio."
+},
+{
+"id": "s767",
+"u": "media",
+"it": "Il titolo dell'articolo è in prima pagina.",
+"fr": "Le titre de l'article est à la une."
+},
+{
+"id": "s768",
+"u": "media",
+"it": "La partita è in diretta sul canale cinque.",
+"fr": "Le match est en direct sur la chaîne cinq."
+},
+{
+"id": "s769",
+"u": "media",
+"it": "La pubblicità interrompe la trasmissione.",
+"fr": "La publicité interrompt l'émission."
+},
+{
+"id": "s770",
+"u": "media",
+"it": "Il conduttore fa un'intervista all'ospite.",
+"fr": "Le présentateur fait une interview à l'invité."
+},
+{
+"id": "s771",
+"u": "media",
+"it": "Ogni ascoltatore della radio può chiamare.",
+"fr": "Chaque auditeur de la radio peut appeler."
+},
+{
+"id": "s772",
+"u": "media",
+"it": "Il telespettatore cambia canale.",
+"fr": "Le téléspectateur change de chaîne."
+},
+{
+"id": "s773",
+"u": "media",
+"it": "Ascolto un podcast sul giornalismo.",
+"fr": "J'écoute un podcast sur le journalisme."
+},
+{
+"id": "s774",
+"u": "media",
+"it": "La censura limita la libertà di stampa.",
+"fr": "La censure limite la liberté de la presse."
+},
+{
+"id": "s775",
+"u": "media",
+"it": "Il ministero ha pubblicato una smentita.",
+"fr": "Le ministère a publié un démenti."
+},
+{
+"id": "s776",
+"u": "emozioni2",
+"it": "Provo nostalgia della mia infanzia.",
+"fr": "J'éprouve de la nostalgie de mon enfance."
+},
+{
+"id": "s777",
+"u": "emozioni2",
+"it": "Che commozione sentire la sua voce!",
+"fr": "Quelle émotion d'entendre sa voix !"
+},
+{
+"id": "s778",
+"u": "emozioni2",
+"it": "L'orgoglio dei genitori era evidente.",
+"fr": "La fierté des parents était évidente."
+},
+{
+"id": "s779",
+"u": "emozioni2",
+"it": "Che delusione, il film era noioso!",
+"fr": "Quelle déception, le film était ennuyeux !"
+},
+{
+"id": "s780",
+"u": "emozioni2",
+"it": "Che sollievo: l'esame è finito!",
+"fr": "Quel soulagement : l'examen est fini !"
+},
+{
+"id": "s781",
+"u": "emozioni2",
+"it": "L'ansia mi sveglia di notte.",
+"fr": "L'anxiété me réveille la nuit."
+},
+{
+"id": "s782",
+"u": "emozioni2",
+"it": "C'è ancora speranza di vincere.",
+"fr": "Il y a encore de l'espoir de gagner."
+},
+{
+"id": "s783",
+"u": "emozioni2",
+"it": "Dopo lo sconforto, la tristezza lascia il posto alla calma.",
+"fr": "Après le découragement, la tristesse laisse la place au calme."
+},
+{
+"id": "s784",
+"u": "emozioni2",
+"it": "Il suo entusiasmo è contagioso.",
+"fr": "Son enthousiasme est contagieux."
+},
+{
+"id": "s785",
+"u": "emozioni2",
+"it": "Ho un rimpianto: non l'ho chiamato.",
+"fr": "J'ai un regret : je ne l'ai pas appelé."
+},
+{
+"id": "s786",
+"u": "emozioni2",
+"it": "L'invidia rovina l'amicizia.",
+"fr": "L'envie abîme l'amitié."
+},
+{
+"id": "s787",
+"u": "emozioni2",
+"it": "Ti dico grazie con tutta la gratitudine.",
+"fr": "Je te dis merci avec toute ma gratitude."
+},
+{
+"id": "s788",
+"u": "emozioni2",
+"it": "Che imbarazzo, mi sono sbagliato nome!",
+"fr": "Quelle gêne, je me suis trompé de nom !"
+},
+{
+"id": "s789",
+"u": "emozioni2",
+"it": "Ha guardato il bambino con tenerezza.",
+"fr": "Elle a regardé l'enfant avec tendresse."
+},
+{
+"id": "s790",
+"u": "emozioni2",
+"it": "Una dolce malinconia ci prende in autunno.",
+"fr": "Une douce mélancolie nous prend en automne."
+},
+{
+"id": "s791",
+"u": "emozioni2",
+"it": "Per curiosità ho aperto il pacco.",
+"fr": "Par curiosité, j'ai ouvert le colis."
+},
+{
+"id": "s792",
+"u": "emozioni2",
+"it": "Un disagio improvviso gli ha tolto il sorriso.",
+"fr": "Un malaise soudain lui a ôté le sourire."
+},
+{
+"id": "s793",
+"u": "emozioni2",
+"it": "Che soddisfazione vedere i risultati!",
+"fr": "Quelle satisfaction de voir les résultats !"
+},
+{
+"id": "s794",
+"u": "emozioni2",
+"it": "Ci vuole pazienza con i bambini.",
+"fr": "Il faut de la patience avec les enfants."
+},
+{
+"id": "s795",
+"u": "tempo2",
+"it": "Il crepuscolo è il momento più bello della giornata.",
+"fr": "Le crépuscule est le plus beau moment de la journée."
+},
+{
+"id": "s796",
+"u": "tempo2",
+"it": "A mezzanotte e a mezzogiorno suonano le campane.",
+"fr": "À minuit et à midi, les cloches sonnent."
+},
+{
+"id": "s797",
+"u": "tempo2",
+"it": "La settimana scorsa ero a Torino.",
+"fr": "La semaine dernière, j'étais à Turin."
+},
+{
+"id": "s798",
+"u": "tempo2",
+"it": "Questo decennio è stato difficile per l'economia.",
+"fr": "Cette décennie a été difficile pour l'économie."
+},
+{
+"id": "s799",
+"u": "tempo2",
+"it": "In quell'epoca non c'erano i telefoni.",
+"fr": "À cette époque, il n'y avait pas de téléphones."
+},
+{
+"id": "s800",
+"u": "tempo2",
+"it": "Nell'anno bisestile febbraio ha ventinove giorni.",
+"fr": "Dans l'année bissextile, février a vingt-neuf jours."
+},
+{
+"id": "s801",
+"u": "tempo2",
+"it": "Nel fine settimana vado in montagna.",
+"fr": "Le week-end, je vais à la montagne."
+},
+{
+"id": "s802",
+"u": "tempo2",
+"it": "Il giorno feriale è per il lavoro; il giorno festivo è per la famiglia.",
+"fr": "Le jour de semaine est pour le travail ; le jour férié est pour la famille."
+},
+{
+"id": "s803",
+"u": "tempo2",
+"it": "Domani è l'anniversario del nostro matrimonio.",
+"fr": "Demain, c'est l'anniversaire de notre mariage."
+},
+{
+"id": "s804",
+"u": "tempo2",
+"it": "Il termine è fissato per il dieci.",
+"fr": "Le délai est fixé au dix."
+},
+{
+"id": "s805",
+"u": "tempo2",
+"it": "La durata del corso è di tre mesi.",
+"fr": "La durée du cours est de trois mois."
+},
+{
+"id": "s806",
+"u": "tempo2",
+"it": "È un periodo di cambiamenti; la stagione più calda è l'estate.",
+"fr": "C'est une période de changements ; la saison la plus chaude est l'été."
+},
+{
+"id": "s807",
+"u": "tempo2",
+"it": "Arrivo fra poco, aspettami.",
+"fr": "J'arrive dans peu de temps, attends-moi."
+},
+{
+"id": "s808",
+"u": "tempo2",
+"it": "Da allora non ci siamo più visti.",
+"fr": "Depuis lors, nous ne nous sommes plus vus."
+},
+{
+"id": "s809",
+"u": "tempo2",
+"it": "D'ora in poi studio ogni giorno.",
+"fr": "Désormais, j'étudie tous les jours."
+},
+{
+"id": "s810",
+"u": "tempo2",
+"it": "Di recente ho cambiato lavoro.",
+"fr": "Récemment, j'ai changé de travail."
+},
+{
+"id": "s811",
+"u": "tempo2",
+"it": "Di solito mi sveglio alle sette.",
+"fr": "D'habitude, je me réveille à sept heures."
+},
+{
+"id": "s812",
+"u": "gastronomia",
+"it": "La pizza margherita ha pomodoro, mozzarella e basilico.",
+"fr": "La pizza margherita a de la tomate, de la mozzarella et du basilic."
+},
+{
+"id": "s813",
+"u": "gastronomia",
+"it": "Il risotto è un piatto del Nord; la polenta pure.",
+"fr": "Le risotto est un plat du Nord ; la polenta aussi."
+},
+{
+"id": "s814",
+"u": "gastronomia",
+"it": "Il tiramisù è il mio dolce preferito.",
+"fr": "Le tiramisu est mon dessert préféré."
+},
+{
+"id": "s815",
+"u": "gastronomia",
+"it": "Il pecorino è un formaggio di pecora.",
+"fr": "Le pecorino est un fromage de brebis."
+},
+{
+"id": "s816",
+"u": "gastronomia",
+"it": "Mangio il prosciutto con la focaccia.",
+"fr": "Je mange le jambon avec la focaccia."
+},
+{
+"id": "s817",
+"u": "gastronomia",
+"it": "Dopo cena beviamo un limoncello freddo.",
+"fr": "Après le dîner, nous buvons un limoncello froid."
+},
+{
+"id": "s818",
+"u": "gastronomia",
+"it": "L'olio d'oliva e l'aceto balsamico condiscono l'insalata.",
+"fr": "L'huile d'olive et le vinaigre balsamique assaisonnent la salade."
+},
+{
+"id": "s819",
+"u": "gastronomia",
+"it": "Il parmigiano si grattugia sulla pasta.",
+"fr": "Le parmesan se râpe sur les pâtes."
+},
+{
+"id": "s820",
+"u": "gastronomia",
+"it": "Le lasagne della nonna sono le migliori.",
+"fr": "Les lasagnes de grand-mère sont les meilleures."
+},
+{
+"id": "s821",
+"u": "gastronomia",
+"it": "Il gnocco di patate è morbido.",
+"fr": "Le gnocchi de pomme de terre est moelleux."
+},
+{
+"id": "s822",
+"u": "gastronomia",
+"it": "I ravioli sono ripieni di ricotta.",
+"fr": "Les raviolis sont fourrés à la ricotta."
+},
+{
+"id": "s823",
+"u": "gastronomia",
+"it": "Il cannolo siciliano è dolcissimo.",
+"fr": "Le cannolo sicilien est très sucré."
+},
+{
+"id": "s824",
+"u": "gastronomia",
+"it": "Ordino una cotoletta con le patate.",
+"fr": "Je commande une escalope avec des pommes de terre."
+},
+{
+"id": "s825",
+"u": "gastronomia",
+"it": "Il baccalà è tipico di Venezia.",
+"fr": "La morue est typique de Venise."
+},
+{
+"id": "s826",
+"u": "gastronomia",
+"it": "Il tartufo è molto caro.",
+"fr": "La truffe est très chère."
+},
+{
+"id": "s827",
+"u": "gastronomia",
+"it": "Il gelato artigianale è senza coloranti.",
+"fr": "La glace artisanale est sans colorants."
+},
+{
+"id": "s828",
+"u": "gastronomia",
+"it": "La mozzarella di bufala è fresca.",
+"fr": "La mozzarella de bufflonne est fraîche."
+},
+{
+"id": "s829",
+"u": "lavoro2",
+"it": "Il consiglio di amministrazione si riunisce lunedì.",
+"fr": "Le conseil d'administration se réunit lundi."
+},
+{
+"id": "s830",
+"u": "lavoro2",
+"it": "L'incontro di oggi ha un ordine del giorno lungo.",
+"fr": "La réunion d'aujourd'hui a un ordre du jour long."
+},
+{
+"id": "s831",
+"u": "lavoro2",
+"it": "Il verbale è pronto: lo mando al dirigente.",
+"fr": "Le procès-verbal est prêt : je l'envoie au cadre dirigeant."
+},
+{
+"id": "s832",
+"u": "lavoro2",
+"it": "Il fornitore ha mandato un preventivo?",
+"fr": "Le fournisseur a-t-il envoyé un devis ?"
+},
+{
+"id": "s833",
+"u": "lavoro2",
+"it": "La trattativa con l'appalto è difficile.",
+"fr": "La négociation pour le marché public est difficile."
+},
+{
+"id": "s834",
+"u": "lavoro2",
+"it": "Il fatturato dell'azienda è cresciuto.",
+"fr": "Le chiffre d'affaires de l'entreprise a augmenté."
+},
+{
+"id": "s835",
+"u": "lavoro2",
+"it": "La sede di Milano è nuova; la filiale estera è a Parigi.",
+"fr": "Le siège de Milan est neuf ; la filiale étrangère est à Paris."
+},
+{
+"id": "s836",
+"u": "lavoro2",
+"it": "Questo mese faccio lo straordinario.",
+"fr": "Ce mois-ci, je fais des heures supplémentaires."
+},
+{
+"id": "s837",
+"u": "lavoro2",
+"it": "Il sindacato difende i diritti dei lavoratori.",
+"fr": "Le syndicat défend les droits des travailleurs."
+},
+{
+"id": "s838",
+"u": "lavoro2",
+"it": "Spero nella promozione a fine anno.",
+"fr": "J'espère la promotion en fin d'année."
+},
+{
+"id": "s839",
+"u": "lavoro2",
+"it": "Il turno di notte comincia alle dieci.",
+"fr": "L'équipe de nuit commence à dix heures."
+},
+{
+"id": "s840",
+"u": "lavoro2",
+"it": "Vuole dimettersi per cambiare città.",
+"fr": "Il veut démissionner pour changer de ville."
+},
+{
+"id": "s841",
+"u": "lavoro2",
+"it": "Mando il curriculum e lo stipendio lordo viene chiarito dopo.",
+"fr": "J'envoie le CV et le salaire brut est clarifié après."
+},
+{
+"id": "s842",
+"u": "lavoro2",
+"it": "Ho preso un permesso retribuito.",
+"fr": "J'ai pris un congé payé."
+},
+{
+"id": "s843",
+"u": "lavoro2",
+"it": "Il budget aziendale è limitato.",
+"fr": "Le budget de l'entreprise est limité."
+},
+{
+"id": "s844",
+"u": "salute2",
+"it": "Vado dal medico di base per un controllo.",
+"fr": "Je vais chez le médecin généraliste pour un contrôle."
+},
+{
+"id": "s845",
+"u": "salute2",
+"it": "Il medico ha ordinato un esame medico e un'analisi.",
+"fr": "Le médecin a prescrit un examen médical et une analyse."
+},
+{
+"id": "s846",
+"u": "salute2",
+"it": "Misura la febbre con il termometro.",
+"fr": "Prends ta température avec le thermomètre."
+},
+{
+"id": "s847",
+"u": "salute2",
+"it": "La vaccinazione è gratuita per i bambini.",
+"fr": "La vaccination est gratuite pour les enfants."
+},
+{
+"id": "s848",
+"u": "salute2",
+"it": "Il mal di gola e lo starnuto sono sintomi del raffreddore.",
+"fr": "Le mal de gorge et l'éternuement sont des symptômes du rhume."
+},
+{
+"id": "s849",
+"u": "salute2",
+"it": "Metti un cerotto sulla ferita; la benda è nel cassetto.",
+"fr": "Mets un pansement sur la blessure ; le bandage est dans le tiroir."
+},
+{
+"id": "s850",
+"u": "salute2",
+"it": "L'ambulanza è arrivata in dieci minuti.",
+"fr": "L'ambulance est arrivée en dix minutes."
+},
+{
+"id": "s851",
+"u": "salute2",
+"it": "Bisogna curarsi con attenzione.",
+"fr": "Il faut se soigner avec attention."
+},
+{
+"id": "s852",
+"u": "salute2",
+"it": "La terapia dura due settimane.",
+"fr": "Le traitement dure deux semaines."
+},
+{
+"id": "s853",
+"u": "salute2",
+"it": "Il farmacista consiglia uno sciroppo.",
+"fr": "Le pharmacien conseille un sirop."
+},
+{
+"id": "s854",
+"u": "salute2",
+"it": "Prendi una pastiglia dopo i pasti.",
+"fr": "Prends un comprimé après les repas."
+},
+{
+"id": "s855",
+"u": "salute2",
+"it": "La radiografia mostra una piccola frattura.",
+"fr": "La radiographie montre une petite fracture."
+},
+{
+"id": "s856",
+"u": "salute2",
+"it": "Le analisi del sangue sono normali.",
+"fr": "Les analyses de sang sont normales."
+},
+{
+"id": "s857",
+"u": "salute2",
+"it": "La guarigione richiede riposo.",
+"fr": "La guérison demande du repos."
+},
+{
+"id": "s858",
+"u": "salute2",
+"it": "Sono allergico: l'allergia mi dà il mal di testa.",
+"fr": "Je suis allergique : l'allergie me donne mal à la tête."
+},
+{
+"id": "s859",
+"u": "salute2",
+"it": "La medicina contro il dolore è sul tavolo; il sintomo è passato.",
+"fr": "Le médicament contre la douleur est sur la table ; le symptôme a disparu."
+},
+{
+"id": "s860",
+"u": "lavoro2",
+"it": "La scadenza di consegna è venerdì.",
+"fr": "Le délai de livraison est vendredi."
+}
+],
+"dialogues": [
+{
+"id": "bar",
+"title": "Au bar : le premier café",
+"emoji": "☕",
+"scene": "Tu entres dans un bar à Rome. Le barman te regarde en souriant.",
+"npc": "Marco (barman)",
+"npcEmoji": "🧔",
+"u": "saluti",
+"turns": [
+{
+"it": "Buongiorno! Cosa desidera?",
+"fr": "Bonjour ! Que désirez-vous ?",
+"tip": "",
+"options": [
+{
+"it": "Buongiorno! Vorrei un caffè, per favore.",
+"ok": true,
+"why": "Poli et naturel : « vorrei » (je voudrais) + « per favore »."
+},
+{
+"it": "Io voglio caffè.",
+"ok": false,
+"why": "Trop brusque et sans article : on dit « Vorrei un caffè, per favore »."
+},
+{
+"it": "Arrivederci, grazie!",
+"ok": false,
+"why": "« Arrivederci » veut dire au revoir : tu viens d'arriver !"
+}
+]
+},
+{
+"it": "Certo. Lo vuole con zucchero?",
+"fr": "Bien sûr. Vous le voulez avec du sucre ?",
+"tip": "",
+"options": [
+{
+"it": "No, grazie, senza zucchero.",
+"ok": true,
+"why": "« senza » = sans."
+},
+{
+"it": "Sì, io sono zucchero.",
+"ok": false,
+"why": "« Sono » = je suis. Pour répondre simplement : « Sì, grazie »."
+},
+{
+"it": "Prego!",
+"ok": false,
+"why": "« Prego » = je vous en prie : ça ne répond pas à la question."
+}
+]
+},
+{
+"it": "Ecco il caffè. Un euro e venti.",
+"fr": "Voici le café. Un euro vingt.",
+"tip": "",
+"options": [
+{
+"it": "Ecco a lei. Grazie mille!",
+"ok": true,
+"why": "« Ecco a lei » : « voici pour vous »."
+},
+{
+"it": "Quanto costa?",
+"ok": false,
+"why": "Il vient de te donner le prix : tu le sais déjà !"
+},
+{
+"it": "Non capisco, parla francese?",
+"ok": false,
+"why": "Il a été clair : un euro vingt. Pas besoin de changer de langue."
+}
+]
+},
+{
+"it": "Grazie a lei. Buona giornata!",
+"fr": "Merci à vous. Bonne journée !",
+"tip": "",
+"options": [
+{
+"it": "Altrettanto! Arrivederci!",
+"ok": true,
+"why": "« Altrettanto » = pareillement."
+},
+{
+"it": "Buonanotte!",
+"ok": false,
+"why": "« Buonanotte » se dit le soir, au coucher."
+},
+{
+"it": "Scusi, dov'è la stazione?",
+"ok": false,
+"why": "Ce n'est pas la réponse attendue pour se quitter."
+}
+]
+}
+]
+},
+{
+"id": "mercato",
+"title": "Au marché : les fruits",
+"emoji": "🍎",
+"scene": "Un étal de fruits et légumes sur la place du village.",
+"npc": "Rosa (marchande)",
+"npcEmoji": "👩‍🌾",
+"u": "cibo",
+"turns": [
+{
+"it": "Buongiorno! Dica pure!",
+"fr": "Bonjour ! Je vous écoute !",
+"tip": "",
+"options": [
+{
+"it": "Buongiorno! Vorrei delle mele.",
+"ok": true,
+"why": "« delle mele » = des pommes."
+},
+{
+"it": "Io sono una mela.",
+"ok": false,
+"why": "« Sono » = je suis… une pomme ! Dis plutôt : « Vorrei delle mele »."
+},
+{
+"it": "Buonanotte, signora.",
+"ok": false,
+"why": "« Buonanotte » ne se dit pas pour saluer en journée."
+}
+]
+},
+{
+"it": "Quante ne vuole?",
+"fr": "Combien en voulez-vous ?",
+"tip": "",
+"options": [
+{
+"it": "Ne vorrei due, per favore.",
+"ok": true,
+"why": "« ne » remplace « de pommes » : « j'en voudrais deux »."
+},
+{
+"it": "Due io sono.",
+"ok": false,
+"why": "L'ordre des mots n'a pas de sens ici."
+},
+{
+"it": "Sì, grazie.",
+"ok": false,
+"why": "On te demande une quantité, pas oui ou non."
+}
+]
+},
+{
+"it": "Ecco le mele. Vuole altro?",
+"fr": "Voici les pommes. Désirez-vous autre chose ?",
+"tip": "",
+"options": [
+{
+"it": "Sì, anche un po' di formaggio.",
+"ok": true,
+"why": "« anche » = aussi ; « un po' di » = un peu de."
+},
+{
+"it": "No, grazie, ho fame.",
+"ok": false,
+"why": "Possible, mais alors tu ne dirais pas « non » : tu voudrais autre chose !"
+},
+{
+"it": "Prego, prego!",
+"ok": false,
+"why": "« Prego » = je vous en prie, pas « je veux autre chose »."
+}
+]
+},
+{
+"it": "Bene. Sono tre euro e cinquanta.",
+"fr": "Bien. Ça fait trois euros cinquante.",
+"tip": "",
+"options": [
+{
+"it": "Ecco a lei. Quanto costa il formaggio?",
+"ok": false,
+"why": "Tu viens de commander le fromage : le prix est déjà inclus."
+},
+{
+"it": "Ecco a lei. Grazie e arrivederci!",
+"ok": true,
+"why": "Tu paies, tu remercies, tu dis au revoir : parfait."
+},
+{
+"it": "Non lo so, forse domani.",
+"ok": false,
+"why": "On te demande de payer, pas de réfléchir."
+}
+]
+}
+]
+},
+{
+"id": "stazione",
+"title": "À la gare : un billet pour Florence",
+"emoji": "🚆",
+"scene": "Guichet de la gare Termini. L'employé attend.",
+"npc": "Giulia (guichet)",
+"npcEmoji": "🧑‍💼",
+"u": "citta",
+"turns": [
+{
+"it": "Buongiorno. Dove vuole andare?",
+"fr": "Bonjour. Où voulez-vous aller ?",
+"tip": "",
+"options": [
+{
+"it": "Vorrei un biglietto per Firenze.",
+"ok": true,
+"why": "« per » + ville : la destination."
+},
+{
+"it": "Sono a Firenze oggi.",
+"ok": false,
+"why": "« Sono » = je suis ; tu veux un billet, pas dire où tu es."
+},
+{
+"it": "Firenze è una bella città.",
+"ok": false,
+"why": "Vrai, mais ce n'est pas la réponse à sa question."
+}
+]
+},
+{
+"it": "Andata e ritorno o solo andata?",
+"fr": "Aller-retour ou aller simple ?",
+"tip": "",
+"options": [
+{
+"it": "Solo andata, per favore.",
+"ok": true,
+"why": "« solo andata » = aller simple."
+},
+{
+"it": "Un caffè, grazie.",
+"ok": false,
+"why": "Tu es à la gare, pas au bar !"
+},
+{
+"it": "Sì, grazie.",
+"ok": false,
+"why": "La question était « A ou B ? » : on ne répond pas par oui."
+}
+]
+},
+{
+"it": "Per quando?",
+"fr": "Pour quand ?",
+"tip": "",
+"options": [
+{
+"it": "Per domani mattina, alle otto.",
+"ok": true,
+"why": "« alle otto » = à huit heures."
+},
+{
+"it": "Ieri alle otto.",
+"ok": false,
+"why": "Hier est passé : on ne peut pas réserver pour hier !"
+},
+{
+"it": "Ho due fratelli.",
+"ok": false,
+"why": "Sans rapport avec la question."
+}
+]
+},
+{
+"it": "Ecco il biglietto. Il treno parte dal binario cinque.",
+"fr": "Voici le billet. Le train part du quai cinq.",
+"tip": "",
+"options": [
+{
+"it": "Grazie. Dov'è il binario cinque?",
+"ok": true,
+"why": "« Dov'è » = où est."
+},
+{
+"it": "Prego!",
+"ok": false,
+"why": "« Prego » se dit à celui qui te remercie, pas l'inverse."
+},
+{
+"it": "Voglio una mela.",
+"ok": false,
+"why": "Hors sujet."
+}
+]
+}
+]
+},
+{
+"id": "indicazioni",
+"title": "Dans la rue : demander son chemin",
+"emoji": "🗺️",
+"scene": "Tu es perdu près de la place principale. Une passante s'arrête.",
+"npc": "Anna (passante)",
+"npcEmoji": "👵",
+"u": "citta",
+"turns": [
+{
+"it": "Salve! Posso aiutarla?",
+"fr": "Bonjour ! Puis-je vous aider ?",
+"tip": "",
+"options": [
+{
+"it": "Sì, mi scusi: dov'è la stazione?",
+"ok": true,
+"why": "« Mi scusi » (forme polie) puis la question."
+},
+{
+"it": "Sì, io sono la stazione.",
+"ok": false,
+"why": "« Sono » : je suis la gare ?! Dis « dov'è la stazione ? »."
+},
+{
+"it": "No, buonanotte.",
+"ok": false,
+"why": "Tu demandes de l'aide, il y a erreur de réponse."
+}
+]
+},
+{
+"it": "La stazione? Vada dritto, poi giri a sinistra.",
+"fr": "La gare ? Allez tout droit, puis tournez à gauche.",
+"tip": "",
+"options": [
+{
+"it": "Dritto e poi a sinistra. Grazie!",
+"ok": true,
+"why": "Tu reformules pour vérifier : excellent réflexe."
+},
+{
+"it": "A destra? Grazie!",
+"ok": false,
+"why": "Elle a dit à gauche (sinistra), pas à droite (destra)."
+},
+{
+"it": "Non capisco il francese.",
+"ok": false,
+"why": "Elle parle italien ! Tu veux dire « Non capisco » tout court."
+}
+]
+},
+{
+"it": "È vicino: cinque minuti a piedi.",
+"fr": "C'est près : cinq minutes à pied.",
+"tip": "",
+"options": [
+{
+"it": "Perfetto! Grazie mille, signora.",
+"ok": true,
+"why": "Parfait."
+},
+{
+"it": "Cinque ore? Troppo!",
+"ok": false,
+"why": "Elle a dit « minuti », pas « ore » (heures)."
+},
+{
+"it": "Va bene, arrivederci, buonanotte!",
+"ok": false,
+"why": "« Buonanotte » ne convient pas en pleine journée."
+}
+]
+},
+{
+"it": "Di niente! Buona giornata!",
+"fr": "De rien ! Bonne journée !",
+"tip": "",
+"options": [
+{
+"it": "Altrettanto! Arrivederci!",
+"ok": true,
+"why": "« Altrettanto » = pareillement."
+},
+{
+"it": "Prego!",
+"ok": false,
+"why": "C'est ce qu'elle vient de dire à peu près : toi, tu réponds « altrettanto »."
+},
+{
+"it": "Buongiorno, come stai?",
+"ok": false,
+"why": "Vous vous séparez : on ne re-salue pas."
+}
+]
+}
+]
+},
+{
+"id": "albergo",
+"title": "À l'hôtel : réserver une chambre",
+"emoji": "🏨",
+"scene": "Réception d'un petit hôtel à Naples.",
+"npc": "Paolo (réceptionniste)",
+"npcEmoji": "🧑‍✈️",
+"u": "viaggio",
+"turns": [
+{
+"it": "Buonasera! Ha una prenotazione?",
+"fr": "Bonsoir ! Avez-vous une réservation ?",
+"tip": "",
+"options": [
+{
+"it": "Buonasera! Sì, ho una prenotazione a nome Dupont.",
+"ok": true,
+"why": "« a nome » = au nom de."
+},
+{
+"it": "Buonasera! Non ho fame.",
+"ok": false,
+"why": "On te parle de réservation, pas de repas."
+},
+{
+"it": "Sì, il treno è in ritardo.",
+"ok": false,
+"why": "Hors sujet."
+}
+]
+},
+{
+"it": "Perfetto. Una camera doppia per due notti, giusto?",
+"fr": "Parfait. Une chambre double pour deux nuits, c'est bien ça ?",
+"tip": "",
+"options": [
+{
+"it": "Sì, giusto. A che ora è la colazione?",
+"ok": true,
+"why": "Tu confirmes puis tu poses une question utile."
+},
+{
+"it": "No, io ho tre figli e sei cani.",
+"ok": false,
+"why": "Pas de rapport avec la chambre !"
+},
+{
+"it": "Sono stanco, scusi.",
+"ok": false,
+"why": "Possible, mais ça ne répond pas à sa question."
+}
+]
+},
+{
+"it": "La colazione è dalle sette alle dieci.",
+"fr": "Le petit-déjeuner est de sept heures à dix heures.",
+"tip": "",
+"options": [
+{
+"it": "Va bene. Dov'è la mia camera?",
+"ok": true,
+"why": "« la mia camera » : ma chambre."
+},
+{
+"it": "Ieri alle sette, grazie.",
+"ok": false,
+"why": "Il parle d'horaires à venir, pas d'hier."
+},
+{
+"it": "Il conto, per favore!",
+"ok": false,
+"why": "Tu viens d'arriver : tu ne paies pas encore."
+}
+]
+},
+{
+"it": "È al secondo piano. Ecco le chiavi.",
+"fr": "C'est au deuxième étage. Voici les clés.",
+"tip": "",
+"options": [
+{
+"it": "Grazie mille! Buonanotte!",
+"ok": true,
+"why": "Le soir, « buonanotte » est tout à fait adapté."
+},
+{
+"it": "Prego!",
+"ok": false,
+"why": "C'est lui qui t'aide : c'est à toi de remercier."
+},
+{
+"it": "Arrivederci a domani mattina… ieri.",
+"ok": false,
+"why": "Phrase incohérente !"
+}
+]
+}
+]
+},
+{
+"id": "presentazioni",
+"title": "Faire connaissance",
+"emoji": "🤝",
+"scene": "Une soirée chez des amis. Une jeune femme te sourit.",
+"npc": "Sofia (invitée)",
+"npcEmoji": "👩",
+"u": "c_presente1",
+"turns": [
+{
+"it": "Ciao! Io sono Sofia. Come ti chiami?",
+"fr": "Salut ! Moi, c'est Sofia. Comment tu t'appelles ?",
+"tip": "",
+"options": [
+{
+"it": "Piacere, mi chiamo Luca.",
+"ok": true,
+"why": "« Piacere » : enchanté, puis « mi chiamo »."
+},
+{
+"it": "Sofia sei tu, io no.",
+"ok": false,
+"why": "Pas naturel : réponds avec ton prénom."
+},
+{
+"it": "Grazie, prego.",
+"ok": false,
+"why": "Ce n'est pas une réponse à « comment tu t'appelles ? »."
+}
+]
+},
+{
+"it": "Di dove sei?",
+"fr": "D'où viens-tu ?",
+"tip": "",
+"options": [
+{
+"it": "Sono francese, di Lione.",
+"ok": true,
+"why": "« Sono francese » : je suis français ; « di » + ville."
+},
+{
+"it": "Ho francese e Lione.",
+"ok": false,
+"why": "Avec « avere » (avoir) on ne dit pas sa nationalité : il faut « essere » (être)."
+},
+{
+"it": "Vado a casa adesso.",
+"ok": false,
+"why": "Elle demande d'où tu viens, pas où tu vas."
+}
+]
+},
+{
+"it": "Che bello! E che cosa fai nella vita?",
+"fr": "Super ! Et qu'est-ce que tu fais dans la vie ?",
+"tip": "",
+"options": [
+{
+"it": "Lavoro in un ufficio. E tu?",
+"ok": true,
+"why": "« E tu ? » : le réflexe pour relancer la conversation."
+},
+{
+"it": "Lavorano io in ufficio.",
+"ok": false,
+"why": "« Lavorano » = ils travaillent ; pour « je » : « lavoro »."
+},
+{
+"it": "Mangio il pane.",
+"ok": false,
+"why": "Techniquement une réponse, mais pas à « que fais-tu dans la vie »."
+}
+]
+},
+{
+"it": "Io studio all'università. Parli bene italiano!",
+"fr": "Moi, j'étudie à l'université. Tu parles bien italien !",
+"tip": "",
+"options": [
+{
+"it": "Grazie, ma ho ancora molto da imparare!",
+"ok": true,
+"why": "Modeste et naturel."
+},
+{
+"it": "No, io non capisco niente.",
+"ok": false,
+"why": "Tu viens de la comprendre : un peu de confiance !"
+},
+{
+"it": "Prego, prego!",
+"ok": false,
+"why": "On te fait un compliment : on remercie (« grazie »)."
+}
+]
+}
+]
+}
+]
+}
